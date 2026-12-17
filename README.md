@@ -19,6 +19,7 @@ pnpm dev                     # http://localhost:3000
 | `STORYBLOK_REGION` | `eu` (default), `us`, `ap`, `ca`, `cn` |
 | `STORYBLOK_VERSION` | `draft` enables live editing; `published` for production |
 | `STORYBLOK_CONTENT_SOURCE` | `local` renders `storyblok/stories/*.json` without any token |
+| `STORYBLOK_REVALIDATE_SECRET` | Secret of the publish webhook (see Caching) |
 | `STORYBLOK_SPACE_ID`, `STORYBLOK_PERSONAL_ACCESS_TOKEN` | Only for the push script |
 
 Without a token, set `STORYBLOK_CONTENT_SOURCE=local` and the site renders the
@@ -47,6 +48,28 @@ Storyblok once pushed.
 Set the preview URL in the space to `http://localhost:3000/` (or the deployed
 URL) and run with `STORYBLOK_VERSION=draft`. Pages and the settings story
 update live through server actions; a save or publish reloads the preview.
+
+## Caching
+
+Every story is read once per request (`React.cache`). With
+`STORYBLOK_VERSION=published` the reads are also cached across requests
+(`'use cache'`, one minute stale-while-revalidate, tag `storyblok`), so a page
+costs no Storyblok call once warm. Draft content is never cached.
+
+To show a publish at once, add a webhook in Storyblok (Settings > Webhooks)
+for the story published and unpublished events:
+
+```
+POST https://<site>/api/revalidate
+Secret: the value of STORYBLOK_REVALIDATE_SECRET
+```
+
+Storyblok signs the body with the secret (`webhook-signature`). To trigger it by
+hand, pass the secret as a query parameter instead:
+
+```sh
+curl -X POST "https://<site>/api/revalidate?secret=$STORYBLOK_REVALIDATE_SECRET"
+```
 
 ## Content model
 

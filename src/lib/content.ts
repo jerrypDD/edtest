@@ -1,6 +1,8 @@
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
+import { cache } from 'react';
 import { createApiClient } from '@storyblok/api-client';
+import { cacheLife, cacheTag, revalidateTag } from 'next/cache';
 import { connection } from 'next/server';
 import type { StoryblokBlockData } from '@storyblok/react';
 import { env } from './env';
@@ -8,19 +10,22 @@ import type { PressReleaseContent, SiteSettings, Story } from './types';
 
 const SETTINGS_SLUG = 'settings';
 const STORIES_DIR = path.join(process.cwd(), 'storyblok', 'stories');
+/** Tag on every cached published read; `revalidateContent()` drops them all. */
+const CONTENT_TAG = 'storyblok';
 
 let client: ReturnType<typeof createApiClient> | undefined;
 
 /**
- * Content is read at request time (draft content must never be prerendered,
- * and the API client keeps a clock-based cache), so tell Next before calling.
+ * One client per process. Next caches the published reads, so the client's own
+ * cache only matters after a publish: with `cv: 'auto'` it would keep pinning
+ * the content version it last saw and the CDN would keep serving the old
+ * snapshot until the next version check.
  */
-async function api() {
-	await connection();
+function api() {
 	if (!env.accessToken) {
 		throw new Error('STORYBLOK_ACCESS_TOKEN is not set. Add it to .env.local, or set STORYBLOK_CONTENT_SOURCE=local to render the seed stories.');
 	}
-	client ??= createApiClient({ accessToken: env.accessToken, region: env.region });
+	client ??= createApiClient({ accessToken: env.accessToken, region: env.region, cache: { cv: 'manual' } });
 	return client;
 }
 
@@ -40,7 +45,7 @@ interface SeedStory {
 	content: StoryblokBlockData;
 }
 
-async function readSeedStories(): Promise<Story[]> {
+const readSeedStories = cache(async (): Promise<Story[]> => {
 	const files = (await readdir(STORIES_DIR)).filter((f) => f.endsWith('.json')).sort();
 	const seeds = await Promise.all(files.map(async (f) => JSON.parse(await readFile(path.join(STORIES_DIR, f), 'utf8')) as SeedStory));
 	return seeds
@@ -60,36 +65,22 @@ async function readSeedStories(): Promise<Story[]> {
 				created_at: published_at ?? new Date(0).toISOString(),
 			};
 		});
-}
+});
 
-/* ---------- public API ---------- */
+/* ---------- Content Delivery API reads ---------- */
 
-export async function fetchStory<C = StoryblokBlockData>(slug: string): Promise<Story<C> | null> {
-	const key = normalizeSlug(slug);
-	if (env.source === 'local') {
-		return ((await readSeedStories()).find((s) => s.full_slug === key) as Story<C> | undefined) ?? null;
-	}
-	const { data, error } = await (await api()).stories.get(key, { query: { version: env.version, resolve_links: 'url' } });
+/** Story links are resolved so renamed or moved targets keep working (`linkHref`). */
+async function readStory(key: string): Promise<Story | null> {
+	const { data, error } = await api().stories.get(key, { query: { version: env.version, resolve_links: 'url' } });
 	if (error || !data) {
 		if (error?.response?.status === 404) return null;
 		throw error ?? new Error(`Empty response for story ${key}`);
 	}
-	return data.story as unknown as Story<C>;
+	return data.story as unknown as Story;
 }
 
-export function fetchSettings(): Promise<Story<SiteSettings> | null> {
-	return fetchStory<SiteSettings>(SETTINGS_SLUG);
-}
-
-/** Press releases, newest first by their `date` field. */
-export async function fetchPressReleases(limit: number): Promise<Story<PressReleaseContent>[]> {
-	if (env.source === 'local') {
-		return ((await readSeedStories()) as Story<PressReleaseContent>[])
-			.filter((s) => s.full_slug.startsWith('press/') && s.content.component === 'press_release')
-			.sort((a, b) => (b.content.date ?? '').localeCompare(a.content.date ?? ''))
-			.slice(0, limit);
-	}
-	const { data, error } = await (await api()).stories.list({
+async function readPressReleases(limit: number): Promise<Story<PressReleaseContent>[]> {
+	const { data, error } = await api().stories.list({
 		query: {
 			version: env.version,
 			starts_with: 'press/',
@@ -101,4 +92,69 @@ export async function fetchPressReleases(limit: number): Promise<Story<PressRele
 	});
 	if (error || !data) throw error ?? new Error('Empty response for press releases');
 	return data.stories as unknown as Story<PressReleaseContent>[];
+}
+
+/*
+ * Published content is cached across requests for a minute (stale-while-
+ * revalidate) and dropped by the publish webhook. Draft content is read on
+ * every request, after a real request has arrived, so the Visual Editor shows
+ * edits immediately and no draft is ever prerendered.
+ */
+
+async function readPublishedStory(key: string): Promise<Story | null> {
+	'use cache';
+	cacheLife('minutes');
+	cacheTag(CONTENT_TAG);
+	return readStory(key);
+}
+
+async function readPublishedPressReleases(limit: number): Promise<Story<PressReleaseContent>[]> {
+	'use cache';
+	cacheLife('minutes');
+	cacheTag(CONTENT_TAG);
+	return readPressReleases(limit);
+}
+
+async function storyFromApi(key: string): Promise<Story | null> {
+	if (env.version === 'published') return readPublishedStory(key);
+	await connection();
+	return readStory(key);
+}
+
+async function pressReleasesFromApi(limit: number): Promise<Story<PressReleaseContent>[]> {
+	if (env.version === 'published') return readPublishedPressReleases(limit);
+	await connection();
+	return readPressReleases(limit);
+}
+
+/* ---------- public API: each read happens once per request ---------- */
+
+const storyBySlug = cache(async (key: string): Promise<Story | null> => {
+	if (env.source === 'local') return (await readSeedStories()).find((s) => s.full_slug === key) ?? null;
+	return storyFromApi(key);
+});
+
+export function fetchStory<C = StoryblokBlockData>(slug: string): Promise<Story<C> | null> {
+	return storyBySlug(normalizeSlug(slug)) as Promise<Story<C> | null>;
+}
+
+export function fetchSettings(): Promise<Story<SiteSettings> | null> {
+	return fetchStory<SiteSettings>(SETTINGS_SLUG);
+}
+
+/** Press releases, newest first by their `date` field. */
+export const fetchPressReleases = cache(async (limit: number): Promise<Story<PressReleaseContent>[]> => {
+	if (env.source === 'local') {
+		return ((await readSeedStories()) as Story<PressReleaseContent>[])
+			.filter((s) => s.full_slug.startsWith('press/') && s.content.component === 'press_release')
+			.sort((a, b) => (b.content.date ?? '').localeCompare(a.content.date ?? ''))
+			.slice(0, limit);
+	}
+	return pressReleasesFromApi(limit);
+});
+
+/** Drops every cached published read, so the next request fetches the new content. */
+export async function revalidateContent(): Promise<void> {
+	await client?.flushCache();
+	revalidateTag(CONTENT_TAG, { expire: 0 });
 }

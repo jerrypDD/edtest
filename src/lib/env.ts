@@ -19,4 +19,6 @@ export const env = {
 	region: readRegion(process.env.STORYBLOK_REGION),
 	version: (process.env.STORYBLOK_VERSION === 'published' ? 'published' : 'draft') as ContentVersion,
 	source: (process.env.STORYBLOK_CONTENT_SOURCE === 'local' ? 'local' : 'api') as ContentSource,
+	/** Shared with the Storyblok webhook that calls /api/revalidate after a publish. */
+	revalidateSecret: process.env.STORYBLOK_REVALIDATE_SECRET ?? '',
 };

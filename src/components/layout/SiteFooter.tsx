@@ -1,3 +1,4 @@
+import { cacheLife } from 'next/cache';
 import Link from 'next/link';
 import { isExternalHref, linkHref, linkTarget } from '@/lib/link';
 import type { NavLinkBlock, SiteSettings } from '@/lib/types';
@@ -27,8 +28,16 @@ function LinkedInIcon() {
 	);
 }
 
-export default function SiteFooter({ settings }: { settings: SiteSettings | null }) {
+/** The clock is unstable during prerendering; the year is cached and refreshed daily. */
+async function currentYear(): Promise<number> {
+	'use cache';
+	cacheLife('days');
+	return new Date().getFullYear();
+}
+
+export default async function SiteFooter({ settings }: { settings: SiteSettings | null }) {
 	const name = siteName(settings);
+	const copyright = settings?.copyright || `© ${await currentYear()} ${name}`;
 	const contactLines = (settings?.contact_lines ?? '').split('\n').map((l) => l.trim()).filter(Boolean);
 	return (
 		<footer className={styles.footer}>
@@ -78,7 +87,7 @@ export default function SiteFooter({ settings }: { settings: SiteSettings | null
 					</div>
 				</div>
 				<div className={styles.bottom}>
-					<span className={styles.copyright}>{settings?.copyright || `© ${new Date().getFullYear()} ${name}`}</span>
+					<span className={styles.copyright}>{copyright}</span>
 					<div className={styles.legal}>
 						{settings?.legal_links?.map((item) => <FooterLink key={item._uid} item={item} className={styles.link} />)}
 					</div>
