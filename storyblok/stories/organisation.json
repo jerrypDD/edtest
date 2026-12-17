@@ -12,7 +12,7 @@
 					"filename": "/placeholders/hero-organisation.svg",
 					"alt": ""
 				},
-				"overlay": "soft"
+				"overlay": "none"
 			},
 			{
 				"component": "intro_text",

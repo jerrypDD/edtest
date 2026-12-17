@@ -15,7 +15,7 @@
 					"filename": "/placeholders/hero-press.svg",
 					"alt": ""
 				},
-				"overlay": "soft"
+				"overlay": "none"
 			},
 			{
 				"component": "press_list",

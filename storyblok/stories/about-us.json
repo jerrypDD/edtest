@@ -12,7 +12,7 @@
 					"filename": "/placeholders/hero-about.svg",
 					"alt": ""
 				},
-				"overlay": "soft"
+				"overlay": "none"
 			},
 			{
 				"component": "intro_text",

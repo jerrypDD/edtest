@@ -12,7 +12,7 @@
 					"filename": "/placeholders/hero-companies.svg",
 					"alt": ""
 				},
-				"overlay": "soft"
+				"overlay": "none"
 			},
 			{
 				"component": "intro_text",
