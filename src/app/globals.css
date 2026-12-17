@@ -200,7 +200,7 @@ button {
 /* ---------- scroll reveal ---------- */
 
 /* Hidden only once the bootstrap script in layout.tsx has flagged that JavaScript runs. */
-html[data-js] [data-reveal] {
+html[data-js] [data-reveal]:not([data-revealed]) {
 	opacity: 0;
 }
 
