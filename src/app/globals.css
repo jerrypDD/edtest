@@ -199,8 +199,12 @@ button {
 
 /* ---------- scroll reveal ---------- */
 
-[data-reveal] {
+/* Hidden only once the bootstrap script in layout.tsx has flagged that JavaScript runs. */
+html[data-js] [data-reveal] {
 	opacity: 0;
+}
+
+[data-reveal] {
 	transition-property: opacity, transform;
 	transition-duration: var(--reveal-duration, 700ms);
 	transition-delay: var(--reveal-delay, 0ms);

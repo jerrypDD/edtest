@@ -31,16 +31,22 @@ async function Footer() {
 	return <SiteFooter settings={story.content} />;
 }
 
+/**
+ * Starts the scroll reveal as soon as the HTML is parsed, long before the
+ * bundle hydrates, so content never waits for JavaScript. The `data-js` flag
+ * is what globals.css keys the hidden state on, so without JavaScript nothing
+ * is hidden. Reveal.tsx takes over the same elements after hydration.
+ */
+const REVEAL_BOOTSTRAP = `(function(){var d=document.documentElement;d.setAttribute('data-js','');if(!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.setAttribute('data-revealed','');io.unobserve(e.target)}})},{rootMargin:'0px 0px -5% 0px'});document.querySelectorAll('[data-reveal]').forEach(function(el){io.observe(el)})})();`;
+
 export default function RootLayout({ children }: LayoutProps<'/'>) {
 	return (
 		<html lang="en" className={fontSans.variable}>
 			<body>
-				<noscript>
-					<style>{`[data-reveal]{opacity:1;transform:none}`}</style>
-				</noscript>
 				<Header />
 				<main id="main">{children}</main>
 				<Footer />
+				<script dangerouslySetInnerHTML={{ __html: REVEAL_BOOTSTRAP }} />
 			</body>
 		</html>
 	);
