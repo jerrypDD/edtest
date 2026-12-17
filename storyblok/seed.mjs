@@ -102,7 +102,7 @@ const person = (name, role, bio) =>
 		bio: doc(p(bio)),
 	});
 
-const hero = (heading, imageName) => blok('hero_sub', { heading, image: img(`hero-${imageName}`, ''), overlay: 'soft' });
+const hero = (heading, imageName) => blok('hero_sub', { heading, image: img(`hero-${imageName}`, ''), overlay: 'none' });
 const intro = (text) => blok('intro_text', { text, align: 'center' });
 
 const GROUP_MANAGEMENT = [
@@ -236,7 +236,7 @@ const stories = [
 		'Home',
 		'home',
 		[
-			blok('hero_home', { heading: 'Joyful learning and passionate creativity', image: img('hero-home'), overlay: 'soft' }),
+			blok('hero_home', { heading: 'Joyful learning and passionate creativity', image: img('hero-home'), overlay: 'none' }),
 			intro(
 				'Eduviva Group is a leading European player in the educational and arts & crafts sectors. Our business units are clear market leaders across the Nordic and Benelux countries.',
 			),

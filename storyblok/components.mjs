@@ -20,7 +20,7 @@ const bloks = (display_name, component_whitelist, extra = {}) => ({ type: 'bloks
 const tab = (display_name, keys) => ({ type: 'tab', display_name, keys });
 
 const BACKGROUND = ['background', option('Background', [['plain', 'Plain'], ['tinted', 'Tinted']], 'plain')];
-const OVERLAY = ['overlay', option('Image overlay', [['none', 'None'], ['soft', 'Soft'], ['strong', 'Strong']], 'soft')];
+const OVERLAY = ['overlay', option('Image overlay', [['none', 'None'], ['soft', 'Soft'], ['strong', 'Strong']], 'none')];
 
 const nestable = (name, display_name, schema, extra = {}) => ({ name, display_name, is_root: false, is_nestable: true, schema, ...extra });
 const section = (name, display_name, schema, extra = {}) =>
