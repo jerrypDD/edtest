@@ -11,16 +11,18 @@
 	align-items: center;
 }
 
-.grid[data-side='left'] .text {
-	order: 2;
-}
-
 .text {
+	grid-column: 1;
 	display: flex;
 	flex-direction: column;
 	align-items: flex-start;
 	width: 100%;
 	max-width: var(--container-text);
+}
+
+/* The image is out of the grid flow, so the text has to pick the opposite column itself. */
+.grid[data-side='left'] .text {
+	grid-column: 2;
 }
 
 .body {
@@ -66,7 +68,7 @@
 	}
 
 	.grid[data-side='left'] .text {
-		order: 1;
+		grid-column: 1;
 	}
 
 	.text {
