@@ -1,16 +1,4 @@
 {
-	"/placeholders/hero-about.svg": {
-		"id": 253228197440766,
-		"filename": "https://a.storyblok.com/f/297300613862133/1920x1080/8f124fc4c2/hero-about.svg"
-	},
-	"/placeholders/about-mission.svg": {
-		"id": 253228203162879,
-		"filename": "https://a.storyblok.com/f/297300613862133/1200x1200/d5cc554a82/about-mission.svg"
-	},
-	"/placeholders/about-vision.svg": {
-		"id": 253228207865088,
-		"filename": "https://a.storyblok.com/f/297300613862133/1200x1200/93f1d0c1f9/about-vision.svg"
-	},
 	"/placeholders/icon-ownership.svg": {
 		"id": 253228212403457,
 		"filename": "https://a.storyblok.com/f/297300613862133/160x160/99977bd0af/icon-ownership.svg"
@@ -22,50 +10,6 @@
 	"/placeholders/icon-joy.svg": {
 		"id": 253228221349124,
 		"filename": "https://a.storyblok.com/f/297300613862133/160x160/959ffb7a0b/icon-joy.svg"
-	},
-	"/placeholders/hero-home.svg": {
-		"id": 253228225498373,
-		"filename": "https://a.storyblok.com/f/297300613862133/1920x1080/fc9463dae3/hero-home.svg"
-	},
-	"/placeholders/home-future.svg": {
-		"id": 253228229901575,
-		"filename": "https://a.storyblok.com/f/297300613862133/1200x1200/8a9f300f20/home-future.svg"
-	},
-	"/placeholders/company-lekolar.svg": {
-		"id": 253228234579208,
-		"filename": "https://a.storyblok.com/f/297300613862133/800x800/7f04bda712/company-lekolar.svg"
-	},
-	"/placeholders/company-heutink.svg": {
-		"id": 253228238982409,
-		"filename": "https://a.storyblok.com/f/297300613862133/800x800/3819e1af10/company-heutink.svg"
-	},
-	"/placeholders/company-baert.svg": {
-		"id": 253228243963146,
-		"filename": "https://a.storyblok.com/f/297300613862133/800x800/402f80eb70/company-baert.svg"
-	},
-	"/placeholders/company-tts.svg": {
-		"id": 253228248120587,
-		"filename": "https://a.storyblok.com/f/297300613862133/800x800/4c0a663b88/company-tts.svg"
-	},
-	"/placeholders/company-eduviva-international.svg": {
-		"id": 253228252462348,
-		"filename": "https://a.storyblok.com/f/297300613862133/800x800/a08775d108/company-eduviva-international.svg"
-	},
-	"/placeholders/company-panduro.svg": {
-		"id": 253228256976141,
-		"filename": "https://a.storyblok.com/f/297300613862133/800x800/6fa451ded0/company-panduro.svg"
-	},
-	"/placeholders/company-pulebo.svg": {
-		"id": 253228261719310,
-		"filename": "https://a.storyblok.com/f/297300613862133/800x800/a4b9419730/company-pulebo.svg"
-	},
-	"/placeholders/home-sustainability.svg": {
-		"id": 253228266044687,
-		"filename": "https://a.storyblok.com/f/297300613862133/1200x1200/504af5acf5/home-sustainability.svg"
-	},
-	"/placeholders/hero-organisation.svg": {
-		"id": 253228270591248,
-		"filename": "https://a.storyblok.com/f/297300613862133/1920x1080/0c84338daf/hero-organisation.svg"
 	},
 	"/placeholders/person-01.svg": {
 		"id": 253228275637521,
@@ -119,14 +63,6 @@
 		"id": 253228330044707,
 		"filename": "https://a.storyblok.com/f/297300613862133/600x750/c9496e581e/person-13.svg"
 	},
-	"/placeholders/hero-companies.svg": {
-		"id": 253228334390564,
-		"filename": "https://a.storyblok.com/f/297300613862133/1920x1080/4a8842fd96/hero-companies.svg"
-	},
-	"/placeholders/hero-press.svg": {
-		"id": 253228337888549,
-		"filename": "https://a.storyblok.com/f/297300613862133/1920x1080/7b3632b2ff/hero-press.svg"
-	},
 	"/placeholders/press-01.svg": {
 		"id": 253228342525222,
 		"filename": "https://a.storyblok.com/f/297300613862133/1200x750/4c24c793bc/press-01.svg"
@@ -143,10 +79,6 @@
 		"id": 253228355992873,
 		"filename": "https://a.storyblok.com/f/297300613862133/1200x750/69cf71d35f/press-04.svg"
 	},
-	"/placeholders/hero-sustainability.svg": {
-		"id": 253228360641834,
-		"filename": "https://a.storyblok.com/f/297300613862133/1920x1080/7d5bb3fcbf/hero-sustainability.svg"
-	},
 	"/placeholders/icon-planet.svg": {
 		"id": 253228364221739,
 		"filename": "https://a.storyblok.com/f/297300613862133/160x160/0cabb9ac3e/icon-planet.svg"
@@ -158,5 +90,213 @@
 	"/placeholders/icon-people.svg": {
 		"id": 253228372819245,
 		"filename": "https://a.storyblok.com/f/297300613862133/160x160/8bb1974ffa/icon-people.svg"
+	},
+	"/placeholders/hero-about.svg": {
+		"id": 253234765648880,
+		"filename": "https://a.storyblok.com/f/297300613862133/3000x1055/ea483c1f1e/hero-about.jpg"
+	},
+	"/placeholders/about-mission.svg": {
+		"id": 253234772947953,
+		"filename": "https://a.storyblok.com/f/297300613862133/1492x1001/95fc83d801/about-mission.jpg"
+	},
+	"/placeholders/about-vision.svg": {
+		"id": 253234778026994,
+		"filename": "https://a.storyblok.com/f/297300613862133/1500x1001/bd9eee3eb6/about-vision.jpg"
+	},
+	"/placeholders/icon-entrepreneurship.svg": {
+		"id": 253234784850931,
+		"filename": "https://a.storyblok.com/f/297300613862133/24x24/0da761362f/icon-entrepreneurship.svg"
+	},
+	"/placeholders/icon-team-play.svg": {
+		"id": 253234789016564,
+		"filename": "https://a.storyblok.com/f/297300613862133/24x24/56b6839ab8/icon-team-play.svg"
+	},
+	"/placeholders/icon-have-fun.svg": {
+		"id": 253234793214965,
+		"filename": "https://a.storyblok.com/f/297300613862133/24x24/7e052709ee/icon-have-fun.svg"
+	},
+	"/placeholders/hero-home.svg": {
+		"id": 253234797556726,
+		"filename": "https://a.storyblok.com/f/297300613862133/3000x1055/596549585d/hero-home.jpg"
+	},
+	"/placeholders/home-future.svg": {
+		"id": 253234802672631,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x903/9858585f09/home-future.jpg"
+	},
+	"/placeholders/company-lekolar-tile.svg": {
+		"id": 253234807456760,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x500/0a8f1438ad/company-lekolar-tile.jpg"
+	},
+	"/placeholders/company-heutink-tile.svg": {
+		"id": 253234812322809,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x500/af0b811a49/company-heutink-tile.jpg"
+	},
+	"/placeholders/company-baert-tile.svg": {
+		"id": 253234816091131,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x500/3db3da499a/company-baert-tile.jpg"
+	},
+	"/placeholders/company-tts-tile.svg": {
+		"id": 253234820531196,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x500/50703cc7d5/company-tts-tile.jpg"
+	},
+	"/placeholders/company-eduviva-international-tile.svg": {
+		"id": 253234825372669,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x500/c1b0741a87/company-eduviva-international-tile.jpg"
+	},
+	"/placeholders/company-panduro-tile.svg": {
+		"id": 253234829358078,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x500/7fa816f9e0/company-panduro-tile.jpg"
+	},
+	"/placeholders/company-pulebo-tile.svg": {
+		"id": 253234833531903,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x500/a65d971691/company-pulebo-tile.jpg"
+	},
+	"/placeholders/home-sustainability.svg": {
+		"id": 253234837505024,
+		"filename": "https://a.storyblok.com/f/297300613862133/1500x1083/c07222e4c5/home-sustainability.jpg"
+	},
+	"/placeholders/hero-organisation.svg": {
+		"id": 253234841818113,
+		"filename": "https://a.storyblok.com/f/297300613862133/3000x1055/7933be814d/hero-organisation.jpg"
+	},
+	"/placeholders/person-david-persson.svg": {
+		"id": 253234846225412,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x1000/5ac5994ef9/person-david-persson.jpg"
+	},
+	"/placeholders/person-max-bokander.svg": {
+		"id": 253234850874375,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x1000/ec060b8a24/person-max-bokander.jpg"
+	},
+	"/placeholders/person-mattias-johansson.svg": {
+		"id": 253234858419208,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x1000/6c455a395e/person-mattias-johansson.jpg"
+	},
+	"/placeholders/person-marcel-heuver.svg": {
+		"id": 253234862629897,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x1000/e6a5a19b99/person-marcel-heuver.jpg"
+	},
+	"/placeholders/person-celine-marechal.svg": {
+		"id": 253234866856970,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x1000/94f8b05a16/person-celine-marechal.jpg"
+	},
+	"/placeholders/person-richard-wildgoose.svg": {
+		"id": 253234870928396,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x1000/f658eca9de/person-richard-wildgoose.jpg"
+	},
+	"/placeholders/person-philip-mossinger.svg": {
+		"id": 253234874872845,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x1000/9022076911/person-philip-mossinger.jpg"
+	},
+	"/placeholders/person-jinny-wang.svg": {
+		"id": 253234879038478,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x1000/49527a92f1/person-jinny-wang.jpg"
+	},
+	"/placeholders/person-hanna-bremander.svg": {
+		"id": 253234883027983,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x1000/887310746d/person-hanna-bremander.jpg"
+	},
+	"/placeholders/person-scarlett-roa.svg": {
+		"id": 253234887181328,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x1000/7cc4b88d2d/person-scarlett-roa.jpg"
+	},
+	"/placeholders/person-rickard-kemfors.svg": {
+		"id": 253234891121681,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x1000/d38df24d8c/person-rickard-kemfors.jpg"
+	},
+	"/placeholders/person-david-oscarsson.svg": {
+		"id": 253234895311890,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x1000/4ec8e3acbd/person-david-oscarsson.jpg"
+	},
+	"/placeholders/person-catarina-fagerholm.svg": {
+		"id": 253234899362835,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x1000/8813558300/person-catarina-fagerholm.jpg"
+	},
+	"/placeholders/person-daniel-de-jonge.svg": {
+		"id": 253234903680020,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x1000/4b3ac3936a/person-daniel-de-jonge.jpg"
+	},
+	"/placeholders/person-mimmi-hedelin.svg": {
+		"id": 253234907952149,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x1000/9a8a59aa18/person-mimmi-hedelin.jpg"
+	},
+	"/placeholders/person-mats-jonsson.svg": {
+		"id": 253234912072726,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x1000/4b225ee419/person-mats-jonsson.jpg"
+	},
+	"/placeholders/person-fredrik-karlsson.svg": {
+		"id": 253234916148247,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x1000/80fbba7593/person-fredrik-karlsson.jpg"
+	},
+	"/placeholders/person-max-odqvist.svg": {
+		"id": 253234920502296,
+		"filename": "https://a.storyblok.com/f/297300613862133/4598x2960/e98c78991e/person-max-odqvist.jpg"
+	},
+	"/placeholders/person-per-stromberg.svg": {
+		"id": 253234926277659,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x1000/d9c4f29c91/person-per-stromberg.jpg"
+	},
+	"/placeholders/hero-companies.svg": {
+		"id": 253234930504732,
+		"filename": "https://a.storyblok.com/f/297300613862133/3000x1055/02eb50b063/hero-companies.jpg"
+	},
+	"/placeholders/company-lekolar.svg": {
+		"id": 253234934666269,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x378/fa206ba8d1/company-lekolar.jpg"
+	},
+	"/placeholders/company-heutink.svg": {
+		"id": 253234938700831,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x378/167a6484f2/company-heutink.jpg"
+	},
+	"/placeholders/company-baert.svg": {
+		"id": 253234942862368,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x378/92c4da6d99/company-baert.jpg"
+	},
+	"/placeholders/company-tts.svg": {
+		"id": 253234947142691,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x378/acf1c114ba/company-tts.jpg"
+	},
+	"/placeholders/company-eduviva-international.svg": {
+		"id": 253234950186020,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x378/8aa56986e6/company-eduviva-international.jpg"
+	},
+	"/placeholders/company-panduro.svg": {
+		"id": 253234954155046,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x378/00d20390d1/company-panduro.jpg"
+	},
+	"/placeholders/company-pulebo.svg": {
+		"id": 253234958357543,
+		"filename": "https://a.storyblok.com/f/297300613862133/1000x378/d19665dc1e/company-pulebo.jpg"
+	},
+	"/placeholders/hero-press.svg": {
+		"id": 253234962560040,
+		"filename": "https://a.storyblok.com/f/297300613862133/3000x1055/63e9c5829e/hero-press.jpg"
+	},
+	"/placeholders/logo.svg": {
+		"id": 253234966447145,
+		"filename": "https://a.storyblok.com/f/297300613862133/351x112/a354dbda41/logo.svg"
+	},
+	"/placeholders/logo-inverted.svg": {
+		"id": 253234969592874,
+		"filename": "https://a.storyblok.com/f/297300613862133/351x113/4ff6a7642a/logo-inverted.svg"
+	},
+	"/placeholders/hero-sustainability.svg": {
+		"id": 253234973844523,
+		"filename": "https://a.storyblok.com/f/297300613862133/3000x1055/5469bc2b7f/hero-sustainability.jpg"
+	},
+	"/placeholders/icon-blossoming-planet.svg": {
+		"id": 253234978104364,
+		"filename": "https://a.storyblok.com/f/297300613862133/400x400/ba5e372d65/icon-blossoming-planet.png"
+	},
+	"/placeholders/icon-blossoming-society.svg": {
+		"id": 253234982323245,
+		"filename": "https://a.storyblok.com/f/297300613862133/400x400/309c8f21ed/icon-blossoming-society.png"
+	},
+	"/placeholders/icon-blossoming-co-workers.svg": {
+		"id": 253234986472494,
+		"filename": "https://a.storyblok.com/f/297300613862133/400x400/16ec71f2e2/icon-blossoming-co-workers.png"
+	},
+	"/placeholders/esg-model.svg": {
+		"id": 253234990548015,
+		"filename": "https://a.storyblok.com/f/297300613862133/1500x1454/b830c0bd4b/esg-model.jpg"
 	}
 }

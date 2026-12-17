@@ -6,8 +6,8 @@
 		"body": [
 			{
 				"component": "hero_home",
-				"_uid": "hero_home-015",
-				"heading": "Where learning and creativity grow together",
+				"_uid": "hero_home-034",
+				"heading": "Joyful learning and passionate creativity",
 				"image": {
 					"filename": "/placeholders/hero-home.svg",
 					"alt": ""
@@ -16,14 +16,14 @@
 			},
 			{
 				"component": "intro_text",
-				"_uid": "intro_text-016",
-				"text": "A group of education and creative-materials companies serving educators and consumers across Northern Europe. Placeholder intro copy.",
+				"_uid": "intro_text-035",
+				"text": "Eduviva Group is a leading European player in the educational and arts & crafts sectors. Our business units are clear market leaders across the Nordic and Benelux countries.",
 				"align": "center"
 			},
 			{
 				"component": "text_image",
-				"_uid": "text_image-018",
-				"heading": "Built for what comes next",
+				"_uid": "text_image-037",
+				"heading": "Here for the future",
 				"body": {
 					"type": "doc",
 					"content": [
@@ -32,7 +32,20 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "“This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout.”"
+									"text": "\"We have obtained our market leading position together and we are firmly committed to our mission "
+								},
+								{
+									"type": "text",
+									"text": "to spark the passion to create and the joy to learn",
+									"marks": [
+										{
+											"type": "italic"
+										}
+									]
+								},
+								{
+									"type": "text",
+									"text": ". However, our achievements to date are easily eclipsed by the opportunities that lie ahead of us. I look forward to our continued journey towards a blossoming future.\""
 								}
 							]
 						},
@@ -41,7 +54,7 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "Firstname Lastname",
+									"text": "David Persson",
 									"marks": [
 										{
 											"type": "bold"
@@ -50,7 +63,7 @@
 								},
 								{
 									"type": "text",
-									"text": ", Group CEO"
+									"text": ", Eduviva Group CEO"
 								}
 							]
 						}
@@ -59,7 +72,7 @@
 				"buttons": [
 					{
 						"component": "button",
-						"_uid": "btn-017",
+						"_uid": "btn-036",
 						"label": "Read more",
 						"link": {
 							"linktype": "story",
@@ -77,14 +90,14 @@
 			},
 			{
 				"component": "logo_grid",
-				"_uid": "logo_grid-027",
+				"_uid": "logo_grid-046",
 				"heading": "Our companies",
 				"items": [
 					{
 						"component": "logo_item",
-						"_uid": "logo_item-019",
+						"_uid": "logo_item-038",
 						"image": {
-							"filename": "/placeholders/company-lekolar.svg",
+							"filename": "/placeholders/company-lekolar-tile.svg",
 							"alt": "Lekolar"
 						},
 						"label": "",
@@ -95,9 +108,9 @@
 					},
 					{
 						"component": "logo_item",
-						"_uid": "logo_item-020",
+						"_uid": "logo_item-039",
 						"image": {
-							"filename": "/placeholders/company-heutink.svg",
+							"filename": "/placeholders/company-heutink-tile.svg",
 							"alt": "Heutink"
 						},
 						"label": "",
@@ -108,9 +121,9 @@
 					},
 					{
 						"component": "logo_item",
-						"_uid": "logo_item-021",
+						"_uid": "logo_item-040",
 						"image": {
-							"filename": "/placeholders/company-baert.svg",
+							"filename": "/placeholders/company-baert-tile.svg",
 							"alt": "Baert"
 						},
 						"label": "",
@@ -121,9 +134,9 @@
 					},
 					{
 						"component": "logo_item",
-						"_uid": "logo_item-022",
+						"_uid": "logo_item-041",
 						"image": {
-							"filename": "/placeholders/company-tts.svg",
+							"filename": "/placeholders/company-tts-tile.svg",
 							"alt": "TTS Group"
 						},
 						"label": "",
@@ -134,9 +147,9 @@
 					},
 					{
 						"component": "logo_item",
-						"_uid": "logo_item-023",
+						"_uid": "logo_item-042",
 						"image": {
-							"filename": "/placeholders/company-eduviva-international.svg",
+							"filename": "/placeholders/company-eduviva-international-tile.svg",
 							"alt": "Eduviva International"
 						},
 						"label": "",
@@ -147,9 +160,9 @@
 					},
 					{
 						"component": "logo_item",
-						"_uid": "logo_item-024",
+						"_uid": "logo_item-043",
 						"image": {
-							"filename": "/placeholders/company-panduro.svg",
+							"filename": "/placeholders/company-panduro-tile.svg",
 							"alt": "Panduro"
 						},
 						"label": "",
@@ -160,9 +173,9 @@
 					},
 					{
 						"component": "logo_item",
-						"_uid": "logo_item-025",
+						"_uid": "logo_item-044",
 						"image": {
-							"filename": "/placeholders/company-pulebo.svg",
+							"filename": "/placeholders/company-pulebo-tile.svg",
 							"alt": "Pulebo"
 						},
 						"label": "",
@@ -175,7 +188,7 @@
 				"buttons": [
 					{
 						"component": "button",
-						"_uid": "btn-026",
+						"_uid": "btn-045",
 						"label": "Read more",
 						"link": {
 							"linktype": "story",
@@ -187,7 +200,7 @@
 			},
 			{
 				"component": "text_image",
-				"_uid": "text_image-029",
+				"_uid": "text_image-048",
 				"heading": "Committed to sustainability",
 				"body": {
 					"type": "doc",
@@ -197,7 +210,7 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+									"text": "We are committed to understanding the full impact of our actions and products so we can make informed decisions and act accordingly. While we are proud of what we have accomplished so far, our journey doesn’t end here. We are continuously working to enhance and advance our sustainability efforts."
 								}
 							]
 						}
@@ -206,7 +219,7 @@
 				"buttons": [
 					{
 						"component": "button",
-						"_uid": "btn-028",
+						"_uid": "btn-047",
 						"label": "Read more",
 						"link": {
 							"linktype": "story",
@@ -224,6 +237,6 @@
 			}
 		],
 		"seo_title": "Home",
-		"seo_description": "Placeholder meta description for the home page."
+		"seo_description": "Eduviva, headquartered in Osby, Sweden, is a leading European player in the education, arts, and crafts sectors. Its subsidiaries—Lekolar, Heutink, Panduro, and Playbox—are market leaders in their respective markets across the Nordics and Benelux countries."
 	}
 }

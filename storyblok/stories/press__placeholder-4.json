@@ -53,12 +53,12 @@
 						},
 						{
 							"type": "text",
-							"text": "info@example.com",
+							"text": "info@eduviva.com",
 							"marks": [
 								{
 									"type": "link",
 									"attrs": {
-										"href": "info@example.com",
+										"href": "info@eduviva.com",
 										"linktype": "email",
 										"target": null
 									}

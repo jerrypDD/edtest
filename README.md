@@ -38,7 +38,7 @@ with the same base name (any extension) into `storyblok/assets/` and the asset
 push uploads that file instead of the placeholder. `storyblok/asset-map.json`
 records what has been uploaded; delete an entry to re-upload it.
 
-The seed copy is placeholder text. Edit `storyblok/seed.mjs` and run
+The seed copy is the live site's (eduvivagroup.com); only the press releases are placeholders. Edit `storyblok/seed.mjs` and run
 `node storyblok/seed.mjs` to regenerate the JSON, or edit the stories in
 Storyblok once pushed.
 

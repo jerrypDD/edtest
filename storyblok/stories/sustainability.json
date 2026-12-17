@@ -6,7 +6,7 @@
 		"body": [
 			{
 				"component": "hero_sub",
-				"_uid": "hero_sub-074",
+				"_uid": "hero_sub-080",
 				"heading": "Sustainability",
 				"image": {
 					"filename": "/placeholders/hero-sustainability.svg",
@@ -16,52 +16,52 @@
 			},
 			{
 				"component": "intro_text",
-				"_uid": "intro_text-075",
-				"text": "Sustainability is fundamental to how the group operates. Placeholder intro copy.",
+				"_uid": "intro_text-081",
+				"text": "Sustainability is fundamental to our operations. It’s about creating safe, high-quality and sustainable products and learning environments.",
 				"align": "center"
 			},
 			{
 				"component": "card_grid",
-				"_uid": "card_grid-079",
+				"_uid": "card_grid-085",
 				"heading": "",
-				"intro": "The sustainability work rests on three areas. Placeholder intro.",
+				"intro": "Eduviva Group’s sustainability work is based on three overarching areas and reflects our ambition for a fair and sustainable value chain and passionate co-workers.",
 				"cards": [
 					{
 						"component": "icon_card",
-						"_uid": "icon_card-076",
+						"_uid": "icon_card-082",
 						"icon": {
-							"filename": "/placeholders/icon-planet.svg",
+							"filename": "/placeholders/icon-blossoming-planet.svg",
 							"alt": ""
 						},
-						"heading": "Planet",
-						"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+						"heading": "Blossoming planet",
+						"text": "We strive for circularity and ensuring a sustainable practice, taking responsibility for our environmental footprint and to reducing our emissions."
 					},
 					{
 						"component": "icon_card",
-						"_uid": "icon_card-077",
+						"_uid": "icon_card-083",
 						"icon": {
-							"filename": "/placeholders/icon-society.svg",
+							"filename": "/placeholders/icon-blossoming-society.svg",
 							"alt": ""
 						},
-						"heading": "Society",
-						"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+						"heading": "Blossoming society",
+						"text": "We strive to create a better society by conducting ethical and responsible business throughout our value chain and by making direct social impact via our presence around the globe."
 					},
 					{
 						"component": "icon_card",
-						"_uid": "icon_card-078",
+						"_uid": "icon_card-084",
 						"icon": {
-							"filename": "/placeholders/icon-people.svg",
+							"filename": "/placeholders/icon-blossoming-co-workers.svg",
 							"alt": ""
 						},
-						"heading": "People",
-						"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+						"heading": "Blossoming co-workers",
+						"text": "Our co-workers are our greatest asset, and we enable them to thrive as individuals and collectively by empowerment and a tolerant learning environment."
 					}
 				],
 				"background": "tinted"
 			},
 			{
 				"component": "rich_text",
-				"_uid": "rich_text-080",
+				"_uid": "rich_text-086",
 				"body": {
 					"type": "doc",
 					"content": [
@@ -73,7 +73,7 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "ESG model"
+									"text": "Eduviva ESG model"
 								}
 							]
 						},
@@ -81,7 +81,7 @@
 							"type": "image",
 							"attrs": {
 								"src": "/placeholders/esg-model.svg",
-								"alt": "ESG model placeholder"
+								"alt": "Eduviva ESG model"
 							}
 						},
 						{
@@ -89,7 +89,7 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "For more information, see:"
+									"text": "For more information about our sustainability journey, please see:"
 								}
 							]
 						},
@@ -98,12 +98,12 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "Sustainability report (placeholder link)",
+									"text": "Hållbarhetsrapport Eduviva Group 2025",
 									"marks": [
 										{
 											"type": "link",
 											"attrs": {
-												"href": "#",
+												"href": "https://cdn.prod.website-files.com/6729f8f92520358e08dd1973/69e75c117a4a2f6b4630fb5f_Eduviva%20Group%20H%C3%A5llbarhetsrapport%202025%20SE.pdf",
 												"linktype": "url",
 												"target": "_blank"
 											}
@@ -117,12 +117,12 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "Hållbarhetsrapport (placeholder link)",
+									"text": "Sustainability Report Eduviva Group 2025",
 									"marks": [
 										{
 											"type": "link",
 											"attrs": {
-												"href": "#",
+												"href": "https://cdn.prod.website-files.com/6729f8f92520358e08dd1973/69e75c11f27077440543d711_Eduviva%20Group%20Sustainability%20report%202025%20ENG.pdf",
 												"linktype": "url",
 												"target": "_blank"
 											}
@@ -139,6 +139,6 @@
 			}
 		],
 		"seo_title": "Sustainability",
-		"seo_description": "Placeholder meta description for the sustainability page."
+		"seo_description": "At Eduviva, we’ve been working on sustainability for many years. Sustainability work is much more than a hygiene factor for us and we do significantly more than the law requires."
 	}
 }

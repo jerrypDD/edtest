@@ -6,7 +6,7 @@
 		"body": [
 			{
 				"component": "rich_text",
-				"_uid": "rich_text-084",
+				"_uid": "rich_text-090",
 				"heading": "Cookies",
 				"body": {
 					"type": "doc",
@@ -16,7 +16,7 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+									"text": "We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services."
 								}
 							]
 						},
@@ -28,7 +28,7 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "Necessary cookies"
+									"text": "General cookies"
 								}
 							]
 						},
@@ -37,19 +37,7 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "This is placeholder copy. Replace it in Storyblok with the final text for this section."
-								}
-							]
-						},
-						{
-							"type": "heading",
-							"attrs": {
-								"level": 4
-							},
-							"content": [
-								{
-									"type": "text",
-									"text": "Statistics cookies"
+									"text": "Cookies are small text files that can be used by websites to make a user's experience more efficient."
 								}
 							]
 						},
@@ -58,19 +46,7 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "This is placeholder copy. Replace it in Storyblok with the final text for this section."
-								}
-							]
-						},
-						{
-							"type": "heading",
-							"attrs": {
-								"level": 4
-							},
-							"content": [
-								{
-									"type": "text",
-									"text": "Preference cookies"
+									"text": "The law states that we can store cookies on your device if they are strictly necessary for the operation of this site. For all other types of cookies we need your permission."
 								}
 							]
 						},
@@ -79,19 +55,7 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "This is placeholder copy. Replace it in Storyblok with the final text for this section."
-								}
-							]
-						},
-						{
-							"type": "heading",
-							"attrs": {
-								"level": 4
-							},
-							"content": [
-								{
-									"type": "text",
-									"text": "Marketing cookies"
+									"text": "This site uses different types of cookies. Some cookies are placed by third party services that appear on our pages."
 								}
 							]
 						},
@@ -100,7 +64,7 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "This is placeholder copy. Replace it in Storyblok with the final text for this section."
+									"text": "You can at any time change or withdraw your consent from the Cookie Declaration on our website."
 								}
 							]
 						},
@@ -109,7 +73,16 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "Read more in our "
+									"text": "Learn more about who we are, how you can contact us and how we process personal data in our Privacy Policy."
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "Learn more about who we are, how you can contact us and how we process personal data in our "
 								},
 								{
 									"type": "text",
@@ -130,6 +103,120 @@
 									"text": "."
 								}
 							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "Please state your consent ID and date when you contact us regarding your consent."
+								}
+							]
+						},
+						{
+							"type": "heading",
+							"attrs": {
+								"level": 4
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Necessary cookies"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "Necessary cookies help make a website usable by enabling basic functions like page navigation and access to secure areas of the website. The website cannot function properly without these cookies."
+								}
+							]
+						},
+						{
+							"type": "heading",
+							"attrs": {
+								"level": 4
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Statistics cookies"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "Statistic cookies help website owners to understand how visitors interact with websites by collecting and reporting information anonymously."
+								}
+							]
+						},
+						{
+							"type": "heading",
+							"attrs": {
+								"level": 4
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Preference cookies"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "Preference cookies enable a website to remember information that changes the way the website behaves or looks, like your preferred language or the region that you are in."
+								}
+							]
+						},
+						{
+							"type": "heading",
+							"attrs": {
+								"level": 4
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Marketing cookies"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "Marketing cookies are used to track visitors across websites. The intention is to display ads that are relevant and engaging for the individual user and thereby more valuable for publishers and third party advertisers."
+								}
+							]
+						},
+						{
+							"type": "heading",
+							"attrs": {
+								"level": 4
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Unclassified cookies"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "Unclassified cookies are cookies that we are in the process of classifying, together with the providers of individual cookies."
+								}
+							]
 						}
 					]
 				},
@@ -138,6 +225,7 @@
 				"background": "plain"
 			}
 		],
-		"seo_title": "Cookies"
+		"seo_title": "Cookies",
+		"seo_description": "Read our privacy policy."
 	}
 }

@@ -6,7 +6,7 @@
 		"body": [
 			{
 				"component": "hero_sub",
-				"_uid": "hero_sub-057",
+				"_uid": "hero_sub-063",
 				"heading": "Our companies",
 				"image": {
 					"filename": "/placeholders/hero-companies.svg",
@@ -16,17 +16,17 @@
 			},
 			{
 				"component": "intro_text",
-				"_uid": "intro_text-058",
-				"text": "The group consists of seven business units. Placeholder intro copy.",
+				"_uid": "intro_text-064",
+				"text": "The Eduviva Group consists of seven business units; Lekolar, Heutink, Baert, TTS, Eduviva International, Panduro and Pulebo. Together we have more than 2 000 co-workers worldwide.",
 				"align": "center"
 			},
 			{
 				"component": "company_list",
-				"_uid": "company_list-073",
+				"_uid": "company_list-079",
 				"companies": [
 					{
 						"component": "company",
-						"_uid": "company-060",
+						"_uid": "company-066",
 						"name": "Lekolar",
 						"logo": {
 							"filename": "/placeholders/company-lekolar.svg",
@@ -40,7 +40,7 @@
 									"content": [
 										{
 											"type": "text",
-											"text": "Lekolar: This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+											"text": "Lekolar, headquartered in Osby, Sweden, is the Nordic market leader in learning materials and learning spaces for educators. With heritage in Brio, Lekolar became an independent company in 2004. The company currently offers more than 40,000 products across two main business areas. The “Learn, Create & Play” business area providing educational material whereas “Learning Spaces” offers furniture for educational environments as well as playground equipment and outdoor products."
 										}
 									]
 								}
@@ -49,7 +49,7 @@
 						"buttons": [
 							{
 								"component": "button",
-								"_uid": "btn-059",
+								"_uid": "btn-065",
 								"label": "Visit Lekolar",
 								"link": {
 									"linktype": "url",
@@ -62,7 +62,7 @@
 					},
 					{
 						"component": "company",
-						"_uid": "company-062",
+						"_uid": "company-068",
 						"name": "Heutink",
 						"logo": {
 							"filename": "/placeholders/company-heutink.svg",
@@ -76,7 +76,7 @@
 									"content": [
 										{
 											"type": "text",
-											"text": "Heutink: This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+											"text": "Heutink, headquartered in Nijverdal, Netherland, was founded in 1911 and is the Dutch market leader in learning materials and learning spaces for educators. Through its subsidiaries and well known brands like Educo and Nienhuis Montessori, the company offers a comprehensive range of educational tools and resources to the domestic market as well as internationally with sales in over 80 countries."
 										}
 									]
 								}
@@ -85,7 +85,7 @@
 						"buttons": [
 							{
 								"component": "button",
-								"_uid": "btn-061",
+								"_uid": "btn-067",
 								"label": "Visit Heutink",
 								"link": {
 									"linktype": "url",
@@ -98,7 +98,7 @@
 					},
 					{
 						"component": "company",
-						"_uid": "company-064",
+						"_uid": "company-070",
 						"name": "Baert",
 						"logo": {
 							"filename": "/placeholders/company-baert.svg",
@@ -112,7 +112,7 @@
 									"content": [
 										{
 											"type": "text",
-											"text": "Baert: This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+											"text": "Baert and its associated brands like Interoffice & Hageland Educatief, is a leading Belgian provider of educational products, learning materials, and furniture for schools and childcare environments. With more than a century of experience, Baert supports educators with high-quality solutions that inspire learning, creativity, and development. Headquartered in Ternat, Belgium, the company has built a strong position in the education sector through its broad offering, deep expertise, and close customer relationships."
 										}
 									]
 								}
@@ -121,7 +121,7 @@
 						"buttons": [
 							{
 								"component": "button",
-								"_uid": "btn-063",
+								"_uid": "btn-069",
 								"label": "Visit Baert",
 								"link": {
 									"linktype": "url",
@@ -134,7 +134,7 @@
 					},
 					{
 						"component": "company",
-						"_uid": "company-066",
+						"_uid": "company-072",
 						"name": "TTS Group",
 						"logo": {
 							"filename": "/placeholders/company-tts.svg",
@@ -148,7 +148,7 @@
 									"content": [
 										{
 											"type": "text",
-											"text": "TTS Group: This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+											"text": "TTS Group, headquartered in Nottinghamshire, England was founded in 1985 and is a leading provider of educational resources and learning environments for schools, nurseries, and early years settings. Through its strong portfolio of own developed products, TTS offers a comprehensive range of products, services and expertise that support teaching, learning and child development. Serving educators across the UK and internationally, TTS is committed to innovation, quality and helping create inspiring environments where children can learn, develop and thrive."
 										}
 									]
 								}
@@ -157,8 +157,8 @@
 						"buttons": [
 							{
 								"component": "button",
-								"_uid": "btn-065",
-								"label": "Visit TTS Group",
+								"_uid": "btn-071",
+								"label": "Visit TTS",
 								"link": {
 									"linktype": "url",
 									"url": "https://www.tts-group.co.uk/",
@@ -170,7 +170,7 @@
 					},
 					{
 						"component": "company",
-						"_uid": "company-068",
+						"_uid": "company-074",
 						"name": "Eduviva International",
 						"logo": {
 							"filename": "/placeholders/company-eduviva-international.svg",
@@ -184,7 +184,7 @@
 									"content": [
 										{
 											"type": "text",
-											"text": "Eduviva International: This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+											"text": "Eduviva International is the group's dedicated international business, uniting the strengths of TTS, Heutink International and Playbox to serve educational and retail markets around the world. With exports to over 100 countries, Eduviva International provides a comprehensive range of art & craft, learning materials, educational resources and classroom solutions, helping retailers & educators to create inspiring, engaging and effective learning environments either at home or in the classroom. Backed by decades of expertise and a portfolio of renowned brands, the business is committed to spark the passion to create and the joy to learn globally."
 										}
 									]
 								}
@@ -193,11 +193,11 @@
 						"buttons": [
 							{
 								"component": "button",
-								"_uid": "btn-067",
+								"_uid": "btn-073",
 								"label": "Contact",
 								"link": {
 									"linktype": "email",
-									"email": "info@example.com"
+									"email": "info@eduviva.com"
 								},
 								"variant": "primary"
 							}
@@ -205,7 +205,7 @@
 					},
 					{
 						"component": "company",
-						"_uid": "company-070",
+						"_uid": "company-076",
 						"name": "Panduro",
 						"logo": {
 							"filename": "/placeholders/company-panduro.svg",
@@ -219,7 +219,7 @@
 									"content": [
 										{
 											"type": "text",
-											"text": "Panduro: This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+											"text": "Panduro, headquartered in Malmö, Sweden, was founded when members of the Panduro family began manufacturing souvenirs and jewelry in post-war Denmark. The business expanded and began selling hobby materials to the public sector. In 1955 the first store was opened in Copenhagen, Denmark. Today, Panduro and its Benelux subsidiary Pipoos are market leaders of arts & crafts material with more than 100 stores and online sales across seven markets."
 										}
 									]
 								}
@@ -228,7 +228,7 @@
 						"buttons": [
 							{
 								"component": "button",
-								"_uid": "btn-069",
+								"_uid": "btn-075",
 								"label": "Visit Panduro",
 								"link": {
 									"linktype": "url",
@@ -241,7 +241,7 @@
 					},
 					{
 						"component": "company",
-						"_uid": "company-072",
+						"_uid": "company-078",
 						"name": "Pulebo",
 						"logo": {
 							"filename": "/placeholders/company-pulebo.svg",
@@ -255,7 +255,7 @@
 									"content": [
 										{
 											"type": "text",
-											"text": "Pulebo: This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+											"text": "Our subsidiary Pulebo, based in Hangzhou, China is responsible for the Group’s sourcing in Asia. Through its sophisticated network of suppliers, Pulebo offers direct sourcing opportunities across Asia for all Business Units of the Group. The organization consist of a team of more than 25 people specialized in supply chain management, carrying out tasks throughout the full value chain such as risk assessments, quality control and freight consolidation which offers great value to all units of the group."
 										}
 									]
 								}
@@ -264,11 +264,11 @@
 						"buttons": [
 							{
 								"component": "button",
-								"_uid": "btn-071",
+								"_uid": "btn-077",
 								"label": "Contact",
 								"link": {
 									"linktype": "email",
-									"email": "info@example.com"
+									"email": "info@eduviva.com"
 								},
 								"variant": "primary"
 							}
@@ -278,6 +278,6 @@
 			}
 		],
 		"seo_title": "Our companies",
-		"seo_description": "Placeholder meta description for the companies page."
+		"seo_description": "Our companies—Lekolar, Heutink, Panduro, and Playbox—are market leaders in their respective markets across the Nordics and Benelux countries."
 	}
 }

@@ -6,7 +6,7 @@
 		"body": [
 			{
 				"component": "hero_sub",
-				"_uid": "hero_sub-030",
+				"_uid": "hero_sub-049",
 				"heading": "About us",
 				"image": {
 					"filename": "/placeholders/hero-about.svg",
@@ -16,13 +16,13 @@
 			},
 			{
 				"component": "intro_text",
-				"_uid": "intro_text-031",
-				"text": "Placeholder: one sentence on what the name stands for and what the group sets out to do.",
+				"_uid": "intro_text-050",
+				"text": "The name Eduviva connotes 'education' and the Latin word 'viva', reflecting our core business, which aims to inspire playful learning and passionate creativity.",
 				"align": "center"
 			},
 			{
 				"component": "rich_text",
-				"_uid": "rich_text-032",
+				"_uid": "rich_text-051",
 				"body": {
 					"type": "doc",
 					"content": [
@@ -31,7 +31,7 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+									"text": "Eduviva Group, a leading actor in the educational and arts & crafts sectors, provides solutions for creative and playful learning to educators and consumers. Over the past decade we have grown organically and via strategic acquisitions and expanded from the Nordics into continental Europe."
 								}
 							]
 						},
@@ -40,7 +40,7 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+									"text": "By combining a decentralised structure with a group wide collaboration model, we promote entrepreneurial responsibility and innovation, whilst maximising economies of scale and thus creating a strong platform for continuous growth. Additionally, through our decentralised model, we honour the extensive history and strong positions of our business units and the context of the group provides them with even better opportunities to thrive individually."
 								}
 							]
 						},
@@ -49,7 +49,7 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+									"text": "The role of our central organisation is to support the businesses in coordination of cross-unit collaboration projects and continuously develop the group’s overall business via acquisitions and strategic, long-term improvements to achieve the vision of becoming the largest, most important source of inspirational and sustainable solutions for creative and playful learning."
 								}
 							]
 						},
@@ -58,7 +58,7 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+									"text": "Eduviva Group consist of four business units with most of its business centred around the Nordic and Benelux countries with sales office in America as well as production and sourcing capabilities in Asia. In total, the group has more than 2 000 co-workers worldwide."
 								}
 							]
 						}
@@ -70,7 +70,7 @@
 			},
 			{
 				"component": "text_image",
-				"_uid": "text_image-033",
+				"_uid": "text_image-052",
 				"heading": "Mission",
 				"body": {
 					"type": "doc",
@@ -80,7 +80,7 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "A one-line mission statement placeholder.",
+									"text": "To spark the passion to create and joy to learn, for everyone to thrive and blossom.",
 									"marks": [
 										{
 											"type": "bold"
@@ -94,7 +94,7 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "This is placeholder copy. Replace it in Storyblok with the final text for this section."
+									"text": "We aim to inspire a lifelong love of learning and creativity, empowering individuals to reach their fullest potential. This acts as a meaningful incentive for everyone working in our group."
 								}
 							]
 						}
@@ -109,7 +109,7 @@
 			},
 			{
 				"component": "text_image",
-				"_uid": "text_image-034",
+				"_uid": "text_image-053",
 				"heading": "Vision",
 				"body": {
 					"type": "doc",
@@ -119,7 +119,7 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "A one-line vision statement placeholder.",
+									"text": "To be Europe’s largest, most important source of inspirational and sustainable solutions for creative and playful learning.",
 									"marks": [
 										{
 											"type": "bold"
@@ -133,7 +133,7 @@
 							"content": [
 								{
 									"type": "text",
-									"text": "This is placeholder copy. Replace it in Storyblok with the final text for this section."
+									"text": "We believe that optimal learning and creativity are achieved in a safe and inspiring environment, and we want to provide everyone with the opportunity to blossom in such an environment."
 								}
 							]
 						}
@@ -148,45 +148,45 @@
 			},
 			{
 				"component": "card_grid",
-				"_uid": "card_grid-038",
+				"_uid": "card_grid-057",
 				"heading": "Values",
-				"intro": "Three core values guide how the group works. Placeholder intro.",
+				"intro": "The group has three core values influencing all our actions. They are reflected by our business units, supplemented with their company-specific values.",
 				"cards": [
 					{
 						"component": "icon_card",
-						"_uid": "icon_card-035",
+						"_uid": "icon_card-054",
 						"icon": {
-							"filename": "/placeholders/icon-ownership.svg",
+							"filename": "/placeholders/icon-entrepreneurship.svg",
 							"alt": ""
 						},
-						"heading": "Ownership",
-						"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+						"heading": "Entrepreneurship",
+						"text": "We utilise the power of decentralised responsibility. By having the mandate to solve everyday problems and accountability for result, we encourage continuous improvement, cultivating a corporate culture that both attracts and retains talent."
 					},
 					{
 						"component": "icon_card",
-						"_uid": "icon_card-036",
+						"_uid": "icon_card-055",
 						"icon": {
-							"filename": "/placeholders/icon-collaboration.svg",
+							"filename": "/placeholders/icon-team-play.svg",
 							"alt": ""
 						},
-						"heading": "Collaboration",
-						"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+						"heading": "Team play",
+						"text": "We believe we are stronger together and we are not afraid to ask for help – be so from colleagues in the team, across business units and borders. By working together, we can unlock our collective capabilities and maximise our collaboration benefits and strengths."
 					},
 					{
 						"component": "icon_card",
-						"_uid": "icon_card-037",
+						"_uid": "icon_card-056",
 						"icon": {
-							"filename": "/placeholders/icon-joy.svg",
+							"filename": "/placeholders/icon-have-fun.svg",
 							"alt": ""
 						},
-						"heading": "Joy",
-						"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+						"heading": "Have fun",
+						"text": "We are convinced that people perform better in a positive, joyful work environment and we strive for a safe, supportive corporate culture in which initiative is expected, mistakes are tolerated, and learning emphasised."
 					}
 				],
 				"background": "tinted"
 			}
 		],
 		"seo_title": "Vision & Mission",
-		"seo_description": "Placeholder meta description for the about page."
+		"seo_description": "Eduviva refers to the English word for \"education\" and the Latin word for \"living.\" It subtly hints at our core business, which aims to inspire lifelong learning and passionate creativity. The group was previously named Lekolar Group."
 	}
 }

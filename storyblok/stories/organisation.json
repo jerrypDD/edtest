@@ -6,7 +6,7 @@
 		"body": [
 			{
 				"component": "hero_sub",
-				"_uid": "hero_sub-039",
+				"_uid": "hero_sub-058",
 				"heading": "Organisation",
 				"image": {
 					"filename": "/placeholders/hero-organisation.svg",
@@ -16,24 +16,24 @@
 			},
 			{
 				"component": "intro_text",
-				"_uid": "intro_text-040",
-				"text": "Meet the people who lead the group. Placeholder intro copy.",
+				"_uid": "intro_text-059",
+				"text": "Meet the management team. Together they shape the overall strategic direction, promote collaboration and drive growth across Eduviva Group.",
 				"align": "center"
 			},
 			{
 				"component": "team_section",
-				"_uid": "team_section-047",
-				"heading": "Group management",
+				"_uid": "team_section-060",
+				"heading": "Group Management",
 				"members": [
 					{
 						"component": "person",
-						"_uid": "person-041",
+						"_uid": "person-001",
 						"photo": {
-							"filename": "/placeholders/person-01.svg",
-							"alt": "Portrait placeholder 1"
+							"filename": "/placeholders/person-david-persson.svg",
+							"alt": "David Persson"
 						},
-						"name": "Firstname Lastname 1",
-						"role": "Group CEO",
+						"name": "David Persson",
+						"role": "Eduviva Group CEO",
 						"bio": {
 							"type": "doc",
 							"content": [
@@ -42,7 +42,7 @@
 									"content": [
 										{
 											"type": "text",
-											"text": "Short biography placeholder for the Group CEO. This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+											"text": "David has been the CEO of the Group since 2015. He has previous experience from various senior positions including roles as CFO for Capio Sweden and Eltel Group, as a private equity investor for 3i, as a Management Consultant for the Boston Consulting Group and The Parthenon Group."
 										}
 									]
 								}
@@ -51,13 +51,13 @@
 					},
 					{
 						"component": "person",
-						"_uid": "person-042",
+						"_uid": "person-002",
 						"photo": {
-							"filename": "/placeholders/person-02.svg",
-							"alt": "Portrait placeholder 2"
+							"filename": "/placeholders/person-max-bokander.svg",
+							"alt": "Max Bokander"
 						},
-						"name": "Firstname Lastname 2",
-						"role": "Group CFO",
+						"name": "Max Bokander",
+						"role": "Eduviva Group CFO",
 						"bio": {
 							"type": "doc",
 							"content": [
@@ -66,7 +66,7 @@
 									"content": [
 										{
 											"type": "text",
-											"text": "Short biography placeholder for the Group CFO. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+											"text": "Max has been the CFO of the Group since 2026. He has previous experience from various senior finance positions including roles as CFO for Midsona (publ), Vice President Finance & Business Control at Trelleborg Group and senior positions at ST-Ericsson, Skanska and Tetra Pak."
 										}
 									]
 								}
@@ -75,13 +75,13 @@
 					},
 					{
 						"component": "person",
-						"_uid": "person-043",
+						"_uid": "person-003",
 						"photo": {
-							"filename": "/placeholders/person-03.svg",
-							"alt": "Portrait placeholder 3"
+							"filename": "/placeholders/person-mattias-johansson.svg",
+							"alt": "Mattias Johansson"
 						},
-						"name": "Firstname Lastname 3",
-						"role": "Managing Director",
+						"name": "Mattias Johansson",
+						"role": "Lekolar MD",
 						"bio": {
 							"type": "doc",
 							"content": [
@@ -90,7 +90,7 @@
 									"content": [
 										{
 											"type": "text",
-											"text": "Short biography placeholder for the Managing Director. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+											"text": "Mattias has been the Managing Director of Lekolar since 2023 and has had several roles in the company e.g., Country Manager and Business Area Manager. He has previous experience as Strategy Consultant for Accenture and from the energy and utility sector, working with financial trading, M&A, strategy and business development."
 										}
 									]
 								}
@@ -99,13 +99,13 @@
 					},
 					{
 						"component": "person",
-						"_uid": "person-044",
+						"_uid": "person-004",
 						"photo": {
-							"filename": "/placeholders/person-04.svg",
-							"alt": "Portrait placeholder 4"
+							"filename": "/placeholders/person-marcel-heuver.svg",
+							"alt": "Marcel Heuver"
 						},
-						"name": "Firstname Lastname 4",
-						"role": "Managing Director",
+						"name": "Marcel Heuver",
+						"role": "Heutink MD",
 						"bio": {
 							"type": "doc",
 							"content": [
@@ -114,7 +114,7 @@
 									"content": [
 										{
 											"type": "text",
-											"text": "Short biography placeholder for the Managing Director. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+											"text": "Coming Soon"
 										}
 									]
 								}
@@ -123,13 +123,13 @@
 					},
 					{
 						"component": "person",
-						"_uid": "person-045",
+						"_uid": "person-005",
 						"photo": {
-							"filename": "/placeholders/person-05.svg",
-							"alt": "Portrait placeholder 5"
+							"filename": "/placeholders/person-celine-marechal.svg",
+							"alt": "Celiné Maréchal"
 						},
-						"name": "Firstname Lastname 5",
-						"role": "Managing Director",
+						"name": "Celiné Maréchal",
+						"role": "Baert MD",
 						"bio": {
 							"type": "doc",
 							"content": [
@@ -138,7 +138,7 @@
 									"content": [
 										{
 											"type": "text",
-											"text": "Short biography placeholder for the Managing Director. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+											"text": "Céline has been the Managing Director of Baert since October 2026. She joined the company in 2024 to lead the handover of customers and products following the takeover of Maréchal BV, and subsequently served as Head of Purchase and member of the management team. Previously, she ran the family-owned wholesaler Maréchal BV together with her family for 15 years, with responsibility for purchasing, sales, logistics, e-commerce and HR. She started her career as an accountant."
 										}
 									]
 								}
@@ -147,13 +147,13 @@
 					},
 					{
 						"component": "person",
-						"_uid": "person-046",
+						"_uid": "person-006",
 						"photo": {
-							"filename": "/placeholders/person-06.svg",
-							"alt": "Portrait placeholder 6"
+							"filename": "/placeholders/person-richard-wildgoose.svg",
+							"alt": "Richard Wildgoose"
 						},
-						"name": "Firstname Lastname 6",
-						"role": "Chief Sustainability Officer",
+						"name": "Richard Wildgoose",
+						"role": "TTS MD | Eduviva Int. & HoB MD",
 						"bio": {
 							"type": "doc",
 							"content": [
@@ -162,7 +162,103 @@
 									"content": [
 										{
 											"type": "text",
-											"text": "Short biography placeholder for the Chief Sustainability Officer. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+											"text": "Richard is the Managing Director at TTS and Eduviva Group for House of Brands, B2B and International since 2026. He has extensive experience in the education sector, both in the UK and Internationally, having held senior positions as Managing Director at Commercial Services Group and International Director at RM Plc."
+										}
+									]
+								}
+							]
+						}
+					},
+					{
+						"component": "person",
+						"_uid": "person-007",
+						"photo": {
+							"filename": "/placeholders/person-philip-mossinger.svg",
+							"alt": "Philip Mossinger"
+						},
+						"name": "Philip Mossinger",
+						"role": "Panduro MD",
+						"bio": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Philip has been the Managing Director of Panduro since 2024. He has previous experience from various senior marketing positions at CDON, as well as business development within the e-commerce and software engineering industry. Most recently, he served as CMO and Vice President at Panduro."
+										}
+									]
+								}
+							]
+						}
+					},
+					{
+						"component": "person",
+						"_uid": "person-008",
+						"photo": {
+							"filename": "/placeholders/person-jinny-wang.svg",
+							"alt": "Jinny Wang"
+						},
+						"name": "Jinny Wang",
+						"role": "Pulebo MD & Head of Purchasing Asia",
+						"bio": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Jinny has been the Managing Director of Pulebo Hangzhou since 2018 and acts as the Group head of sourcing in Asia. She has extensive experience in supply chain management, including strategic procurement and optimization, trade compliance, quality and risk management and multicultural negotiation. Before joining, she was the CEO of Bergdala Glasbruk."
+										}
+									]
+								}
+							]
+						}
+					},
+					{
+						"component": "person",
+						"_uid": "person-009",
+						"photo": {
+							"filename": "/placeholders/person-hanna-bremander.svg",
+							"alt": "Hanna Bremander"
+						},
+						"name": "Hanna Bremander",
+						"role": "Eduviva Group CSO (Parental Leave)",
+						"bio": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Hanna holds the position of Chief Sustainability Officer at Eduviva Group. She previously held the role of Nordic Sustainability Manager at Lekolar. She has over 10 years of experience in sustainability and ESG reporting, with a focus on regulatory compliance, sustainability strategy implementation, and sustainable product development."
+										}
+									]
+								}
+							]
+						}
+					},
+					{
+						"component": "person",
+						"_uid": "person-010",
+						"photo": {
+							"filename": "/placeholders/person-scarlett-roa.svg",
+							"alt": "Scarlett Roa"
+						},
+						"name": "Scarlett Roa",
+						"role": "Eduviva Group CSRO (Interim)",
+						"bio": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Scarlett Roa is Interim Chief Sustainability & Risk Officer at Eduviva Group, where she also leads the Group’s work on product compliance & safety. She holds a Master of Laws and brings more than 20 years of experience in GRC, sustainability, and business development. Her previous senior roles include CSO positions at Svenska Spel, Gunnebo, and Samhall."
 										}
 									]
 								}
@@ -174,18 +270,18 @@
 			},
 			{
 				"component": "team_section",
-				"_uid": "team_section-050",
-				"heading": "Extended team",
+				"_uid": "team_section-061",
+				"heading": "Extended Team",
 				"members": [
 					{
 						"component": "person",
-						"_uid": "person-048",
+						"_uid": "person-011",
 						"photo": {
-							"filename": "/placeholders/person-07.svg",
-							"alt": "Portrait placeholder 7"
+							"filename": "/placeholders/person-rickard-kemfors.svg",
+							"alt": "Rickard Kemfors"
 						},
-						"name": "Firstname Lastname 7",
-						"role": "Managing Director",
+						"name": "Rickard Kemfors",
+						"role": "Playbox MD",
 						"bio": {
 							"type": "doc",
 							"content": [
@@ -194,7 +290,7 @@
 									"content": [
 										{
 											"type": "text",
-											"text": "Short biography placeholder for the Managing Director. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+											"text": "Rickard has been the CEO of Playbox since September 2025. He brings more than 25 years of experience in the Retail and Craft industry, mainly as CEO of Panduro Group. His career also includes roles as financial manager in Swedish and Danish companies. In addition, Rickard serves as a board member for various organizations."
 										}
 									]
 								}
@@ -203,12 +299,12 @@
 					},
 					{
 						"component": "person",
-						"_uid": "person-049",
+						"_uid": "person-012",
 						"photo": {
-							"filename": "/placeholders/person-08.svg",
-							"alt": "Portrait placeholder 8"
+							"filename": "/placeholders/person-david-oscarsson.svg",
+							"alt": "David Oscarsson"
 						},
-						"name": "Firstname Lastname 8",
+						"name": "David Oscarsson",
 						"role": "Business Development Manager",
 						"bio": {
 							"type": "doc",
@@ -218,7 +314,7 @@
 									"content": [
 										{
 											"type": "text",
-											"text": "Short biography placeholder for the Business Development Manager. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+											"text": "David has been the M&A and Business Development Manager for the group since 2023. He has previous experience from various industries working as a management consultant for EY focusing on business transformation projects."
 										}
 									]
 								}
@@ -230,18 +326,18 @@
 			},
 			{
 				"component": "team_section",
-				"_uid": "team_section-056",
-				"heading": "Board of directors",
+				"_uid": "team_section-062",
+				"heading": "Board of Directors",
 				"members": [
 					{
 						"component": "person",
-						"_uid": "person-051",
+						"_uid": "person-013",
 						"photo": {
-							"filename": "/placeholders/person-09.svg",
-							"alt": "Portrait placeholder 9"
+							"filename": "/placeholders/person-catarina-fagerholm.svg",
+							"alt": "Catarina Fagerholm"
 						},
-						"name": "Firstname Lastname 9",
-						"role": "Chair of the Board",
+						"name": "Catarina Fagerholm",
+						"role": "Chairman of the Board",
 						"bio": {
 							"type": "doc",
 							"content": [
@@ -250,7 +346,7 @@
 									"content": [
 										{
 											"type": "text",
-											"text": "Short biography placeholder for the Chair of the Board. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+											"text": "Catarina has extensive experience from the consumer goods and retail industry as well as construction and healthcare operations. She has had several senior positions within multiple companies, most recently as CEO of Instru Optiikka and previously as CEO of BSH Kodinkoneet Ltd. Currently, Catarina is also a board member of Attendo, Nobia, Byggmax, and CapMan."
 										}
 									]
 								}
@@ -259,12 +355,12 @@
 					},
 					{
 						"component": "person",
-						"_uid": "person-052",
+						"_uid": "person-014",
 						"photo": {
-							"filename": "/placeholders/person-10.svg",
-							"alt": "Portrait placeholder 10"
+							"filename": "/placeholders/person-daniel-de-jonge.svg",
+							"alt": "Daniel de Jonge"
 						},
-						"name": "Firstname Lastname 10",
+						"name": "Daniel de Jonge",
 						"role": "Board Member",
 						"bio": {
 							"type": "doc",
@@ -274,7 +370,7 @@
 									"content": [
 										{
 											"type": "text",
-											"text": "Short biography placeholder for the Board Member. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+											"text": "Daniel has extensive experience from the consumer goods and retail industry. He has had several senior positions, most recently as board member and Chief Commercial Officer at Heutink, and previously as Managing Director for key European markets at Heineken. In addition to his strong commercial track record, Daniel has a proven ability to build high-performing teams in both B2B and B2C sectors."
 										}
 									]
 								}
@@ -283,12 +379,12 @@
 					},
 					{
 						"component": "person",
-						"_uid": "person-053",
+						"_uid": "person-015",
 						"photo": {
-							"filename": "/placeholders/person-11.svg",
-							"alt": "Portrait placeholder 11"
+							"filename": "/placeholders/person-mimmi-hedelin.svg",
+							"alt": "Mimmi Hedelin"
 						},
-						"name": "Firstname Lastname 11",
+						"name": "Mimmi Hedelin",
 						"role": "Board Member",
 						"bio": {
 							"type": "doc",
@@ -298,7 +394,7 @@
 									"content": [
 										{
 											"type": "text",
-											"text": "Short biography placeholder for the Board Member. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+											"text": "Mimmi is Senior Investment Director at Nalka since 2019. She has previous experience as management consultant, different roles within M&A, strategy and business development from large corporate and as entrepreneur and CEO of a renewable energy company, and most recently as Investment Manager at Industrifonden with several board positions. Currently, Mimmi is also a board member of Certego."
 										}
 									]
 								}
@@ -307,12 +403,12 @@
 					},
 					{
 						"component": "person",
-						"_uid": "person-054",
+						"_uid": "person-016",
 						"photo": {
-							"filename": "/placeholders/person-12.svg",
-							"alt": "Portrait placeholder 12"
+							"filename": "/placeholders/person-mats-jonsson.svg",
+							"alt": "Mats Jönsson"
 						},
-						"name": "Firstname Lastname 12",
+						"name": "Mats Jönsson",
 						"role": "Board Member",
 						"bio": {
 							"type": "doc",
@@ -322,7 +418,7 @@
 									"content": [
 										{
 											"type": "text",
-											"text": "Short biography placeholder for the Board Member. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+											"text": "Mats has extensive experience from the construction and facility services sectors. He has had several senior positions within multiple companies, most recently as CEO and Group President at Coor Service Management and previously as Business Unit Director at Skanska Services. Currently, Mats is also the chairman of Bonava and board member in NCC and Assemblin Caverion Group."
 										}
 									]
 								}
@@ -331,12 +427,12 @@
 					},
 					{
 						"component": "person",
-						"_uid": "person-055",
+						"_uid": "person-017",
 						"photo": {
-							"filename": "/placeholders/person-13.svg",
-							"alt": "Portrait placeholder 13"
+							"filename": "/placeholders/person-fredrik-karlsson.svg",
+							"alt": "Fredrik Karlsson"
 						},
-						"name": "Firstname Lastname 13",
+						"name": "Fredrik Karlsson",
 						"role": "Board Member",
 						"bio": {
 							"type": "doc",
@@ -346,7 +442,55 @@
 									"content": [
 										{
 											"type": "text",
-											"text": "Short biography placeholder for the Board Member. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+											"text": "Fredrik has extensive experience from the private equity and business services sector. He has had several senior positions within multiple companies, most recently as Partner and Manager of 3i global sector team and previously as Director within corporate finance at Volvo. Currently, Fredrik is also a board member of Capillary Flow and Norva24."
+										}
+									]
+								}
+							]
+						}
+					},
+					{
+						"component": "person",
+						"_uid": "person-018",
+						"photo": {
+							"filename": "/placeholders/person-max-odqvist.svg",
+							"alt": "Max Odqvist"
+						},
+						"name": "Max Odqvist",
+						"role": "Board Member",
+						"bio": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Max is an Investment Manager at Nalka since 2022. Max holds previous experience from leading the company Capillary, but also various short-term roles at e.g. Mölnlycke Health Care. Currently, Max also serves on the Board of Nalka portfolio company Uniwater."
+										}
+									]
+								}
+							]
+						}
+					},
+					{
+						"component": "person",
+						"_uid": "person-019",
+						"photo": {
+							"filename": "/placeholders/person-per-stromberg.svg",
+							"alt": "Per Strömberg"
+						},
+						"name": "Per Strömberg",
+						"role": "Board Member",
+						"bio": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Per has extensive experience from the consumer goods and retail industry. He has had several senior positions within multiple companies, most recently as CEO of ICA Gruppen and previously as CEO of Lantmännen ekonomisk förening. Currently, Per is also a board member of Nordea and Ica Gruppen."
 										}
 									]
 								}
@@ -358,6 +502,6 @@
 			}
 		],
 		"seo_title": "Organisation",
-		"seo_description": "Placeholder meta description for the organisation page."
+		"seo_description": "Meet Eduvivas team, management and board members."
 	}
 }

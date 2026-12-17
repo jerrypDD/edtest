@@ -155,10 +155,16 @@ async function uploadAsset(placeholderPath, file, alt) {
 	console.log(`uploaded ${basename(file)} → ${signed.id}`);
 }
 
+/** A rich text image node pointing at a placeholder: `{ type: 'image', attrs: { src: '/placeholders/…' } }`. */
+function isRichTextImage(node) {
+	return node.type === 'image' && typeof node.attrs?.src === 'string' && node.attrs.src.startsWith(PLACEHOLDER_PREFIX);
+}
+
 function collectAssetRefs(node, refs = new Map()) {
 	if (Array.isArray(node)) node.forEach((n) => collectAssetRefs(n, refs));
 	else if (node && typeof node === 'object') {
 		if (typeof node.filename === 'string' && node.filename.startsWith(PLACEHOLDER_PREFIX)) refs.set(node.filename, node.alt || '');
+		if (isRichTextImage(node)) refs.set(node.attrs.src, node.attrs.alt || '');
 		Object.values(node).forEach((v) => collectAssetRefs(v, refs));
 	}
 	return refs;
@@ -211,6 +217,14 @@ function toStoryblok(node, bySlug) {
 			return node;
 		}
 		return { fieldtype: 'asset', id: hit.id, filename: hit.filename, alt: node.alt || '', title: node.title || '' };
+	}
+	if (isRichTextImage(node)) {
+		const hit = assetMap[node.attrs.src];
+		if (!hit) {
+			missingAssets.add(node.attrs.src);
+			return node;
+		}
+		return { ...node, attrs: { ...node.attrs, src: hit.filename, id: hit.id } };
 	}
 	// Rich text link marks carry `href`; multilink fields never do.
 	if (node.linktype && node.href !== undefined && !node.component) {

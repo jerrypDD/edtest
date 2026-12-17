@@ -5,11 +5,11 @@
 	"content": {
 		"component": "page",
 		"seo_title": "Press releases",
-		"seo_description": "Placeholder meta description for the press page.",
+		"seo_description": "Read the latest press releases from Eduviva.",
 		"body": [
 			{
 				"component": "hero_sub",
-				"_uid": "hero_sub-081",
+				"_uid": "hero_sub-087",
 				"heading": "Press releases",
 				"image": {
 					"filename": "/placeholders/hero-press.svg",
@@ -19,14 +19,15 @@
 			},
 			{
 				"component": "press_list",
-				"_uid": "press_list-082",
+				"_uid": "press_list-088",
 				"heading": "",
-				"intro": "Latest press releases. This list will be fed by an external press API later.",
+				"intro": "",
 				"limit": "10",
-				"subscribe_label": "Subscribe to upcoming press releases",
+				"subscribe_label": "Subscribe to upcoming press releases.",
 				"subscribe_link": {
 					"linktype": "url",
-					"url": "#"
+					"url": "https://lekolar-new-web.webflow.io/subscribe",
+					"target": "_blank"
 				}
 			}
 		]
