@@ -9,7 +9,7 @@
 		"body": [
 			{
 				"component": "hero_sub",
-				"_uid": "hero_sub-087",
+				"_uid": "hero_sub-089",
 				"heading": "Press releases",
 				"image": {
 					"filename": "/placeholders/hero-press.svg",
@@ -19,7 +19,7 @@
 			},
 			{
 				"component": "press_list",
-				"_uid": "press_list-088",
+				"_uid": "press_list-090",
 				"heading": "",
 				"intro": "",
 				"feed_id": "77f7278b-29eb-40ff-81c8-c554efe48e61",

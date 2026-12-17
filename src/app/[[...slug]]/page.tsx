@@ -12,7 +12,7 @@ import { findPressItem } from '@/lib/mfn';
 import { pressReleaseSlug, sitePressFeedId } from '@/lib/press';
 import type { PressItem } from '@/lib/press-items';
 import { ROUTABLE_CONTENT_TYPES, StoryblokBlock } from '@/lib/storyblok';
-import type { PageContent } from '@/lib/types';
+import type { JobPositionContent, PageContent } from '@/lib/types';
 
 type Props = { params: Promise<{ slug?: string[] }> };
 
@@ -21,7 +21,7 @@ function slugFrom(parts: string[] | undefined): string {
 }
 
 async function loadRoutableStory(parts: string[] | undefined) {
-	const story = await fetchStory<PageContent>(slugFrom(parts));
+	const story = await fetchStory<PageContent | JobPositionContent>(slugFrom(parts));
 	if (!story || !ROUTABLE_CONTENT_TYPES.has(story.content.component)) return null;
 	return story;
 }
@@ -39,6 +39,16 @@ async function loadRoute(parts: string[] | undefined) {
 	return { story: null, item: await loadPressItem(parts) };
 }
 
+/** Pages carry SEO fields; a job position derives them from its content. */
+function seoOf(content: PageContent | JobPositionContent) {
+	if (content.component === 'page') {
+		const page = content as PageContent;
+		return { title: page.seo_title, description: page.seo_description, image: page.og_image };
+	}
+	const job = content as JobPositionContent;
+	return { title: job.title, description: job.seo_description || job.summary, image: job.image };
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
 	const { slug } = await params;
 	const [{ story, item }, settings] = await Promise.all([loadRoute(slug), fetchSettings()]);
@@ -51,9 +61,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 		};
 	}
 	if (!story) return { title: 'Page not found' };
-	const title = story.content.seo_title || story.name;
-	const description = story.content.seo_description;
-	const ogImage = imageSrc(story.content.og_image, 1200, 630);
+	const seo = seoOf(story.content);
+	const title = seo.title || story.name;
+	const description = seo.description;
+	const ogImage = imageSrc(seo.image, 1200, 630);
 	return {
 		title: slugFrom(slug) === 'home' ? { absolute: `${siteName} | ${title}` } : title,
 		description,

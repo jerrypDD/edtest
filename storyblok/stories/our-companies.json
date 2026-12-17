@@ -6,7 +6,7 @@
 		"body": [
 			{
 				"component": "hero_sub",
-				"_uid": "hero_sub-063",
+				"_uid": "hero_sub-065",
 				"heading": "Our companies",
 				"image": {
 					"filename": "/placeholders/hero-companies.svg",
@@ -16,17 +16,17 @@
 			},
 			{
 				"component": "intro_text",
-				"_uid": "intro_text-064",
+				"_uid": "intro_text-066",
 				"text": "The Eduviva Group consists of seven business units; Lekolar, Heutink, Baert, TTS, Eduviva International, Panduro and Pulebo. Together we have more than 2 000 co-workers worldwide.",
 				"align": "center"
 			},
 			{
 				"component": "company_list",
-				"_uid": "company_list-079",
+				"_uid": "company_list-081",
 				"companies": [
 					{
 						"component": "company",
-						"_uid": "company-066",
+						"_uid": "company-068",
 						"name": "Lekolar",
 						"logo": {
 							"filename": "/placeholders/company-lekolar.svg",
@@ -49,7 +49,7 @@
 						"buttons": [
 							{
 								"component": "button",
-								"_uid": "btn-065",
+								"_uid": "btn-067",
 								"label": "Visit Lekolar",
 								"link": {
 									"linktype": "url",
@@ -62,7 +62,7 @@
 					},
 					{
 						"component": "company",
-						"_uid": "company-068",
+						"_uid": "company-070",
 						"name": "Heutink",
 						"logo": {
 							"filename": "/placeholders/company-heutink.svg",
@@ -85,7 +85,7 @@
 						"buttons": [
 							{
 								"component": "button",
-								"_uid": "btn-067",
+								"_uid": "btn-069",
 								"label": "Visit Heutink",
 								"link": {
 									"linktype": "url",
@@ -98,7 +98,7 @@
 					},
 					{
 						"component": "company",
-						"_uid": "company-070",
+						"_uid": "company-072",
 						"name": "Baert",
 						"logo": {
 							"filename": "/placeholders/company-baert.svg",
@@ -121,7 +121,7 @@
 						"buttons": [
 							{
 								"component": "button",
-								"_uid": "btn-069",
+								"_uid": "btn-071",
 								"label": "Visit Baert",
 								"link": {
 									"linktype": "url",
@@ -134,7 +134,7 @@
 					},
 					{
 						"component": "company",
-						"_uid": "company-072",
+						"_uid": "company-074",
 						"name": "TTS Group",
 						"logo": {
 							"filename": "/placeholders/company-tts.svg",
@@ -157,7 +157,7 @@
 						"buttons": [
 							{
 								"component": "button",
-								"_uid": "btn-071",
+								"_uid": "btn-073",
 								"label": "Visit TTS",
 								"link": {
 									"linktype": "url",
@@ -170,7 +170,7 @@
 					},
 					{
 						"component": "company",
-						"_uid": "company-074",
+						"_uid": "company-076",
 						"name": "Eduviva International",
 						"logo": {
 							"filename": "/placeholders/company-eduviva-international.svg",
@@ -193,7 +193,7 @@
 						"buttons": [
 							{
 								"component": "button",
-								"_uid": "btn-073",
+								"_uid": "btn-075",
 								"label": "Contact",
 								"link": {
 									"linktype": "email",
@@ -205,7 +205,7 @@
 					},
 					{
 						"component": "company",
-						"_uid": "company-076",
+						"_uid": "company-078",
 						"name": "Panduro",
 						"logo": {
 							"filename": "/placeholders/company-panduro.svg",
@@ -228,7 +228,7 @@
 						"buttons": [
 							{
 								"component": "button",
-								"_uid": "btn-075",
+								"_uid": "btn-077",
 								"label": "Visit Panduro",
 								"link": {
 									"linktype": "url",
@@ -241,7 +241,7 @@
 					},
 					{
 						"component": "company",
-						"_uid": "company-078",
+						"_uid": "company-080",
 						"name": "Pulebo",
 						"logo": {
 							"filename": "/placeholders/company-pulebo.svg",
@@ -264,7 +264,7 @@
 						"buttons": [
 							{
 								"component": "button",
-								"_uid": "btn-077",
+								"_uid": "btn-079",
 								"label": "Contact",
 								"link": {
 									"linktype": "email",

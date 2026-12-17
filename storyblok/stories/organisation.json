@@ -6,7 +6,7 @@
 		"body": [
 			{
 				"component": "hero_sub",
-				"_uid": "hero_sub-058",
+				"_uid": "hero_sub-060",
 				"heading": "Organisation",
 				"image": {
 					"filename": "/placeholders/hero-organisation.svg",
@@ -16,13 +16,13 @@
 			},
 			{
 				"component": "intro_text",
-				"_uid": "intro_text-059",
+				"_uid": "intro_text-061",
 				"text": "Meet the management team. Together they shape the overall strategic direction, promote collaboration and drive growth across Eduviva Group.",
 				"align": "center"
 			},
 			{
 				"component": "team_section",
-				"_uid": "team_section-060",
+				"_uid": "team_section-062",
 				"heading": "Group Management",
 				"members": [
 					{
@@ -270,7 +270,7 @@
 			},
 			{
 				"component": "team_section",
-				"_uid": "team_section-061",
+				"_uid": "team_section-063",
 				"heading": "Extended Team",
 				"members": [
 					{
@@ -326,7 +326,7 @@
 			},
 			{
 				"component": "team_section",
-				"_uid": "team_section-062",
+				"_uid": "team_section-064",
 				"heading": "Board of Directors",
 				"members": [
 					{

@@ -1,0 +1,54 @@
+{
+	"name": "Example: Store Manager",
+	"full_slug": "careers/example-store-manager",
+	"published_at": "2026-12-17T08:00:00.000Z",
+	"content": {
+		"component": "job_position",
+		"title": "Example: Store Manager",
+		"department": "Retail",
+		"location": "Malmö, Sweden",
+		"employment_type": "full-time",
+		"deadline": "2027-03-31 23:59",
+		"summary": "Lead the team and the daily operation of one of our retail stores.",
+		"body": {
+			"type": "doc",
+			"content": [
+				{
+					"type": "paragraph",
+					"content": [
+						{
+							"type": "text",
+							"text": "You will run the store from staffing to visual merchandising and make sure every visitor leaves inspired."
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"attrs": {
+						"level": 4
+					},
+					"content": [
+						{
+							"type": "text",
+							"text": "What you bring"
+						}
+					]
+				},
+				{
+					"type": "paragraph",
+					"content": [
+						{
+							"type": "text",
+							"text": "Experience leading a retail team, a service mindset and a genuine interest in learning and creativity."
+						}
+					]
+				}
+			]
+		},
+		"apply_link": {
+			"linktype": "email",
+			"email": "careers@example.com"
+		},
+		"apply_label": "Apply now"
+	}
+}

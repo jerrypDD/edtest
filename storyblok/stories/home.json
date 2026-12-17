@@ -6,7 +6,7 @@
 		"body": [
 			{
 				"component": "hero_home",
-				"_uid": "hero_home-034",
+				"_uid": "hero_home-036",
 				"heading": "Joyful learning and passionate creativity",
 				"image": {
 					"filename": "/placeholders/hero-home.svg",
@@ -16,13 +16,13 @@
 			},
 			{
 				"component": "intro_text",
-				"_uid": "intro_text-035",
+				"_uid": "intro_text-037",
 				"text": "Eduviva Group is a leading European player in the educational and arts & crafts sectors. Our business units are clear market leaders across the Nordic and Benelux countries.",
 				"align": "center"
 			},
 			{
 				"component": "text_image",
-				"_uid": "text_image-037",
+				"_uid": "text_image-039",
 				"heading": "Here for the future",
 				"body": {
 					"type": "doc",
@@ -72,7 +72,7 @@
 				"buttons": [
 					{
 						"component": "button",
-						"_uid": "btn-036",
+						"_uid": "btn-038",
 						"label": "Read more",
 						"link": {
 							"linktype": "story",
@@ -90,12 +90,12 @@
 			},
 			{
 				"component": "logo_grid",
-				"_uid": "logo_grid-046",
+				"_uid": "logo_grid-048",
 				"heading": "Our companies",
 				"items": [
 					{
 						"component": "logo_item",
-						"_uid": "logo_item-038",
+						"_uid": "logo_item-040",
 						"image": {
 							"filename": "/placeholders/company-lekolar-tile.svg",
 							"alt": "Lekolar"
@@ -108,7 +108,7 @@
 					},
 					{
 						"component": "logo_item",
-						"_uid": "logo_item-039",
+						"_uid": "logo_item-041",
 						"image": {
 							"filename": "/placeholders/company-heutink-tile.svg",
 							"alt": "Heutink"
@@ -121,7 +121,7 @@
 					},
 					{
 						"component": "logo_item",
-						"_uid": "logo_item-040",
+						"_uid": "logo_item-042",
 						"image": {
 							"filename": "/placeholders/company-baert-tile.svg",
 							"alt": "Baert"
@@ -134,7 +134,7 @@
 					},
 					{
 						"component": "logo_item",
-						"_uid": "logo_item-041",
+						"_uid": "logo_item-043",
 						"image": {
 							"filename": "/placeholders/company-tts-tile.svg",
 							"alt": "TTS Group"
@@ -147,7 +147,7 @@
 					},
 					{
 						"component": "logo_item",
-						"_uid": "logo_item-042",
+						"_uid": "logo_item-044",
 						"image": {
 							"filename": "/placeholders/company-eduviva-international-tile.svg",
 							"alt": "Eduviva International"
@@ -160,7 +160,7 @@
 					},
 					{
 						"component": "logo_item",
-						"_uid": "logo_item-043",
+						"_uid": "logo_item-045",
 						"image": {
 							"filename": "/placeholders/company-panduro-tile.svg",
 							"alt": "Panduro"
@@ -173,7 +173,7 @@
 					},
 					{
 						"component": "logo_item",
-						"_uid": "logo_item-044",
+						"_uid": "logo_item-046",
 						"image": {
 							"filename": "/placeholders/company-pulebo-tile.svg",
 							"alt": "Pulebo"
@@ -188,7 +188,7 @@
 				"buttons": [
 					{
 						"component": "button",
-						"_uid": "btn-045",
+						"_uid": "btn-047",
 						"label": "Read more",
 						"link": {
 							"linktype": "story",
@@ -200,7 +200,7 @@
 			},
 			{
 				"component": "text_image",
-				"_uid": "text_image-048",
+				"_uid": "text_image-050",
 				"heading": "Committed to sustainability",
 				"body": {
 					"type": "doc",
@@ -219,7 +219,7 @@
 				"buttons": [
 					{
 						"component": "button",
-						"_uid": "btn-047",
+						"_uid": "btn-049",
 						"label": "Read more",
 						"link": {
 							"linktype": "story",

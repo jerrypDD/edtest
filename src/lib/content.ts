@@ -6,7 +6,8 @@ import { cacheLife, cacheTag, revalidateTag } from 'next/cache';
 import { connection } from 'next/server';
 import type { StoryblokBlockData } from '@storyblok/react';
 import { env } from './env';
-import type { SiteSettings, Story } from './types';
+import { openPositions } from './jobs';
+import type { JobPositionContent, SiteSettings, Story } from './types';
 
 const SETTINGS_SLUG = 'settings';
 const STORIES_DIR = path.join(process.cwd(), 'storyblok', 'stories');
@@ -79,6 +80,21 @@ async function readStory(key: string): Promise<Story | null> {
 	return data.story as unknown as Story;
 }
 
+async function readJobPositions(): Promise<Story<JobPositionContent>[]> {
+	const { data, error } = await api().stories.list({
+		query: {
+			version: env.version,
+			starts_with: 'careers/',
+			is_startpage: 0,
+			sort_by: 'content.deadline:asc',
+			per_page: 100,
+			content_type: 'job_position',
+		},
+	});
+	if (error || !data) throw error ?? new Error('Empty response for job positions');
+	return data.stories as unknown as Story<JobPositionContent>[];
+}
+
 /*
  * Published content is cached across requests for a minute (stale-while-
  * revalidate) and dropped by the publish webhook. Draft content is read on
@@ -93,10 +109,23 @@ async function readPublishedStory(key: string): Promise<Story | null> {
 	return readStory(key);
 }
 
+async function readPublishedJobPositions(): Promise<Story<JobPositionContent>[]> {
+	'use cache';
+	cacheLife('minutes');
+	cacheTag(CONTENT_TAG);
+	return readJobPositions();
+}
+
 async function storyFromApi(key: string): Promise<Story | null> {
 	if (env.version === 'published') return readPublishedStory(key);
 	await connection();
 	return readStory(key);
+}
+
+async function jobPositionsFromApi(): Promise<Story<JobPositionContent>[]> {
+	if (env.version === 'published') return readPublishedJobPositions();
+	await connection();
+	return readJobPositions();
 }
 
 /* ---------- public API: each read happens once per request ---------- */
@@ -113,6 +142,15 @@ export function fetchStory<C = StoryblokBlockData>(slug: string): Promise<Story<
 export function fetchSettings(): Promise<Story<SiteSettings> | null> {
 	return fetchStory<SiteSettings>(SETTINGS_SLUG);
 }
+
+/** Open job positions in the "careers" folder, earliest deadline first. */
+export const fetchJobPositions = cache(async (): Promise<Story<JobPositionContent>[]> => {
+	if (env.source === 'local') {
+		const seeds = (await readSeedStories()) as Story<JobPositionContent>[];
+		return openPositions(seeds.filter((s) => s.full_slug.startsWith('careers/') && s.content.component === 'job_position'));
+	}
+	return openPositions(await jobPositionsFromApi());
+});
 
 /** Drops every cached published read, so the next request fetches the new content. */
 export async function revalidateContent(): Promise<void> {

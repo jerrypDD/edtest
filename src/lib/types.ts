@@ -1,4 +1,4 @@
-import type { StoryblokBlockData } from '@storyblok/react';
+import type { StoryblokBlockData, StoryblokRichTextDoc } from '@storyblok/react';
 import type { AnimationFields } from './animation';
 import type { StoryblokAsset } from './image';
 import type { StoryblokLink } from './link';
@@ -54,6 +54,23 @@ export interface PageContent extends StoryblokBlockData {
 	seo_description?: string;
 	og_image?: StoryblokAsset;
 	body?: StoryblokBlockData[];
+}
+
+export type EmploymentType = 'full-time' | 'part-time' | 'temporary' | 'internship';
+
+export interface JobPositionContent extends StoryblokBlockData, AnimationFields {
+	title?: string;
+	department?: string;
+	location?: string;
+	employment_type?: EmploymentType;
+	/** Storyblok datetime, "YYYY-MM-DD HH:mm". */
+	deadline?: string;
+	summary?: string;
+	body?: StoryblokRichTextDoc;
+	apply_link?: StoryblokLink;
+	apply_label?: string;
+	image?: StoryblokAsset;
+	seo_description?: string;
 }
 
 export type SectionBlock<T extends object> = StoryblokBlockData & AnimationFields & T;

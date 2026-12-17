@@ -6,7 +6,7 @@
 		"body": [
 			{
 				"component": "hero_sub",
-				"_uid": "hero_sub-049",
+				"_uid": "hero_sub-051",
 				"heading": "About us",
 				"image": {
 					"filename": "/placeholders/hero-about.svg",
@@ -16,13 +16,13 @@
 			},
 			{
 				"component": "intro_text",
-				"_uid": "intro_text-050",
+				"_uid": "intro_text-052",
 				"text": "The name Eduviva connotes 'education' and the Latin word 'viva', reflecting our core business, which aims to inspire playful learning and passionate creativity.",
 				"align": "center"
 			},
 			{
 				"component": "rich_text",
-				"_uid": "rich_text-051",
+				"_uid": "rich_text-053",
 				"body": {
 					"type": "doc",
 					"content": [
@@ -70,7 +70,7 @@
 			},
 			{
 				"component": "text_image",
-				"_uid": "text_image-052",
+				"_uid": "text_image-054",
 				"heading": "Mission",
 				"body": {
 					"type": "doc",
@@ -109,7 +109,7 @@
 			},
 			{
 				"component": "text_image",
-				"_uid": "text_image-053",
+				"_uid": "text_image-055",
 				"heading": "Vision",
 				"body": {
 					"type": "doc",
@@ -148,13 +148,13 @@
 			},
 			{
 				"component": "card_grid",
-				"_uid": "card_grid-057",
+				"_uid": "card_grid-059",
 				"heading": "Values",
 				"intro": "The group has three core values influencing all our actions. They are reflected by our business units, supplemented with their company-specific values.",
 				"cards": [
 					{
 						"component": "icon_card",
-						"_uid": "icon_card-054",
+						"_uid": "icon_card-056",
 						"icon": {
 							"filename": "/placeholders/icon-entrepreneurship.svg",
 							"alt": ""
@@ -164,7 +164,7 @@
 					},
 					{
 						"component": "icon_card",
-						"_uid": "icon_card-055",
+						"_uid": "icon_card-057",
 						"icon": {
 							"filename": "/placeholders/icon-team-play.svg",
 							"alt": ""
@@ -174,7 +174,7 @@
 					},
 					{
 						"component": "icon_card",
-						"_uid": "icon_card-056",
+						"_uid": "icon_card-058",
 						"icon": {
 							"filename": "/placeholders/icon-have-fun.svg",
 							"alt": ""

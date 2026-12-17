@@ -1,0 +1,52 @@
+/* A compact band rather than a full tinted section. */
+.band {
+	--section-y-tinted: 48px;
+}
+
+.header {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 12px;
+}
+
+.back {
+	color: var(--color-primary);
+	font-size: var(--text-small);
+	line-height: var(--leading-small);
+}
+
+.back:hover {
+	color: var(--color-primary-hover);
+}
+
+.title {
+	font-size: var(--text-h2);
+	line-height: var(--leading-h2);
+}
+
+.summary {
+	font-size: var(--text-medium);
+	line-height: var(--leading-medium);
+	color: var(--color-grey-600);
+}
+
+.applyButton {
+	margin-top: 8px;
+}
+
+.image {
+	width: 100%;
+	margin-bottom: 32px;
+	border-radius: var(--radius-md);
+}
+
+.footer {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 24px;
+	margin-top: 40px;
+	padding-top: 28px;
+	border-top: 1px solid var(--color-grey-200);
+}

@@ -6,7 +6,7 @@
 		"body": [
 			{
 				"component": "hero_sub",
-				"_uid": "hero_sub-080",
+				"_uid": "hero_sub-082",
 				"heading": "Sustainability",
 				"image": {
 					"filename": "/placeholders/hero-sustainability.svg",
@@ -16,19 +16,19 @@
 			},
 			{
 				"component": "intro_text",
-				"_uid": "intro_text-081",
+				"_uid": "intro_text-083",
 				"text": "Sustainability is fundamental to our operations. It’s about creating safe, high-quality and sustainable products and learning environments.",
 				"align": "center"
 			},
 			{
 				"component": "card_grid",
-				"_uid": "card_grid-085",
+				"_uid": "card_grid-087",
 				"heading": "",
 				"intro": "Eduviva Group’s sustainability work is based on three overarching areas and reflects our ambition for a fair and sustainable value chain and passionate co-workers.",
 				"cards": [
 					{
 						"component": "icon_card",
-						"_uid": "icon_card-082",
+						"_uid": "icon_card-084",
 						"icon": {
 							"filename": "/placeholders/icon-blossoming-planet.svg",
 							"alt": ""
@@ -38,7 +38,7 @@
 					},
 					{
 						"component": "icon_card",
-						"_uid": "icon_card-083",
+						"_uid": "icon_card-085",
 						"icon": {
 							"filename": "/placeholders/icon-blossoming-society.svg",
 							"alt": ""
@@ -48,7 +48,7 @@
 					},
 					{
 						"component": "icon_card",
-						"_uid": "icon_card-084",
+						"_uid": "icon_card-086",
 						"icon": {
 							"filename": "/placeholders/icon-blossoming-co-workers.svg",
 							"alt": ""
@@ -61,7 +61,7 @@
 			},
 			{
 				"component": "rich_text",
-				"_uid": "rich_text-086",
+				"_uid": "rich_text-088",
 				"body": {
 					"type": "doc",
 					"content": [

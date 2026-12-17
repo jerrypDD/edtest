@@ -11,6 +11,7 @@ const asset = (display_name, extra = {}) => ({ type: 'asset', display_name, file
 const link = (display_name, extra = {}) => ({ type: 'multilink', display_name, ...extra });
 const number = (display_name, extra = {}) => ({ type: 'number', display_name, ...extra });
 const boolean = (display_name, extra = {}) => ({ type: 'boolean', display_name, ...extra });
+const datetime = (display_name, extra = {}) => ({ type: 'datetime', display_name, ...extra });
 const option = (display_name, options, default_value, extra = {}) => ({
 	type: 'option',
 	display_name,
@@ -29,7 +30,7 @@ const section = (name, display_name, schema, extra = {}) =>
 	nestable(name, display_name, { ...schema, ...animationFields, ...animationTab }, { color: BRAND, ...extra });
 const root = (name, display_name, schema, extra = {}) => ({ name, display_name, is_root: true, is_nestable: false, schema, ...extra });
 
-export const SECTIONS = ['hero_home', 'hero_sub', 'intro_text', 'text_image', 'rich_text', 'logo_grid', 'card_grid', 'company_list', 'team_section', 'press_list'];
+export const SECTIONS = ['hero_home', 'hero_sub', 'intro_text', 'text_image', 'rich_text', 'logo_grid', 'card_grid', 'company_list', 'team_section', 'press_list', 'job_list'];
 
 export const components = [
 	/* ---------- content types ---------- */
@@ -39,6 +40,22 @@ export const components = [
 		seo_description: textarea('SEO description'),
 		og_image: asset('Share image'),
 		'tab-seo': tab('SEO', ['seo_title', 'seo_description', 'og_image']),
+	}),
+	root('job_position', 'Job position', {
+		title: text('Title', { required: true }),
+		department: text('Department'),
+		location: text('Location'),
+		employment_type: option('Employment type', [['full-time', 'Full-time'], ['part-time', 'Part-time'], ['temporary', 'Temporary'], ['internship', 'Internship']], 'full-time'),
+		deadline: datetime('Application deadline', { description: 'The position is listed until this date passes.' }),
+		summary: textarea('Summary'),
+		body: richtext('Body'),
+		apply_link: link('Apply link', { description: 'A URL or an email address.' }),
+		apply_label: text('Apply button label', { default_value: 'Apply now' }),
+		image: asset('Image'),
+		seo_description: textarea('SEO description', { description: 'Defaults to the summary.' }),
+		...animationFields,
+		...animationTab,
+		'tab-seo': tab('SEO', ['seo_description']),
 	}),
 	root(
 		'site_settings',
@@ -101,6 +118,12 @@ export const components = [
 		page_size: number('Items per page', { default_value: '10', description: '"Show more" loads another page.' }),
 		subscribe_label: text('Subscribe link label'),
 		subscribe_link: link('Subscribe link'),
+	}),
+	section('job_list', 'Job list', {
+		heading: text('Heading'),
+		intro: textarea('Intro'),
+		empty_text: text('Text when there are no positions', { default_value: 'There are no open positions right now.' }),
+		show_filters: boolean('Show department and location filters', { default_value: true }),
 	}),
 
 	/* ---------- nested items ---------- */

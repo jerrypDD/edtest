@@ -91,6 +91,7 @@ const NAV = [
 	['Our companies', 'our-companies'],
 	['Sustainability', 'sustainability'],
 	['Press', 'press'],
+	['Careers', 'careers'],
 ];
 
 const person = (name, role, bio) =>
@@ -475,6 +476,87 @@ const stories = [
 			],
 		},
 	},
+
+	{ name: 'Careers', full_slug: 'careers', is_folder: true },
+	{
+		name: 'Careers',
+		full_slug: 'careers/',
+		is_startpage: true,
+		content: {
+			component: 'page',
+			seo_title: 'Careers',
+			seo_description: 'Open positions across the Eduviva group.',
+			body: [
+				hero('Careers', 'organisation'),
+				intro(
+					'Eduviva brings together companies that share a belief in joyful learning and creative play. If you want to help shape how children learn and grow, we would love to hear from you.',
+				),
+				blok('job_list', {
+					heading: 'Open positions',
+					intro: '',
+					empty_text: 'There are no open positions right now.',
+					show_filters: true,
+				}),
+			],
+		},
+	},
+	...[
+		{
+			slug: 'example-marketing-coordinator',
+			title: 'Example: Marketing Coordinator',
+			department: 'Marketing',
+			location: 'Osby, Sweden',
+			deadline: '2027-02-28 23:59',
+			summary: 'Plan and run campaigns for our educational brands together with the group marketing team.',
+			body: doc(
+				p('You will coordinate campaigns across our brands, from brief to follow-up, and keep our channels consistent with the group identity.'),
+				h(4, 'What you bring'),
+				p('A few years in marketing, an eye for detail and the ability to work with colleagues in several countries.'),
+			),
+		},
+		{
+			slug: 'example-supply-chain-analyst',
+			title: 'Example: Supply Chain Analyst',
+			department: 'Supply Chain',
+			location: 'Nijverdal, Netherlands',
+			deadline: '2027-03-15 23:59',
+			summary: 'Analyse stock, lead times and supplier performance for our European distribution.',
+			body: doc(
+				p('You will turn data from our warehouses and suppliers into clear recommendations that keep products available for schools and retailers.'),
+				h(4, 'What you bring'),
+				p('A background in logistics or analysis, confidence with spreadsheets and reporting tools, and curiosity about how products move.'),
+			),
+		},
+		{
+			slug: 'example-store-manager',
+			title: 'Example: Store Manager',
+			department: 'Retail',
+			location: 'Malmö, Sweden',
+			deadline: '2027-03-31 23:59',
+			summary: 'Lead the team and the daily operation of one of our retail stores.',
+			body: doc(
+				p('You will run the store from staffing to visual merchandising and make sure every visitor leaves inspired.'),
+				h(4, 'What you bring'),
+				p('Experience leading a retail team, a service mindset and a genuine interest in learning and creativity.'),
+			),
+		},
+	].map(({ slug, title, department, location, deadline, summary, body }) => ({
+		name: title,
+		full_slug: `careers/${slug}`,
+		published_at: '2026-12-17T08:00:00.000Z',
+		content: {
+			component: 'job_position',
+			title,
+			department,
+			location,
+			employment_type: 'full-time',
+			deadline,
+			summary,
+			body,
+			apply_link: toEmail('careers@example.com'),
+			apply_label: 'Apply now',
+		},
+	})),
 
 	page(
 		'Privacy Policy',

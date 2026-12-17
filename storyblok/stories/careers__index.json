@@ -1,0 +1,36 @@
+{
+	"name": "Careers",
+	"full_slug": "careers/",
+	"is_startpage": true,
+	"content": {
+		"component": "page",
+		"seo_title": "Careers",
+		"seo_description": "Open positions across the Eduviva group.",
+		"body": [
+			{
+				"component": "hero_sub",
+				"_uid": "hero_sub-091",
+				"heading": "Careers",
+				"image": {
+					"filename": "/placeholders/hero-organisation.svg",
+					"alt": ""
+				},
+				"overlay": "none"
+			},
+			{
+				"component": "intro_text",
+				"_uid": "intro_text-092",
+				"text": "Eduviva brings together companies that share a belief in joyful learning and creative play. If you want to help shape how children learn and grow, we would love to hear from you.",
+				"align": "center"
+			},
+			{
+				"component": "job_list",
+				"_uid": "job_list-093",
+				"heading": "Open positions",
+				"intro": "",
+				"empty_text": "There are no open positions right now.",
+				"show_filters": true
+			}
+		]
+	}
+}

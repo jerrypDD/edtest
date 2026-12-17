@@ -83,6 +83,7 @@ curl -X POST "https://<site>/api/revalidate?secret=$STORYBLOK_REVALIDATE_SECRET"
 |-------|--------|
 | `site_settings` | site_name, logo, logo_inverted, nav_links, footer_columns, email, phone, contact_lines, social_links, legal_links, copyright |
 | `page` | body, seo_title, seo_description, og_image |
+| `job_position` | title, department, location, employment_type, deadline, summary, body, apply_link, apply_label, image |
 | `hero_home`, `hero_sub` | heading, image, overlay |
 | `intro_text` | text, align |
 | `text_image` | heading, body, buttons, image, image_side, background |
@@ -92,6 +93,7 @@ curl -X POST "https://<site>/api/revalidate?secret=$STORYBLOK_REVALIDATE_SECRET"
 | `company_list` | companies (company) |
 | `team_section` | heading, members (person), background |
 | `press_list` | heading, intro, feed_id, show_search, show_filters, page_size, subscribe_label, subscribe_link |
+| `job_list` | heading, intro, empty_text, show_filters |
 
 ### Animation tab (every section)
 
@@ -130,6 +132,25 @@ date, title, preamble, the feed's html body and its attachments. The feed id
 is read from the press start page's `press_list` block, so one field controls
 both the list and the release pages. No env variable is needed; the feed is
 public.
+
+## Careers
+
+Editors post jobs as `job_position` stories in the `careers` folder; each one
+has its own page at `/careers/<slug>` (header band with title, meta row and
+apply button, then the body). The `careers` start page lists them with the
+`job_list` section.
+
+- Fields: title, department, location, employment_type, deadline, summary,
+  body, apply_link (URL or email), apply_label, image, seo_description.
+- A position is listed until its deadline passes (`fetchJobPositions` in
+  `src/lib/content.ts`, rules in `src/lib/jobs.ts`); a position without a
+  deadline stays listed. Earliest deadline first.
+- `job_list` fields: heading, intro, empty_text, show_filters. With filters on
+  and more than one department or location, the list shows department and
+  location selects whose state lives in the URL (`?department=…&location=…`).
+
+The seed ships three example positions (`careers/example-*`) to delete once
+real ones exist.
 
 ## Scripts
 
