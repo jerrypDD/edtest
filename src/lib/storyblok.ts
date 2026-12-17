@@ -27,7 +27,7 @@ export const { StoryblokBlock } = defineStoryblokBlocks(() => ({
 		card_grid: CardGrid,
 		company_list: CompanyList,
 		team_section: TeamSection,
-		press_list: { component: PressList, suspense: true },
+		press_list: PressList,
 		button: ButtonBlock,
 	},
 }));

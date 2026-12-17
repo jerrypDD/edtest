@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import { Suspense } from 'react';
 import { StoryblokPreview } from '@storyblok/react/rsc';
 import type { Story } from '@storyblok/react';
 import SiteFooter from '@/components/layout/SiteFooter';
@@ -9,6 +8,9 @@ import { fetchSettings } from '@/lib/content';
 import { env } from '@/lib/env';
 import { fontSans } from './fonts';
 import './globals.css';
+
+/** Header and footer need the settings story, so the layout blocks on it rather than streaming. */
+export const instant = false;
 
 export const metadata: Metadata = {
 	metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'),
@@ -36,13 +38,9 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
 				<noscript>
 					<style>{`[data-reveal]{opacity:1;transform:none}`}</style>
 				</noscript>
-				<Suspense fallback={<SiteHeader settings={null} />}>
-					<Header />
-				</Suspense>
+				<Header />
 				<main id="main">{children}</main>
-				<Suspense fallback={null}>
-					<Footer />
-				</Suspense>
+				<Footer />
 			</body>
 		</html>
 	);
