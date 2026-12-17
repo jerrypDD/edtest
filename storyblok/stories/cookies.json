@@ -1,0 +1,143 @@
+{
+	"name": "Cookies",
+	"full_slug": "cookies",
+	"content": {
+		"component": "page",
+		"body": [
+			{
+				"component": "rich_text",
+				"_uid": "rich_text-084",
+				"heading": "Cookies",
+				"body": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+								}
+							]
+						},
+						{
+							"type": "heading",
+							"attrs": {
+								"level": 4
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Necessary cookies"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "This is placeholder copy. Replace it in Storyblok with the final text for this section."
+								}
+							]
+						},
+						{
+							"type": "heading",
+							"attrs": {
+								"level": 4
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Statistics cookies"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "This is placeholder copy. Replace it in Storyblok with the final text for this section."
+								}
+							]
+						},
+						{
+							"type": "heading",
+							"attrs": {
+								"level": 4
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Preference cookies"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "This is placeholder copy. Replace it in Storyblok with the final text for this section."
+								}
+							]
+						},
+						{
+							"type": "heading",
+							"attrs": {
+								"level": 4
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Marketing cookies"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "This is placeholder copy. Replace it in Storyblok with the final text for this section."
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "Read more in our "
+								},
+								{
+									"type": "text",
+									"text": "Privacy Policy",
+									"marks": [
+										{
+											"type": "link",
+											"attrs": {
+												"href": "privacy-policy",
+												"linktype": "story",
+												"target": null
+											}
+										}
+									]
+								},
+								{
+									"type": "text",
+									"text": "."
+								}
+							]
+						}
+					]
+				},
+				"columns": "one",
+				"max_width": "narrow",
+				"background": "plain"
+			}
+		],
+		"seo_title": "Cookies"
+	}
+}

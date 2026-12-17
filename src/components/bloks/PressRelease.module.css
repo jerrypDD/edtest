@@ -1,0 +1,35 @@
+.article {
+	padding-top: calc(var(--header-height) + 40px);
+}
+
+.header {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	margin-bottom: 32px;
+}
+
+.back {
+	color: var(--color-primary);
+	font-size: var(--text-small);
+}
+
+.date {
+	font-size: var(--text-small);
+	color: var(--color-grey-600);
+}
+
+.title {
+	font-size: var(--text-h2);
+}
+
+.summary {
+	font-size: 1.1rem;
+	color: var(--color-grey-600);
+}
+
+.image {
+	width: 100%;
+	margin-bottom: 32px;
+	border-radius: var(--radius-md);
+}

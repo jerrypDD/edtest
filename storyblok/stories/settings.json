@@ -1,0 +1,148 @@
+{
+	"name": "Site settings",
+	"full_slug": "settings",
+	"content": {
+		"component": "site_settings",
+		"site_name": "Eduviva Group",
+		"logo": null,
+		"logo_inverted": null,
+		"nav_links": [
+			{
+				"component": "nav_link",
+				"_uid": "nav-001",
+				"label": "About us",
+				"link": {
+					"linktype": "story",
+					"cached_url": "about-us"
+				}
+			},
+			{
+				"component": "nav_link",
+				"_uid": "nav-002",
+				"label": "Organisation",
+				"link": {
+					"linktype": "story",
+					"cached_url": "organisation"
+				}
+			},
+			{
+				"component": "nav_link",
+				"_uid": "nav-003",
+				"label": "Our companies",
+				"link": {
+					"linktype": "story",
+					"cached_url": "our-companies"
+				}
+			},
+			{
+				"component": "nav_link",
+				"_uid": "nav-004",
+				"label": "Sustainability",
+				"link": {
+					"linktype": "story",
+					"cached_url": "sustainability"
+				}
+			},
+			{
+				"component": "nav_link",
+				"_uid": "nav-005",
+				"label": "Press",
+				"link": {
+					"linktype": "story",
+					"cached_url": "press"
+				}
+			}
+		],
+		"footer_columns": [
+			{
+				"component": "footer_column",
+				"_uid": "footer_column-011",
+				"heading": "",
+				"links": [
+					{
+						"component": "nav_link",
+						"_uid": "nav-006",
+						"label": "About us",
+						"link": {
+							"linktype": "story",
+							"cached_url": "about-us"
+						}
+					},
+					{
+						"component": "nav_link",
+						"_uid": "nav-007",
+						"label": "Organisation",
+						"link": {
+							"linktype": "story",
+							"cached_url": "organisation"
+						}
+					},
+					{
+						"component": "nav_link",
+						"_uid": "nav-008",
+						"label": "Our companies",
+						"link": {
+							"linktype": "story",
+							"cached_url": "our-companies"
+						}
+					},
+					{
+						"component": "nav_link",
+						"_uid": "nav-009",
+						"label": "Sustainability",
+						"link": {
+							"linktype": "story",
+							"cached_url": "sustainability"
+						}
+					},
+					{
+						"component": "nav_link",
+						"_uid": "nav-010",
+						"label": "Press",
+						"link": {
+							"linktype": "story",
+							"cached_url": "press"
+						}
+					}
+				]
+			}
+		],
+		"email": "info@example.com",
+		"phone": "+46 000 000 00",
+		"contact_lines": "Company name AB\nBox 000\n000 00 City\nSweden",
+		"social_links": [
+			{
+				"component": "nav_link",
+				"_uid": "nav-012",
+				"label": "LinkedIn",
+				"link": {
+					"linktype": "url",
+					"url": "https://www.linkedin.com/",
+					"target": "_blank"
+				},
+				"icon": "linkedin"
+			}
+		],
+		"legal_links": [
+			{
+				"component": "nav_link",
+				"_uid": "nav-013",
+				"label": "Privacy Policy",
+				"link": {
+					"linktype": "story",
+					"cached_url": "privacy-policy"
+				}
+			},
+			{
+				"component": "nav_link",
+				"_uid": "nav-014",
+				"label": "Cookies",
+				"link": {
+					"linktype": "story",
+					"cached_url": "cookies"
+				}
+			}
+		],
+		"copyright": "© 2026 Eduviva Group"
+	}
+}

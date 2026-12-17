@@ -1,0 +1,66 @@
+.header {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 20px;
+	max-width: var(--container-narrow);
+	margin-inline: auto;
+	text-align: center;
+}
+
+.intro {
+	font-size: 1.1rem;
+	line-height: 1.6;
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 32px;
+	justify-items: center;
+}
+
+.card {
+	position: relative;
+	width: 100%;
+	max-width: 350px;
+	margin-top: 72px;
+	padding: 60px 16px 24px;
+	background: var(--color-bg);
+	border-radius: var(--radius-lg);
+}
+
+.icon {
+	position: absolute;
+	top: -40px;
+	left: 16px;
+	width: 80px;
+	height: 80px;
+}
+
+.cardHeading {
+	margin-bottom: 8px;
+	font-size: var(--text-h5);
+	font-weight: var(--weight-light);
+	letter-spacing: 0.2px;
+}
+
+.cardText {
+	margin: 0;
+}
+
+@media (max-width: 991px) {
+	.grid {
+		gap: 24px;
+	}
+}
+
+@media (max-width: 767px) {
+	.grid {
+		grid-template-columns: 1fr;
+	}
+
+	.card {
+		margin-top: 64px;
+	}
+}

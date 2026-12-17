@@ -1,0 +1,34 @@
+{
+	"name": "Press releases",
+	"full_slug": "press/",
+	"is_startpage": true,
+	"content": {
+		"component": "page",
+		"seo_title": "Press releases",
+		"seo_description": "Placeholder meta description for the press page.",
+		"body": [
+			{
+				"component": "hero_sub",
+				"_uid": "hero_sub-081",
+				"heading": "Press releases",
+				"image": {
+					"filename": "/placeholders/hero-press.svg",
+					"alt": ""
+				},
+				"overlay": "soft"
+			},
+			{
+				"component": "press_list",
+				"_uid": "press_list-082",
+				"heading": "",
+				"intro": "Latest press releases. This list will be fed by an external press API later.",
+				"limit": "10",
+				"subscribe_label": "Subscribe to upcoming press releases",
+				"subscribe_link": {
+					"linktype": "url",
+					"url": "#"
+				}
+			}
+		]
+	}
+}

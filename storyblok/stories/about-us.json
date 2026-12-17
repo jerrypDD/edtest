@@ -1,0 +1,192 @@
+{
+	"name": "About us",
+	"full_slug": "about-us",
+	"content": {
+		"component": "page",
+		"body": [
+			{
+				"component": "hero_sub",
+				"_uid": "hero_sub-030",
+				"heading": "About us",
+				"image": {
+					"filename": "/placeholders/hero-about.svg",
+					"alt": ""
+				},
+				"overlay": "soft"
+			},
+			{
+				"component": "intro_text",
+				"_uid": "intro_text-031",
+				"text": "Placeholder: one sentence on what the name stands for and what the group sets out to do.",
+				"align": "center"
+			},
+			{
+				"component": "rich_text",
+				"_uid": "rich_text-032",
+				"body": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+								}
+							]
+						}
+					]
+				},
+				"columns": "two",
+				"max_width": "wide",
+				"background": "tinted"
+			},
+			{
+				"component": "text_image",
+				"_uid": "text_image-033",
+				"heading": "Mission",
+				"body": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "A one-line mission statement placeholder.",
+									"marks": [
+										{
+											"type": "bold"
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "This is placeholder copy. Replace it in Storyblok with the final text for this section."
+								}
+							]
+						}
+					]
+				},
+				"image": {
+					"filename": "/placeholders/about-mission.svg",
+					"alt": ""
+				},
+				"image_side": "right",
+				"background": "plain"
+			},
+			{
+				"component": "text_image",
+				"_uid": "text_image-034",
+				"heading": "Vision",
+				"body": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "A one-line vision statement placeholder.",
+									"marks": [
+										{
+											"type": "bold"
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "This is placeholder copy. Replace it in Storyblok with the final text for this section."
+								}
+							]
+						}
+					]
+				},
+				"image": {
+					"filename": "/placeholders/about-vision.svg",
+					"alt": ""
+				},
+				"image_side": "left",
+				"background": "plain"
+			},
+			{
+				"component": "card_grid",
+				"_uid": "card_grid-038",
+				"heading": "Values",
+				"intro": "Three core values guide how the group works. Placeholder intro.",
+				"cards": [
+					{
+						"component": "icon_card",
+						"_uid": "icon_card-035",
+						"icon": {
+							"filename": "/placeholders/icon-ownership.svg",
+							"alt": ""
+						},
+						"heading": "Ownership",
+						"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+					},
+					{
+						"component": "icon_card",
+						"_uid": "icon_card-036",
+						"icon": {
+							"filename": "/placeholders/icon-collaboration.svg",
+							"alt": ""
+						},
+						"heading": "Collaboration",
+						"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+					},
+					{
+						"component": "icon_card",
+						"_uid": "icon_card-037",
+						"icon": {
+							"filename": "/placeholders/icon-joy.svg",
+							"alt": ""
+						},
+						"heading": "Joy",
+						"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+					}
+				],
+				"background": "tinted"
+			}
+		],
+		"seo_title": "Vision & Mission",
+		"seo_description": "Placeholder meta description for the about page."
+	}
+}

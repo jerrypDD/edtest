@@ -1,0 +1,17 @@
+.wrap {
+	padding-top: calc(var(--header-height) + 80px);
+	text-align: center;
+}
+
+.wrap :global(.heading-2) {
+	margin-inline: auto;
+}
+
+.text {
+	margin: 20px 0 32px;
+}
+
+.small {
+	margin-top: 32px;
+	font-size: var(--text-small);
+}

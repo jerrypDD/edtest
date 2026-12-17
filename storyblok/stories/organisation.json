@@ -1,0 +1,363 @@
+{
+	"name": "Organisation",
+	"full_slug": "organisation",
+	"content": {
+		"component": "page",
+		"body": [
+			{
+				"component": "hero_sub",
+				"_uid": "hero_sub-039",
+				"heading": "Organisation",
+				"image": {
+					"filename": "/placeholders/hero-organisation.svg",
+					"alt": ""
+				},
+				"overlay": "soft"
+			},
+			{
+				"component": "intro_text",
+				"_uid": "intro_text-040",
+				"text": "Meet the people who lead the group. Placeholder intro copy.",
+				"align": "center"
+			},
+			{
+				"component": "team_section",
+				"_uid": "team_section-047",
+				"heading": "Group management",
+				"members": [
+					{
+						"component": "person",
+						"_uid": "person-041",
+						"photo": {
+							"filename": "/placeholders/person-01.svg",
+							"alt": "Portrait placeholder 1"
+						},
+						"name": "Firstname Lastname 1",
+						"role": "Group CEO",
+						"bio": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Short biography placeholder for the Group CEO. This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+										}
+									]
+								}
+							]
+						}
+					},
+					{
+						"component": "person",
+						"_uid": "person-042",
+						"photo": {
+							"filename": "/placeholders/person-02.svg",
+							"alt": "Portrait placeholder 2"
+						},
+						"name": "Firstname Lastname 2",
+						"role": "Group CFO",
+						"bio": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Short biography placeholder for the Group CFO. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+										}
+									]
+								}
+							]
+						}
+					},
+					{
+						"component": "person",
+						"_uid": "person-043",
+						"photo": {
+							"filename": "/placeholders/person-03.svg",
+							"alt": "Portrait placeholder 3"
+						},
+						"name": "Firstname Lastname 3",
+						"role": "Managing Director",
+						"bio": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Short biography placeholder for the Managing Director. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+										}
+									]
+								}
+							]
+						}
+					},
+					{
+						"component": "person",
+						"_uid": "person-044",
+						"photo": {
+							"filename": "/placeholders/person-04.svg",
+							"alt": "Portrait placeholder 4"
+						},
+						"name": "Firstname Lastname 4",
+						"role": "Managing Director",
+						"bio": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Short biography placeholder for the Managing Director. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+										}
+									]
+								}
+							]
+						}
+					},
+					{
+						"component": "person",
+						"_uid": "person-045",
+						"photo": {
+							"filename": "/placeholders/person-05.svg",
+							"alt": "Portrait placeholder 5"
+						},
+						"name": "Firstname Lastname 5",
+						"role": "Managing Director",
+						"bio": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Short biography placeholder for the Managing Director. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+										}
+									]
+								}
+							]
+						}
+					},
+					{
+						"component": "person",
+						"_uid": "person-046",
+						"photo": {
+							"filename": "/placeholders/person-06.svg",
+							"alt": "Portrait placeholder 6"
+						},
+						"name": "Firstname Lastname 6",
+						"role": "Chief Sustainability Officer",
+						"bio": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Short biography placeholder for the Chief Sustainability Officer. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+										}
+									]
+								}
+							]
+						}
+					}
+				],
+				"background": "tinted"
+			},
+			{
+				"component": "team_section",
+				"_uid": "team_section-050",
+				"heading": "Extended team",
+				"members": [
+					{
+						"component": "person",
+						"_uid": "person-048",
+						"photo": {
+							"filename": "/placeholders/person-07.svg",
+							"alt": "Portrait placeholder 7"
+						},
+						"name": "Firstname Lastname 7",
+						"role": "Managing Director",
+						"bio": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Short biography placeholder for the Managing Director. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+										}
+									]
+								}
+							]
+						}
+					},
+					{
+						"component": "person",
+						"_uid": "person-049",
+						"photo": {
+							"filename": "/placeholders/person-08.svg",
+							"alt": "Portrait placeholder 8"
+						},
+						"name": "Firstname Lastname 8",
+						"role": "Business Development Manager",
+						"bio": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Short biography placeholder for the Business Development Manager. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+										}
+									]
+								}
+							]
+						}
+					}
+				],
+				"background": "plain"
+			},
+			{
+				"component": "team_section",
+				"_uid": "team_section-056",
+				"heading": "Board of directors",
+				"members": [
+					{
+						"component": "person",
+						"_uid": "person-051",
+						"photo": {
+							"filename": "/placeholders/person-09.svg",
+							"alt": "Portrait placeholder 9"
+						},
+						"name": "Firstname Lastname 9",
+						"role": "Chair of the Board",
+						"bio": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Short biography placeholder for the Chair of the Board. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+										}
+									]
+								}
+							]
+						}
+					},
+					{
+						"component": "person",
+						"_uid": "person-052",
+						"photo": {
+							"filename": "/placeholders/person-10.svg",
+							"alt": "Portrait placeholder 10"
+						},
+						"name": "Firstname Lastname 10",
+						"role": "Board Member",
+						"bio": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Short biography placeholder for the Board Member. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+										}
+									]
+								}
+							]
+						}
+					},
+					{
+						"component": "person",
+						"_uid": "person-053",
+						"photo": {
+							"filename": "/placeholders/person-11.svg",
+							"alt": "Portrait placeholder 11"
+						},
+						"name": "Firstname Lastname 11",
+						"role": "Board Member",
+						"bio": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Short biography placeholder for the Board Member. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+										}
+									]
+								}
+							]
+						}
+					},
+					{
+						"component": "person",
+						"_uid": "person-054",
+						"photo": {
+							"filename": "/placeholders/person-12.svg",
+							"alt": "Portrait placeholder 12"
+						},
+						"name": "Firstname Lastname 12",
+						"role": "Board Member",
+						"bio": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Short biography placeholder for the Board Member. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+										}
+									]
+								}
+							]
+						}
+					},
+					{
+						"component": "person",
+						"_uid": "person-055",
+						"photo": {
+							"filename": "/placeholders/person-13.svg",
+							"alt": "Portrait placeholder 13"
+						},
+						"name": "Firstname Lastname 13",
+						"role": "Board Member",
+						"bio": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Short biography placeholder for the Board Member. This is placeholder copy. Replace it in Storyblok with the final text for this section."
+										}
+									]
+								}
+							]
+						}
+					}
+				],
+				"background": "tinted"
+			}
+		],
+		"seo_title": "Organisation",
+		"seo_description": "Placeholder meta description for the organisation page."
+	}
+}

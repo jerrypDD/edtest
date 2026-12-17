@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-label="Hero image · sustainability">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bb5f5f"/><stop offset="1" stop-color="#fff5f2"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="url(#g)"/><circle cx="-653" cy="-184" r="77" fill="#fff" fill-opacity="0.12"/><circle cx="-576" cy="-54" r="19" fill="#fff" fill-opacity="0.12"/><circle cx="-96" cy="-626" r="250" fill="#fff" fill-opacity="0.12"/><text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle" font-family="system-ui, sans-serif" font-size="65" fill="#fff" fill-opacity="0.85">Hero image · sustainability</text>
+</svg>

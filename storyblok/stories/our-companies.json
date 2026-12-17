@@ -1,0 +1,283 @@
+{
+	"name": "Our companies",
+	"full_slug": "our-companies",
+	"content": {
+		"component": "page",
+		"body": [
+			{
+				"component": "hero_sub",
+				"_uid": "hero_sub-057",
+				"heading": "Our companies",
+				"image": {
+					"filename": "/placeholders/hero-companies.svg",
+					"alt": ""
+				},
+				"overlay": "soft"
+			},
+			{
+				"component": "intro_text",
+				"_uid": "intro_text-058",
+				"text": "The group consists of seven business units. Placeholder intro copy.",
+				"align": "center"
+			},
+			{
+				"component": "company_list",
+				"_uid": "company_list-073",
+				"companies": [
+					{
+						"component": "company",
+						"_uid": "company-060",
+						"name": "Lekolar",
+						"logo": {
+							"filename": "/placeholders/company-lekolar.svg",
+							"alt": "Lekolar"
+						},
+						"body": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Lekolar: This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+										}
+									]
+								}
+							]
+						},
+						"buttons": [
+							{
+								"component": "button",
+								"_uid": "btn-059",
+								"label": "Visit Lekolar",
+								"link": {
+									"linktype": "url",
+									"url": "https://www.lekolar.se/",
+									"target": "_blank"
+								},
+								"variant": "primary"
+							}
+						]
+					},
+					{
+						"component": "company",
+						"_uid": "company-062",
+						"name": "Heutink",
+						"logo": {
+							"filename": "/placeholders/company-heutink.svg",
+							"alt": "Heutink"
+						},
+						"body": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Heutink: This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+										}
+									]
+								}
+							]
+						},
+						"buttons": [
+							{
+								"component": "button",
+								"_uid": "btn-061",
+								"label": "Visit Heutink",
+								"link": {
+									"linktype": "url",
+									"url": "https://www.heutink.nl/",
+									"target": "_blank"
+								},
+								"variant": "primary"
+							}
+						]
+					},
+					{
+						"component": "company",
+						"_uid": "company-064",
+						"name": "Baert",
+						"logo": {
+							"filename": "/placeholders/company-baert.svg",
+							"alt": "Baert"
+						},
+						"body": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Baert: This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+										}
+									]
+								}
+							]
+						},
+						"buttons": [
+							{
+								"component": "button",
+								"_uid": "btn-063",
+								"label": "Visit Baert",
+								"link": {
+									"linktype": "url",
+									"url": "https://www.baert.com/",
+									"target": "_blank"
+								},
+								"variant": "primary"
+							}
+						]
+					},
+					{
+						"component": "company",
+						"_uid": "company-066",
+						"name": "TTS Group",
+						"logo": {
+							"filename": "/placeholders/company-tts.svg",
+							"alt": "TTS Group"
+						},
+						"body": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "TTS Group: This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+										}
+									]
+								}
+							]
+						},
+						"buttons": [
+							{
+								"component": "button",
+								"_uid": "btn-065",
+								"label": "Visit TTS Group",
+								"link": {
+									"linktype": "url",
+									"url": "https://www.tts-group.co.uk/",
+									"target": "_blank"
+								},
+								"variant": "primary"
+							}
+						]
+					},
+					{
+						"component": "company",
+						"_uid": "company-068",
+						"name": "Eduviva International",
+						"logo": {
+							"filename": "/placeholders/company-eduviva-international.svg",
+							"alt": "Eduviva International"
+						},
+						"body": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Eduviva International: This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+										}
+									]
+								}
+							]
+						},
+						"buttons": [
+							{
+								"component": "button",
+								"_uid": "btn-067",
+								"label": "Contact",
+								"link": {
+									"linktype": "email",
+									"email": "info@example.com"
+								},
+								"variant": "primary"
+							}
+						]
+					},
+					{
+						"component": "company",
+						"_uid": "company-070",
+						"name": "Panduro",
+						"logo": {
+							"filename": "/placeholders/company-panduro.svg",
+							"alt": "Panduro"
+						},
+						"body": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Panduro: This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+										}
+									]
+								}
+							]
+						},
+						"buttons": [
+							{
+								"component": "button",
+								"_uid": "btn-069",
+								"label": "Visit Panduro",
+								"link": {
+									"linktype": "url",
+									"url": "https://panduro.com/",
+									"target": "_blank"
+								},
+								"variant": "primary"
+							}
+						]
+					},
+					{
+						"component": "company",
+						"_uid": "company-072",
+						"name": "Pulebo",
+						"logo": {
+							"filename": "/placeholders/company-pulebo.svg",
+							"alt": "Pulebo"
+						},
+						"body": {
+							"type": "doc",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Pulebo: This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+										}
+									]
+								}
+							]
+						},
+						"buttons": [
+							{
+								"component": "button",
+								"_uid": "btn-071",
+								"label": "Contact",
+								"link": {
+									"linktype": "email",
+									"email": "info@example.com"
+								},
+								"variant": "primary"
+							}
+						]
+					}
+				]
+			}
+		],
+		"seo_title": "Our companies",
+		"seo_description": "Placeholder meta description for the companies page."
+	}
+}

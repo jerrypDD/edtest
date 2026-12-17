@@ -1,0 +1,144 @@
+{
+	"name": "Sustainability",
+	"full_slug": "sustainability",
+	"content": {
+		"component": "page",
+		"body": [
+			{
+				"component": "hero_sub",
+				"_uid": "hero_sub-074",
+				"heading": "Sustainability",
+				"image": {
+					"filename": "/placeholders/hero-sustainability.svg",
+					"alt": ""
+				},
+				"overlay": "soft"
+			},
+			{
+				"component": "intro_text",
+				"_uid": "intro_text-075",
+				"text": "Sustainability is fundamental to how the group operates. Placeholder intro copy.",
+				"align": "center"
+			},
+			{
+				"component": "card_grid",
+				"_uid": "card_grid-079",
+				"heading": "",
+				"intro": "The sustainability work rests on three areas. Placeholder intro.",
+				"cards": [
+					{
+						"component": "icon_card",
+						"_uid": "icon_card-076",
+						"icon": {
+							"filename": "/placeholders/icon-planet.svg",
+							"alt": ""
+						},
+						"heading": "Planet",
+						"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+					},
+					{
+						"component": "icon_card",
+						"_uid": "icon_card-077",
+						"icon": {
+							"filename": "/placeholders/icon-society.svg",
+							"alt": ""
+						},
+						"heading": "Society",
+						"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+					},
+					{
+						"component": "icon_card",
+						"_uid": "icon_card-078",
+						"icon": {
+							"filename": "/placeholders/icon-people.svg",
+							"alt": ""
+						},
+						"heading": "People",
+						"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+					}
+				],
+				"background": "tinted"
+			},
+			{
+				"component": "rich_text",
+				"_uid": "rich_text-080",
+				"body": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "heading",
+							"attrs": {
+								"level": 4
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "ESG model"
+								}
+							]
+						},
+						{
+							"type": "image",
+							"attrs": {
+								"src": "/placeholders/esg-model.svg",
+								"alt": "ESG model placeholder"
+							}
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "For more information, see:"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "Sustainability report (placeholder link)",
+									"marks": [
+										{
+											"type": "link",
+											"attrs": {
+												"href": "#",
+												"linktype": "url",
+												"target": "_blank"
+											}
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "Hållbarhetsrapport (placeholder link)",
+									"marks": [
+										{
+											"type": "link",
+											"attrs": {
+												"href": "#",
+												"linktype": "url",
+												"target": "_blank"
+											}
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				"columns": "one",
+				"max_width": "wide",
+				"background": "plain"
+			}
+		],
+		"seo_title": "Sustainability",
+		"seo_description": "Placeholder meta description for the sustainability page."
+	}
+}

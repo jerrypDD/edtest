@@ -1,0 +1,229 @@
+{
+	"name": "Home",
+	"full_slug": "home",
+	"content": {
+		"component": "page",
+		"body": [
+			{
+				"component": "hero_home",
+				"_uid": "hero_home-015",
+				"heading": "Where learning and creativity grow together",
+				"image": {
+					"filename": "/placeholders/hero-home.svg",
+					"alt": ""
+				},
+				"overlay": "soft"
+			},
+			{
+				"component": "intro_text",
+				"_uid": "intro_text-016",
+				"text": "A group of education and creative-materials companies serving educators and consumers across Northern Europe. Placeholder intro copy.",
+				"align": "center"
+			},
+			{
+				"component": "text_image",
+				"_uid": "text_image-018",
+				"heading": "Built for what comes next",
+				"body": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "“This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout.”"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "Firstname Lastname",
+									"marks": [
+										{
+											"type": "bold"
+										}
+									]
+								},
+								{
+									"type": "text",
+									"text": ", Group CEO"
+								}
+							]
+						}
+					]
+				},
+				"buttons": [
+					{
+						"component": "button",
+						"_uid": "btn-017",
+						"label": "Read more",
+						"link": {
+							"linktype": "story",
+							"cached_url": "about-us"
+						},
+						"variant": "primary"
+					}
+				],
+				"image": {
+					"filename": "/placeholders/home-future.svg",
+					"alt": ""
+				},
+				"image_side": "right",
+				"background": "tinted"
+			},
+			{
+				"component": "logo_grid",
+				"_uid": "logo_grid-027",
+				"heading": "Our companies",
+				"items": [
+					{
+						"component": "logo_item",
+						"_uid": "logo_item-019",
+						"image": {
+							"filename": "/placeholders/company-lekolar.svg",
+							"alt": "Lekolar"
+						},
+						"label": "",
+						"link": {
+							"linktype": "story",
+							"cached_url": "our-companies"
+						}
+					},
+					{
+						"component": "logo_item",
+						"_uid": "logo_item-020",
+						"image": {
+							"filename": "/placeholders/company-heutink.svg",
+							"alt": "Heutink"
+						},
+						"label": "",
+						"link": {
+							"linktype": "story",
+							"cached_url": "our-companies"
+						}
+					},
+					{
+						"component": "logo_item",
+						"_uid": "logo_item-021",
+						"image": {
+							"filename": "/placeholders/company-baert.svg",
+							"alt": "Baert"
+						},
+						"label": "",
+						"link": {
+							"linktype": "story",
+							"cached_url": "our-companies"
+						}
+					},
+					{
+						"component": "logo_item",
+						"_uid": "logo_item-022",
+						"image": {
+							"filename": "/placeholders/company-tts.svg",
+							"alt": "TTS Group"
+						},
+						"label": "",
+						"link": {
+							"linktype": "story",
+							"cached_url": "our-companies"
+						}
+					},
+					{
+						"component": "logo_item",
+						"_uid": "logo_item-023",
+						"image": {
+							"filename": "/placeholders/company-eduviva-international.svg",
+							"alt": "Eduviva International"
+						},
+						"label": "",
+						"link": {
+							"linktype": "story",
+							"cached_url": "our-companies"
+						}
+					},
+					{
+						"component": "logo_item",
+						"_uid": "logo_item-024",
+						"image": {
+							"filename": "/placeholders/company-panduro.svg",
+							"alt": "Panduro"
+						},
+						"label": "",
+						"link": {
+							"linktype": "story",
+							"cached_url": "our-companies"
+						}
+					},
+					{
+						"component": "logo_item",
+						"_uid": "logo_item-025",
+						"image": {
+							"filename": "/placeholders/company-pulebo.svg",
+							"alt": "Pulebo"
+						},
+						"label": "",
+						"link": {
+							"linktype": "story",
+							"cached_url": "our-companies"
+						}
+					}
+				],
+				"buttons": [
+					{
+						"component": "button",
+						"_uid": "btn-026",
+						"label": "Read more",
+						"link": {
+							"linktype": "story",
+							"cached_url": "our-companies"
+						},
+						"variant": "primary"
+					}
+				]
+			},
+			{
+				"component": "text_image",
+				"_uid": "text_image-029",
+				"heading": "Committed to sustainability",
+				"body": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+								}
+							]
+						}
+					]
+				},
+				"buttons": [
+					{
+						"component": "button",
+						"_uid": "btn-028",
+						"label": "Read more",
+						"link": {
+							"linktype": "story",
+							"cached_url": "sustainability"
+						},
+						"variant": "primary"
+					}
+				],
+				"image": {
+					"filename": "/placeholders/home-sustainability.svg",
+					"alt": ""
+				},
+				"image_side": "left",
+				"background": "tinted"
+			}
+		],
+		"seo_title": "Home",
+		"seo_description": "Placeholder meta description for the home page."
+	}
+}

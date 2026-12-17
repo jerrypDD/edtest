@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750" role="img" aria-label="Portrait 5">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bb5f5f"/><stop offset="1" stop-color="#fff5f2"/></linearGradient></defs>
+<rect width="600" height="750" fill="url(#g)"/><circle cx="462" cy="443" r="263" fill="#fff" fill-opacity="0.12"/><circle cx="234" cy="308" r="278" fill="#fff" fill-opacity="0.12"/><circle cx="246" cy="60" r="203" fill="#fff" fill-opacity="0.12"/><text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle" font-family="system-ui, sans-serif" font-size="36" fill="#fff" fill-opacity="0.85">Portrait 5</text>
+</svg>

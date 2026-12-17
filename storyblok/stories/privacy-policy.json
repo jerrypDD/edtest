@@ -1,0 +1,107 @@
+{
+	"name": "Privacy Policy",
+	"full_slug": "privacy-policy",
+	"content": {
+		"component": "page",
+		"body": [
+			{
+				"component": "rich_text",
+				"_uid": "rich_text-083",
+				"heading": "Privacy Policy",
+				"body": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "heading",
+							"attrs": {
+								"level": 4
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "General Data Protection Regulation"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+								}
+							]
+						},
+						{
+							"type": "heading",
+							"attrs": {
+								"level": 5
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Contact persons for customers"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+								}
+							]
+						},
+						{
+							"type": "heading",
+							"attrs": {
+								"level": 5
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Contact persons for suppliers"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+								}
+							]
+						},
+						{
+							"type": "heading",
+							"attrs": {
+								"level": 5
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Job applicants"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout."
+								}
+							]
+						}
+					]
+				},
+				"columns": "one",
+				"max_width": "narrow",
+				"background": "plain"
+			}
+		],
+		"seo_title": "Privacy Policy"
+	}
+}

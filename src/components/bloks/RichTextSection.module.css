@@ -1,0 +1,18 @@
+.heading {
+	margin-bottom: 32px;
+}
+
+.body {
+	line-height: 1.7;
+}
+
+@media (min-width: 768px) {
+	.body[data-columns='two'] {
+		column-count: 2;
+		column-gap: 48px;
+	}
+
+	.body[data-columns='two'] > * {
+		break-inside: avoid;
+	}
+}

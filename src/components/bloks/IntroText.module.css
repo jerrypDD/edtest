@@ -1,0 +1,20 @@
+.text {
+	margin: 0 auto;
+	max-width: var(--container-narrow);
+	font-size: var(--text-intro);
+	font-weight: var(--weight-regular);
+	line-height: 1.4;
+	text-align: center;
+	white-space: pre-line;
+}
+
+.text[data-align='left'] {
+	text-align: left;
+	margin-left: 0;
+}
+
+@media (max-width: 767px) {
+	.text {
+		text-align: left;
+	}
+}
