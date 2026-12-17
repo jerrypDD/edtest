@@ -1,6 +1,8 @@
 import { animationFields, animationTab } from './animation-fields.mjs';
 
 const BRAND = '#9a4e4e';
+/** Eduviva Group AB at MFN; mirrors DEFAULT_FEED_ID in src/lib/mfn.ts. */
+const DEFAULT_FEED_ID = '77f7278b-29eb-40ff-81c8-c554efe48e61';
 
 const text = (display_name, extra = {}) => ({ type: 'text', display_name, ...extra });
 const textarea = (display_name, extra = {}) => ({ type: 'textarea', display_name, ...extra });
@@ -8,7 +10,7 @@ const richtext = (display_name, extra = {}) => ({ type: 'richtext', display_name
 const asset = (display_name, extra = {}) => ({ type: 'asset', display_name, filetypes: ['images'], ...extra });
 const link = (display_name, extra = {}) => ({ type: 'multilink', display_name, ...extra });
 const number = (display_name, extra = {}) => ({ type: 'number', display_name, ...extra });
-const datetime = (display_name, extra = {}) => ({ type: 'datetime', display_name, ...extra });
+const boolean = (display_name, extra = {}) => ({ type: 'boolean', display_name, ...extra });
 const option = (display_name, options, default_value, extra = {}) => ({
 	type: 'option',
 	display_name,
@@ -37,17 +39,6 @@ export const components = [
 		seo_description: textarea('SEO description'),
 		og_image: asset('Share image'),
 		'tab-seo': tab('SEO', ['seo_title', 'seo_description', 'og_image']),
-	}),
-	root('press_release', 'Press release', {
-		title: text('Title', { required: true }),
-		date: datetime('Date', { required: true }),
-		summary: textarea('Summary'),
-		image: asset('Image'),
-		body: richtext('Body'),
-		seo_description: textarea('SEO description', { description: 'Defaults to the summary.' }),
-		...animationFields,
-		...animationTab,
-		'tab-seo': tab('SEO', ['seo_description']),
 	}),
 	root(
 		'site_settings',
@@ -104,7 +95,10 @@ export const components = [
 	section('press_list', 'Press list', {
 		heading: text('Heading'),
 		intro: textarea('Intro'),
-		limit: number('Number of items', { default_value: '10' }),
+		feed_id: text('MFN feed id', { default_value: DEFAULT_FEED_ID, description: 'The entity id of the company at feed.mfn.se.' }),
+		show_search: boolean('Show search', { default_value: true }),
+		show_filters: boolean('Show filters', { default_value: true, description: 'Language, year and type.' }),
+		page_size: number('Items per page', { default_value: '10', description: '"Show more" loads another page.' }),
 		subscribe_label: text('Subscribe link label'),
 		subscribe_link: link('Subscribe link'),
 	}),

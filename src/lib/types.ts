@@ -1,4 +1,4 @@
-import type { StoryblokBlockData, StoryblokRichTextDoc } from '@storyblok/react';
+import type { StoryblokBlockData } from '@storyblok/react';
 import type { AnimationFields } from './animation';
 import type { StoryblokAsset } from './image';
 import type { StoryblokLink } from './link';
@@ -56,13 +56,16 @@ export interface PageContent extends StoryblokBlockData {
 	body?: StoryblokBlockData[];
 }
 
-export interface PressReleaseContent extends StoryblokBlockData, AnimationFields {
-	title?: string;
-	date?: string;
-	summary?: string;
-	body?: StoryblokRichTextDoc;
-	image?: StoryblokAsset;
-	seo_description?: string;
-}
-
 export type SectionBlock<T extends object> = StoryblokBlockData & AnimationFields & T;
+
+export type PressListBlock = SectionBlock<{
+	heading?: string;
+	intro?: string;
+	/** MFN entity id of the feed; empty means the site default. */
+	feed_id?: string;
+	show_search?: boolean;
+	show_filters?: boolean;
+	page_size?: string | number;
+	subscribe_label?: string;
+	subscribe_link?: StoryblokLink;
+}>;

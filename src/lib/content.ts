@@ -6,7 +6,7 @@ import { cacheLife, cacheTag, revalidateTag } from 'next/cache';
 import { connection } from 'next/server';
 import type { StoryblokBlockData } from '@storyblok/react';
 import { env } from './env';
-import type { PressReleaseContent, SiteSettings, Story } from './types';
+import type { SiteSettings, Story } from './types';
 
 const SETTINGS_SLUG = 'settings';
 const STORIES_DIR = path.join(process.cwd(), 'storyblok', 'stories');
@@ -79,21 +79,6 @@ async function readStory(key: string): Promise<Story | null> {
 	return data.story as unknown as Story;
 }
 
-async function readPressReleases(limit: number): Promise<Story<PressReleaseContent>[]> {
-	const { data, error } = await api().stories.list({
-		query: {
-			version: env.version,
-			starts_with: 'press/',
-			is_startpage: 0,
-			sort_by: 'content.date:desc',
-			per_page: limit,
-			content_type: 'press_release',
-		},
-	});
-	if (error || !data) throw error ?? new Error('Empty response for press releases');
-	return data.stories as unknown as Story<PressReleaseContent>[];
-}
-
 /*
  * Published content is cached across requests for a minute (stale-while-
  * revalidate) and dropped by the publish webhook. Draft content is read on
@@ -108,23 +93,10 @@ async function readPublishedStory(key: string): Promise<Story | null> {
 	return readStory(key);
 }
 
-async function readPublishedPressReleases(limit: number): Promise<Story<PressReleaseContent>[]> {
-	'use cache';
-	cacheLife('minutes');
-	cacheTag(CONTENT_TAG);
-	return readPressReleases(limit);
-}
-
 async function storyFromApi(key: string): Promise<Story | null> {
 	if (env.version === 'published') return readPublishedStory(key);
 	await connection();
 	return readStory(key);
-}
-
-async function pressReleasesFromApi(limit: number): Promise<Story<PressReleaseContent>[]> {
-	if (env.version === 'published') return readPublishedPressReleases(limit);
-	await connection();
-	return readPressReleases(limit);
 }
 
 /* ---------- public API: each read happens once per request ---------- */
@@ -141,17 +113,6 @@ export function fetchStory<C = StoryblokBlockData>(slug: string): Promise<Story<
 export function fetchSettings(): Promise<Story<SiteSettings> | null> {
 	return fetchStory<SiteSettings>(SETTINGS_SLUG);
 }
-
-/** Press releases, newest first by their `date` field. */
-export const fetchPressReleases = cache(async (limit: number): Promise<Story<PressReleaseContent>[]> => {
-	if (env.source === 'local') {
-		return ((await readSeedStories()) as Story<PressReleaseContent>[])
-			.filter((s) => s.full_slug.startsWith('press/') && s.content.component === 'press_release')
-			.sort((a, b) => (b.content.date ?? '').localeCompare(a.content.date ?? ''))
-			.slice(0, limit);
-	}
-	return pressReleasesFromApi(limit);
-});
 
 /** Drops every cached published read, so the next request fetches the new content. */
 export async function revalidateContent(): Promise<void> {

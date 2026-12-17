@@ -39,9 +39,15 @@ with the same base name (any extension) into `storyblok/assets/` and the asset
 push uploads that file instead of the placeholder. `storyblok/asset-map.json`
 records what has been uploaded; delete an entry to re-upload it.
 
-The seed copy is the live site's (eduvivagroup.com); only the press releases are placeholders. Edit `storyblok/seed.mjs` and run
-`node storyblok/seed.mjs` to regenerate the JSON, or edit the stories in
-Storyblok once pushed.
+The seed copy is the live site's (eduvivagroup.com). Edit `storyblok/seed.mjs`
+and run `node storyblok/seed.mjs` to regenerate the JSON, or edit the stories in
+Storyblok once pushed. To remove stories or components from the space:
+
+```sh
+node storyblok/delete.mjs stories <full_slug ...>
+node storyblok/delete.mjs components <name ...>
+node storyblok/delete.mjs fields <component> <key ...>   # the component push never removes fields
+```
 
 ## Visual Editor
 
@@ -77,7 +83,6 @@ curl -X POST "https://<site>/api/revalidate?secret=$STORYBLOK_REVALIDATE_SECRET"
 |-------|--------|
 | `site_settings` | site_name, logo, logo_inverted, nav_links, footer_columns, email, phone, contact_lines, social_links, legal_links, copyright |
 | `page` | body, seo_title, seo_description, og_image |
-| `press_release` | title, date, summary, image, body |
 | `hero_home`, `hero_sub` | heading, image, overlay |
 | `intro_text` | text, align |
 | `text_image` | heading, body, buttons, image, image_side, background |
@@ -86,7 +91,7 @@ curl -X POST "https://<site>/api/revalidate?secret=$STORYBLOK_REVALIDATE_SECRET"
 | `card_grid` | heading, intro, cards (icon_card), background |
 | `company_list` | companies (company) |
 | `team_section` | heading, members (person), background |
-| `press_list` | heading, intro, limit, subscribe_label, subscribe_link |
+| `press_list` | heading, intro, feed_id, show_search, show_filters, page_size, subscribe_label, subscribe_link |
 
 ### Animation tab (every section)
 
@@ -106,9 +111,25 @@ Reduced-motion users get a plain fade.
 
 ## Press
 
-`press_list` lists `press_release` stories in the `press` folder. The real
-feed will come from an external API later; replace `fetchPressReleases` in
-`src/lib/content.ts` when that lands.
+Press releases are not stories; they come from the public MFN feed
+(`feed.mfn.se`). The `press_list` block's **MFN feed id** is the company's
+entity id at MFN (defaults to Eduviva Group AB's); the same block decides
+whether search and the language / year / type filters are shown and how many
+items a page holds ("Show more" loads the next page).
+
+`src/lib/mfn.ts` fetches the whole feed once (`fetchPressItems`, 22 items
+today, no paging) and caches it for a minute under the tag `mfn`; the feed
+itself sends `Cache-Control: no-store`, so this is the only cache in front of
+it. The publish webhook (`/api/revalidate`) drops the `mfn` tag together with
+the Storyblok content. Searching and filtering happen in the browser
+(`PressFeed`), and the filter is kept in the url (`/press?q=tts&lang=en&year=2026&type=ir`)
+so a filtered list can be linked.
+
+`/press/<slug>` renders the release with that slug from the feed (`PressArticle`):
+date, title, preamble, the feed's html body and its attachments. The feed id
+is read from the press start page's `press_list` block, so one field controls
+both the list and the release pages. No env variable is needed; the feed is
+public.
 
 ## Scripts
 

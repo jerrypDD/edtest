@@ -1,31 +1,28 @@
 import Link from 'next/link';
+import { Suspense } from 'react';
 import type { StoryblokBlockComponentProps } from '@storyblok/react';
 import Reveal from '@/components/motion/Reveal';
 import { readAnimation } from '@/lib/animation';
-import { fetchPressReleases } from '@/lib/content';
-import { formatDate } from '@/lib/date';
-import { isExternalHref, linkHref, linkTarget, type StoryblokLink } from '@/lib/link';
-import type { SectionBlock } from '@/lib/types';
+import { isExternalHref, linkHref, linkTarget } from '@/lib/link';
+import { fetchPressItems } from '@/lib/mfn';
+import { feedIdOf } from '@/lib/press';
+import type { PressListBlock } from '@/lib/types';
+import PressFeed, { PressItems } from './PressFeed';
 import styles from './PressList.module.css';
 
-type Block = SectionBlock<{
-	heading?: string;
-	intro?: string;
-	limit?: string | number;
-	subscribe_label?: string;
-	subscribe_link?: StoryblokLink;
-}>;
+const DEFAULT_PAGE_SIZE = 10;
 
-const DEFAULT_LIMIT = 10;
+/** Storyblok number fields arrive as strings, and as "" when untouched. */
+function pageSizeOf(block: PressListBlock): number {
+	const size = Number(block.page_size);
+	return Number.isInteger(size) && size > 0 ? size : DEFAULT_PAGE_SIZE;
+}
 
-/**
- * Lists the press_release stories in the "press" folder. The real feed will
- * come from an external press API later; this block is where it plugs in.
- */
-export default async function PressList({ block, editable }: StoryblokBlockComponentProps<Block>) {
+/** Lists the MFN press feed. The whole feed is loaded here; PressFeed filters and pages it in the browser. */
+export default async function PressList({ block, editable }: StoryblokBlockComponentProps<PressListBlock>) {
 	const settings = readAnimation(block);
-	const limit = Number(block.limit) > 0 ? Number(block.limit) : DEFAULT_LIMIT;
-	const releases = await fetchPressReleases(limit);
+	const pageSize = pageSizeOf(block);
+	const items = await fetchPressItems(feedIdOf(block));
 	const subscribeHref = linkHref(block.subscribe_link);
 	const subscribeTarget = linkTarget(block.subscribe_link);
 	return (
@@ -48,20 +45,10 @@ export default async function PressList({ block, editable }: StoryblokBlockCompo
 						) : null}
 					</Reveal>
 				) : null}
-				<ol className={styles.list}>
-					{releases.map((release, index) => (
-						<Reveal key={release.uuid} as="li" settings={settings} index={index + 1} className={styles.item}>
-							<time dateTime={release.content.date} className={styles.date}>
-								{formatDate(release.content.date)}
-							</time>
-							<h3 className={styles.title}>
-								<Link href={`/${release.full_slug}`}>{release.content.title || release.name}</Link>
-							</h3>
-							{release.content.summary ? <p className={styles.summary}>{release.content.summary}</p> : null}
-						</Reveal>
-					))}
-				</ol>
-				{releases.length === 0 ? <p className={styles.empty}>No press releases yet.</p> : null}
+				{/* useSearchParams needs a Suspense boundary; the unfiltered first page stands in while it resolves. */}
+				<Suspense fallback={<PressItems items={items.slice(0, pageSize)} settings={settings} pageSize={pageSize} />}>
+					<PressFeed items={items} settings={settings} pageSize={pageSize} showSearch={block.show_search !== false} showFilters={block.show_filters !== false} />
+				</Suspense>
 			</div>
 		</section>
 	);

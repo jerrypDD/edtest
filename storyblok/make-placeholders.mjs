@@ -54,7 +54,6 @@ for (const company of ['lekolar', 'heutink', 'baert', 'tts', 'eduviva-internatio
 for (let i = 1; i <= 13; i++) add(`person-${String(i).padStart(2, '0')}`, 600, 750, `Portrait ${i}`);
 for (const icon of ['ownership', 'collaboration', 'joy', 'planet', 'society', 'people']) add(`icon-${icon}`, 160, 160, icon[0].toUpperCase(), { icon: true });
 add('esg-model', 1600, 900, 'ESG model diagram');
-for (let i = 1; i <= 4; i++) add(`press-${String(i).padStart(2, '0')}`, 1200, 750, `Press image ${i}`);
 
 for (const [name, content] of files) writeFileSync(join(OUT, `${name}.svg`), content);
 console.log(`wrote ${files.length} placeholders to public/placeholders`);

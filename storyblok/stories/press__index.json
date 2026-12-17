@@ -22,7 +22,10 @@
 				"_uid": "press_list-088",
 				"heading": "",
 				"intro": "",
-				"limit": "10",
+				"feed_id": "77f7278b-29eb-40ff-81c8-c554efe48e61",
+				"show_search": true,
+				"show_filters": true,
+				"page_size": "10",
 				"subscribe_label": "Subscribe to upcoming press releases.",
 				"subscribe_link": {
 					"linktype": "url",

@@ -1,9 +1,8 @@
 #!/usr/bin/env node
 /**
  * Writes the seed stories to storyblok/stories/*.json. The copy and images
- * are the live site's (eduvivagroup.com); the press releases are placeholders
- * until the press API lands. Re-run after editing this file:
- * `node storyblok/seed.mjs`.
+ * are the live site's (eduvivagroup.com); the press releases come from the
+ * MFN feed at runtime. Re-run after editing this file: `node storyblok/seed.mjs`.
  */
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -38,8 +37,8 @@ const page = (name, slug, body, seo = {}) => ({ name, full_slug: slug, content: 
 /* ---------- shared copy ---------- */
 
 const EMAIL = 'info@eduviva.com';
-const LOREM_LONG =
-	'This paragraph stands in for the final text. It describes the organisation, where it operates and what it offers, and is long enough to show how a block of body copy sits in the layout.';
+/** Eduviva Group AB at MFN; mirrors DEFAULT_FEED_ID in src/lib/mfn.ts. */
+const MFN_FEED_ID = '77f7278b-29eb-40ff-81c8-c554efe48e61';
 
 const COMPANIES = [
 	{
@@ -466,31 +465,16 @@ const stories = [
 				blok('press_list', {
 					heading: '',
 					intro: '',
-					limit: '10',
+					feed_id: MFN_FEED_ID,
+					show_search: true,
+					show_filters: true,
+					page_size: '10',
 					subscribe_label: 'Subscribe to upcoming press releases.',
 					subscribe_link: toUrl('https://lekolar-new-web.webflow.io/subscribe', '_blank'),
 				}),
 			],
 		},
 	},
-	...[
-		['2026-11-20', 'Press release headline placeholder one'],
-		['2026-09-04', 'Press release headline placeholder two'],
-		['2026-05-15', 'Press release headline placeholder three'],
-		['2026-02-02', 'Press release headline placeholder four'],
-	].map(([date, title], i) => ({
-		name: title,
-		full_slug: `press/placeholder-${i + 1}`,
-		published_at: `${date}T08:00:00.000Z`,
-		content: {
-			component: 'press_release',
-			title,
-			date: `${date} 08:00`,
-			summary: 'One-paragraph summary placeholder for this press release.',
-			image: img(`press-${String(i + 1).padStart(2, '0')}`),
-			body: doc(p(LOREM_LONG), p(LOREM_LONG), h(4, 'For further information'), p('Contact placeholder, ', emailLink())),
-		},
-	})),
 
 	page(
 		'Privacy Policy',

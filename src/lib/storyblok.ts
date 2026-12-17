@@ -8,7 +8,6 @@ import IntroText from '@/components/bloks/IntroText';
 import LogoGrid from '@/components/bloks/LogoGrid';
 import Page from '@/components/bloks/Page';
 import PressList from '@/components/bloks/PressList';
-import PressRelease from '@/components/bloks/PressRelease';
 import RichTextSection from '@/components/bloks/RichTextSection';
 import TeamSection from '@/components/bloks/TeamSection';
 import TextImage from '@/components/bloks/TextImage';
@@ -17,7 +16,6 @@ import TextImage from '@/components/bloks/TextImage';
 export const { StoryblokBlock } = defineStoryblokBlocks(() => ({
 	components: {
 		page: Page,
-		press_release: PressRelease,
 		hero_home: HeroHome,
 		hero_sub: HeroSub,
 		intro_text: IntroText,
@@ -33,4 +31,4 @@ export const { StoryblokBlock } = defineStoryblokBlocks(() => ({
 }));
 
 /** Content types that have their own URL. */
-export const ROUTABLE_CONTENT_TYPES = new Set(['page', 'press_release']);
+export const ROUTABLE_CONTENT_TYPES = new Set(['page']);
