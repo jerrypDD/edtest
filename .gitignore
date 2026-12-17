@@ -43,3 +43,4 @@ next-env.d.ts
 # real images dropped in for the asset push (licensed, not versioned)
 /storyblok/assets/*
 !/storyblok/assets/.gitkeep
+!.env.example
