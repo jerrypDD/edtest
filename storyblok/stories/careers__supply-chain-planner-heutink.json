@@ -1,0 +1,222 @@
+{
+	"name": "Supply Chain Planner",
+	"full_slug": "careers/supply-chain-planner-heutink",
+	"published_at": "2026-12-17T08:00:00.000Z",
+	"content": {
+		"component": "job_position",
+		"title": "Supply Chain Planner",
+		"department": "Supply Chain",
+		"location": "Nijverdal, Netherlands",
+		"employment_type": "full-time",
+		"deadline": "2027-02-15 23:59",
+		"summary": "Plan purchasing and stock for our European distribution centre so that schools and retailers always find what they need.",
+		"body": {
+			"type": "doc",
+			"content": [
+				{
+					"type": "paragraph",
+					"content": [
+						{
+							"type": "text",
+							"text": "Heutink supplies educational materials and furniture to schools and childcare across the Netherlands and Belgium, and runs one of the largest distribution centres in Eduviva Group. As Supply Chain Planner you keep availability high and working capital under control."
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"attrs": {
+						"level": 4
+					},
+					"content": [
+						{
+							"type": "text",
+							"text": "What you will do"
+						}
+					]
+				},
+				{
+					"type": "bullet_list",
+					"content": [
+						{
+							"type": "list_item",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Create purchase orders and replenishment plans for around 4,000 stock-keeping units."
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "list_item",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Monitor supplier lead times and delivery performance and act on deviations."
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "list_item",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Forecast seasonal demand together with sales and marketing, especially ahead of the school year."
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "list_item",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Improve planning parameters and reporting in our ERP system."
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"attrs": {
+						"level": 4
+					},
+					"content": [
+						{
+							"type": "text",
+							"text": "Who you are"
+						}
+					]
+				},
+				{
+					"type": "bullet_list",
+					"content": [
+						{
+							"type": "list_item",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "A degree in logistics, supply chain or business, or equivalent experience."
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "list_item",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Two or more years in planning or purchasing in wholesale or retail."
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "list_item",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Strong with data: Excel at an advanced level, experience with ERP and BI tools."
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "list_item",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Fluent in Dutch and English."
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"attrs": {
+						"level": 4
+					},
+					"content": [
+						{
+							"type": "text",
+							"text": "What we offer"
+						}
+					]
+				},
+				{
+					"type": "paragraph",
+					"content": [
+						{
+							"type": "text",
+							"text": "A full-time position, 38 hours a week, at our site in Nijverdal with the option to work from home two days a week. Salary according to the Dutch wholesale collective agreement, 25 holiday days, pension scheme and a travel allowance."
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"attrs": {
+						"level": 4
+					},
+					"content": [
+						{
+							"type": "text",
+							"text": "How to apply"
+						}
+					]
+				},
+				{
+					"type": "paragraph",
+					"content": [
+						{
+							"type": "text",
+							"text": "Apply with your CV by 15 February 2027. The first interview takes place in Nijverdal, the second online with the Supply Chain Manager and the HR Business Partner."
+						}
+					]
+				}
+			]
+		},
+		"apply_link": {
+			"linktype": "email",
+			"email": "info@eduviva.com"
+		},
+		"apply_label": "Apply now",
+		"seo_description": "Plan purchasing and stock for our European distribution centre so that schools and retailers always find what they need."
+	}
+}

@@ -28,6 +28,7 @@ const a = (text, href, linktype = 'url') => textNode(text, [{ type: 'link', attr
 const h = (level, text) => ({ type: 'heading', attrs: { level }, content: [textNode(text)] });
 const image = (name, alt) => ({ type: 'image', attrs: { src: `/placeholders/${name}.svg`, alt } });
 const doc = (...content) => ({ type: 'doc', content });
+const ul = (...items) => ({ type: 'bullet_list', content: items.map((text) => ({ type: 'list_item', content: [p(text)] })) });
 
 const button = (label, link, variant = 'primary') => ({ component: 'button', _uid: uid('btn'), label, link, variant });
 const navLink = (label, link, icon) => ({ component: 'nav_link', _uid: uid('nav'), label, link, ...(icon ? { icon } : {}) });
@@ -502,45 +503,146 @@ const stories = [
 	},
 	...[
 		{
-			slug: 'example-marketing-coordinator',
-			title: 'Example: Marketing Coordinator',
-			department: 'Marketing',
+			slug: 'key-account-manager-lekolar',
+			title: 'Key Account Manager, Public Sector',
+			department: 'Sales',
 			location: 'Osby, Sweden',
-			deadline: '2027-02-28 23:59',
-			summary: 'Plan and run campaigns for our educational brands together with the group marketing team.',
+			employment_type: 'full-time',
+			deadline: '2027-01-31 23:59',
+			summary:
+				'Own and grow our relationships with municipalities and school groups across southern Sweden, as part of the Lekolar sales team.',
 			body: doc(
-				p('You will coordinate campaigns across our brands, from brief to follow-up, and keep our channels consistent with the group identity.'),
-				h(4, 'What you bring'),
-				p('A few years in marketing, an eye for detail and the ability to work with colleagues in several countries.'),
+				p(
+					'Lekolar is the Nordic market leader in products for preschools and schools, and part of Eduviva Group. We are looking for a Key Account Manager who wants to build long-term partnerships with the public sector and help more children get access to inspiring learning environments.',
+				),
+				h(4, 'What you will do'),
+				ul(
+					'Manage and develop a portfolio of municipal and school group accounts in Skåne, Blekinge and Småland.',
+					'Lead tender responses together with our bid team and follow up on framework agreements.',
+					'Present our learning environment concepts to principals, procurement officers and educators.',
+					'Work closely with product, logistics and customer service to deliver on what we promise.',
+				),
+				h(4, 'Who you are'),
+				ul(
+					'Three or more years in B2B sales, ideally towards the public sector or education.',
+					'Comfortable with public procurement and framework agreements.',
+					'Fluent in Swedish and confident in English.',
+					'Driving licence and willingness to travel within the region two to three days a week.',
+				),
+				h(4, 'What we offer'),
+				p(
+					'A permanent, full-time position based at our head office in Osby, with flexible working and a company car. You join a team of twelve account managers and report to the Sales Director Sweden. Collective agreement, occupational pension and wellness allowance apply.',
+				),
+				h(4, 'How to apply'),
+				p(
+					'Send your CV and a short cover letter by 31 January 2027. We interview on a rolling basis, so apply early. Questions about the role can be directed to the Sales Director Sweden via the contact address below.',
+				),
 			),
 		},
 		{
-			slug: 'example-supply-chain-analyst',
-			title: 'Example: Supply Chain Analyst',
+			slug: 'supply-chain-planner-heutink',
+			title: 'Supply Chain Planner',
 			department: 'Supply Chain',
 			location: 'Nijverdal, Netherlands',
-			deadline: '2027-03-15 23:59',
-			summary: 'Analyse stock, lead times and supplier performance for our European distribution.',
+			employment_type: 'full-time',
+			deadline: '2027-02-15 23:59',
+			summary:
+				'Plan purchasing and stock for our European distribution centre so that schools and retailers always find what they need.',
 			body: doc(
-				p('You will turn data from our warehouses and suppliers into clear recommendations that keep products available for schools and retailers.'),
-				h(4, 'What you bring'),
-				p('A background in logistics or analysis, confidence with spreadsheets and reporting tools, and curiosity about how products move.'),
+				p(
+					'Heutink supplies educational materials and furniture to schools and childcare across the Netherlands and Belgium, and runs one of the largest distribution centres in Eduviva Group. As Supply Chain Planner you keep availability high and working capital under control.',
+				),
+				h(4, 'What you will do'),
+				ul(
+					'Create purchase orders and replenishment plans for around 4,000 stock-keeping units.',
+					'Monitor supplier lead times and delivery performance and act on deviations.',
+					'Forecast seasonal demand together with sales and marketing, especially ahead of the school year.',
+					'Improve planning parameters and reporting in our ERP system.',
+				),
+				h(4, 'Who you are'),
+				ul(
+					'A degree in logistics, supply chain or business, or equivalent experience.',
+					'Two or more years in planning or purchasing in wholesale or retail.',
+					'Strong with data: Excel at an advanced level, experience with ERP and BI tools.',
+					'Fluent in Dutch and English.',
+				),
+				h(4, 'What we offer'),
+				p(
+					'A full-time position, 38 hours a week, at our site in Nijverdal with the option to work from home two days a week. Salary according to the Dutch wholesale collective agreement, 25 holiday days, pension scheme and a travel allowance.',
+				),
+				h(4, 'How to apply'),
+				p('Apply with your CV by 15 February 2027. The first interview takes place in Nijverdal, the second online with the Supply Chain Manager and the HR Business Partner.'),
 			),
 		},
 		{
-			slug: 'example-store-manager',
-			title: 'Example: Store Manager',
+			slug: 'store-manager-panduro-malmo',
+			title: 'Store Manager, Panduro Malmö',
 			department: 'Retail',
 			location: 'Malmö, Sweden',
-			deadline: '2027-03-31 23:59',
-			summary: 'Lead the team and the daily operation of one of our retail stores.',
+			employment_type: 'full-time',
+			deadline: '2027-01-24 23:59',
+			summary: 'Lead the team and the daily operation of our Panduro store in central Malmö, and make it the most inspiring creative store in the city.',
 			body: doc(
-				p('You will run the store from staffing to visual merchandising and make sure every visitor leaves inspired.'),
-				h(4, 'What you bring'),
-				p('Experience leading a retail team, a service mindset and a genuine interest in learning and creativity.'),
+				p(
+					'Panduro is Scandinavia’s leading hobby and craft chain, with stores across Sweden, Denmark and Norway, and part of Eduviva Group. Our store in Malmö is one of our largest, with a team of eight and a loyal customer base of crafters, teachers and families.',
+				),
+				h(4, 'What you will do'),
+				ul(
+					'Run the store day to day: staffing, scheduling, sales follow-up and stock.',
+					'Coach and develop a team of eight sales associates.',
+					'Plan the store’s workshops and seasonal campaigns together with our marketing team.',
+					'Ensure a store that is well merchandised, tidy and inspiring every single day.',
+				),
+				h(4, 'Who you are'),
+				ul(
+					'Experience leading a retail team, preferably as store or assistant store manager.',
+					'A genuine interest in crafts and creativity, and the ability to pass it on.',
+					'Structured, commercial and calm when it is busy.',
+					'Fluent in Swedish; other Nordic languages are a plus.',
+				),
+				h(4, 'What we offer'),
+				p(
+					'A permanent full-time position with a fixed monthly salary plus store bonus. Working hours vary between weekdays and weekends. Staff discount, collective agreement and wellness allowance apply.',
+				),
+				h(4, 'How to apply'),
+				p('Send your application by 24 January 2027. Start date by agreement, ideally in March.'),
 			),
 		},
-	].map(({ slug, title, department, location, deadline, summary, body }) => ({
+		{
+			slug: 'junior-product-designer-tts',
+			title: 'Junior Product Designer',
+			department: 'Product Development',
+			location: 'Nottingham, United Kingdom',
+			employment_type: 'temporary',
+			deadline: '2027-03-01 23:59',
+			summary: 'A 12-month placement in the TTS product team, designing hands-on educational resources used by primary schools across the UK and internationally.',
+			body: doc(
+				p(
+					'TTS designs and makes educational resources for early years and primary schools and joined Eduviva Group in 2026. Our product team in Nottingham develops over 400 new products a year, from outdoor play equipment to classroom maths manipulatives.',
+				),
+				h(4, 'What you will do'),
+				ul(
+					'Turn briefs from our education specialists into concepts, sketches and 3D models.',
+					'Prepare technical specifications and artwork for our manufacturing partners.',
+					'Join school visits and user testing sessions and feed what you learn back into the design.',
+					'Support the senior designers with sample reviews and packaging.',
+				),
+				h(4, 'Who you are'),
+				ul(
+					'A recent graduate in product or industrial design, or in your placement year.',
+					'Confident with SolidWorks or similar CAD software and Adobe Creative Suite.',
+					'Curious about how children learn and play.',
+					'Eligible to work in the UK.',
+				),
+				h(4, 'What we offer'),
+				p(
+					'A 12-month fixed-term contract starting September 2027, salary £24,000, 25 days holiday plus bank holidays and a hybrid pattern of three office days a week. Many of our placement designers have gone on to permanent roles with us.',
+				),
+				h(4, 'How to apply'),
+				p('Apply by 1 March 2027 with your CV and a portfolio of up to ten pages.'),
+			),
+		},
+	].map(({ slug, title, department, location, employment_type, deadline, summary, body }) => ({
 		name: title,
 		full_slug: `careers/${slug}`,
 		published_at: '2026-12-17T08:00:00.000Z',
@@ -549,12 +651,13 @@ const stories = [
 			title,
 			department,
 			location,
-			employment_type: 'full-time',
+			employment_type,
 			deadline,
 			summary,
 			body,
-			apply_link: toEmail('careers@example.com'),
+			apply_link: toEmail(EMAIL),
 			apply_label: 'Apply now',
+			seo_description: summary,
 		},
 	})),
 

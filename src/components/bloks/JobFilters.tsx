@@ -17,7 +17,7 @@ function FilterSelect({ name, label, options, value, onChange }: { name: string;
 	return (
 		<label className={styles.field}>
 			{label}
-			<select name={name} value={value} onChange={(event) => onChange(event.target.value)} className={styles.select}>
+			<select name={name} value={value} onChange={(event) => onChange(event.target.value)} className={`control control--select ${styles.select}`}>
 				<option value="">All</option>
 				{options.map((option) => (
 					<option key={option} value={option}>

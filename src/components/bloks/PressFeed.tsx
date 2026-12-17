@@ -93,7 +93,7 @@ export default function PressFeed({ items, settings, pageSize, showSearch, showF
 							onChange={(event) => update({ query: event.target.value })}
 							placeholder="Search press releases"
 							aria-label="Search press releases"
-							className={`${styles.control} ${styles.search}`}
+							className={`control ${styles.search}`}
 						/>
 					) : null}
 					{showFilters ? (
@@ -103,7 +103,7 @@ export default function PressFeed({ items, settings, pageSize, showSearch, showF
 								value={filter.lang}
 								onChange={(event) => update({ lang: event.target.value })}
 								aria-label="Language"
-								className={`${styles.control} ${styles.select}`}
+								className={`control control--select ${styles.select}`}
 							>
 								<option value="">All languages</option>
 								<option value="en">English</option>
@@ -114,7 +114,7 @@ export default function PressFeed({ items, settings, pageSize, showSearch, showF
 								value={filter.year}
 								onChange={(event) => update({ year: event.target.value })}
 								aria-label="Year"
-								className={`${styles.control} ${styles.select}`}
+								className={`control control--select ${styles.select}`}
 							>
 								<option value="">All years</option>
 								{pressYears(items).map((year) => (
@@ -128,7 +128,7 @@ export default function PressFeed({ items, settings, pageSize, showSearch, showF
 								value={filter.type}
 								onChange={(event) => update({ type: event.target.value })}
 								aria-label="Type"
-								className={`${styles.control} ${styles.select}`}
+								className={`control control--select ${styles.select}`}
 							>
 								<option value="">All types</option>
 								<option value="ir">Regulatory</option>

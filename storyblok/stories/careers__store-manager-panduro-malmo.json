@@ -1,0 +1,222 @@
+{
+	"name": "Store Manager, Panduro Malmö",
+	"full_slug": "careers/store-manager-panduro-malmo",
+	"published_at": "2026-12-17T08:00:00.000Z",
+	"content": {
+		"component": "job_position",
+		"title": "Store Manager, Panduro Malmö",
+		"department": "Retail",
+		"location": "Malmö, Sweden",
+		"employment_type": "full-time",
+		"deadline": "2027-01-24 23:59",
+		"summary": "Lead the team and the daily operation of our Panduro store in central Malmö, and make it the most inspiring creative store in the city.",
+		"body": {
+			"type": "doc",
+			"content": [
+				{
+					"type": "paragraph",
+					"content": [
+						{
+							"type": "text",
+							"text": "Panduro is Scandinavia’s leading hobby and craft chain, with stores across Sweden, Denmark and Norway, and part of Eduviva Group. Our store in Malmö is one of our largest, with a team of eight and a loyal customer base of crafters, teachers and families."
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"attrs": {
+						"level": 4
+					},
+					"content": [
+						{
+							"type": "text",
+							"text": "What you will do"
+						}
+					]
+				},
+				{
+					"type": "bullet_list",
+					"content": [
+						{
+							"type": "list_item",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Run the store day to day: staffing, scheduling, sales follow-up and stock."
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "list_item",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Coach and develop a team of eight sales associates."
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "list_item",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Plan the store’s workshops and seasonal campaigns together with our marketing team."
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "list_item",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Ensure a store that is well merchandised, tidy and inspiring every single day."
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"attrs": {
+						"level": 4
+					},
+					"content": [
+						{
+							"type": "text",
+							"text": "Who you are"
+						}
+					]
+				},
+				{
+					"type": "bullet_list",
+					"content": [
+						{
+							"type": "list_item",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Experience leading a retail team, preferably as store or assistant store manager."
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "list_item",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "A genuine interest in crafts and creativity, and the ability to pass it on."
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "list_item",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Structured, commercial and calm when it is busy."
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "list_item",
+							"content": [
+								{
+									"type": "paragraph",
+									"content": [
+										{
+											"type": "text",
+											"text": "Fluent in Swedish; other Nordic languages are a plus."
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"attrs": {
+						"level": 4
+					},
+					"content": [
+						{
+							"type": "text",
+							"text": "What we offer"
+						}
+					]
+				},
+				{
+					"type": "paragraph",
+					"content": [
+						{
+							"type": "text",
+							"text": "A permanent full-time position with a fixed monthly salary plus store bonus. Working hours vary between weekdays and weekends. Staff discount, collective agreement and wellness allowance apply."
+						}
+					]
+				},
+				{
+					"type": "heading",
+					"attrs": {
+						"level": 4
+					},
+					"content": [
+						{
+							"type": "text",
+							"text": "How to apply"
+						}
+					]
+				},
+				{
+					"type": "paragraph",
+					"content": [
+						{
+							"type": "text",
+							"text": "Send your application by 24 January 2027. Start date by agreement, ideally in March."
+						}
+					]
+				}
+			]
+		},
+		"apply_link": {
+			"linktype": "email",
+			"email": "info@eduviva.com"
+		},
+		"apply_label": "Apply now",
+		"seo_description": "Lead the team and the daily operation of our Panduro store in central Malmö, and make it the most inspiring creative store in the city."
+	}
+}
