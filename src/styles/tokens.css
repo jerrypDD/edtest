@@ -7,6 +7,7 @@
 	--color-bg-tinted: #fff5f2;
 	--color-text: #232323;
 	--color-text-inverse: #ffffff;
+	--color-text-on-image: #fff5f2;
 	--color-grey-100: #f2f7f7;
 	--color-grey-200: #d5dbde;
 	--color-grey-400: #acabb5;
@@ -14,31 +15,79 @@
 	--color-overlay-soft: rgba(0, 0, 0, 0.25);
 	--color-overlay-strong: rgba(0, 0, 0, 0.45);
 
-	--font-sans: var(--font-inter), system-ui, -apple-system, 'Segoe UI', sans-serif;
+	--font-sans: var(--font-neue-haas), 'Helvetica Neue', Arial, sans-serif;
 	--weight-light: 300;
 	--weight-regular: 400;
 	--weight-medium: 500;
 
-	--text-hero: clamp(2.5rem, 6vw, 4rem);
-	--text-h1: clamp(2.5rem, 5vw, 3.5rem);
-	--text-h2: clamp(2.375rem, 4vw, 3rem);
-	--text-h3: clamp(1.5rem, 2.5vw, 1.75rem);
+	--text-hero: 4rem;
+	--leading-hero: 1.2;
+	--text-h1: 3.5rem;
+	--leading-h1: 1.2;
+	--text-h2: 3rem;
+	--leading-h2: 3.75rem;
+	--text-h3: 2rem;
+	--leading-h3: 2.2rem;
 	--text-h5: 1.2rem;
-	--text-intro: clamp(1.25rem, 2vw, 1.5rem);
+	--leading-h5: 2rem;
+	--text-lead: 1.2rem;
+	--leading-lead: 1.5rem;
+	--text-rich-h1: 3.25rem;
+	--leading-rich-h1: 4rem;
+	--text-rich-h2: 2.625rem;
+	--leading-rich-h2: 3.25rem;
+	--text-rich-h3: 2.25rem;
+	--leading-rich-h3: 2.5rem;
+	--text-rich-h4: 1.75rem;
+	--leading-rich-h4: 2.25rem;
+	--text-rich-h5: 1.375rem;
+	--leading-rich-h5: 2rem;
+	--text-intro: 1.5rem;
+	--leading-intro: 1.4;
+	--text-medium: 1.1rem;
+	--leading-medium: 1.6rem;
 	--text-body: 1rem;
+	--leading-body: 1.5rem;
 	--text-small: 0.9rem;
-	--leading-tight: 1.2;
+	--leading-small: 1.5rem;
+	--text-nav: 0.9rem;
+	--leading-nav: 1.4rem;
+	--leading-nav-on-image: 1.8rem;
+	--text-button: 1rem;
+	--leading-button: 1.4rem;
+	--text-button-secondary: 0.875rem;
+	--leading-button-secondary: 1.375rem;
 	--leading-heading: 1.25;
-	--leading-body: 1.5;
 	--tracking-body: 0.1ch;
+	--tracking-lead: 0.2px;
+
+	--space-paragraph: 10px;
+	--space-heading: 20px;
+	--space-rich-heading-top: 20px;
+	--space-rich-heading-bottom: 10px;
+	--space-rich-subheading: 10px;
 
 	--container: 1200px;
 	--container-narrow: 780px;
+	--container-text: 520px;
 	--gutter: 20px;
+	--gutter-nav: 20px;
 	--section-y: 80px;
 	--section-y-large: 140px;
-	--section-y-tinted: 100px;
+	--section-y-tinted: 80px;
+	--section-min-height: 450px;
+	--footer-top: 100px;
+	--footer-bottom: 20px;
 	--header-height: 74px;
+	--button-padding: 8px 24px;
+
+	--hero-min-height: 88svh;
+	--hero-max-height: 60rem;
+	--hero-content-width: 42rem;
+	--hero-content-offset: 60px;
+	--hero-padding: 7rem;
+	--hero-sub-min-height: 30rem;
+	--hero-sub-padding: 40px;
 
 	--radius-sm: 4px;
 	--radius-md: 8px;
@@ -49,17 +98,73 @@
 	--ease-linear: linear;
 }
 
+@media (min-width: 1920px) {
+	:root {
+		--container: 1400px;
+		--leading-h2: 3.5rem;
+		--text-h5: 1.625rem;
+		--leading-h5: 2.25rem;
+		--text-lead: 1.25rem;
+		--leading-lead: 1.75rem;
+		--text-medium: 1.25rem;
+		--leading-medium: 1.75rem;
+		--leading-small: 1.625rem;
+		--leading-nav: 1.5rem;
+		--text-button: 1.125rem;
+		--leading-button: 1.75rem;
+		--button-padding: 12px 24px;
+		--hero-min-height: 80svh;
+	}
+}
+
 @media (max-width: 991px) {
 	:root {
+		--text-hero: 3.25rem;
+		--text-h1: 3.25rem;
+		--text-h2: 2.375rem;
+		--leading-h2: 3rem;
+		--text-h5: 1.3rem;
+		--leading-h5: 2rem;
+		--gutter: 40px;
 		--section-y: 60px;
 		--section-y-large: 100px;
+		--section-min-height: 400px;
+		--hero-min-height: 60svh;
+		--hero-max-height: none;
+		--hero-padding: 6rem;
+		--hero-sub-min-height: 25rem;
 	}
 }
 
 @media (max-width: 767px) {
 	:root {
+		--text-hero: 2.5rem;
+		--text-h1: 2.5rem;
+		--text-h2: 1.75rem;
+		--leading-h2: 2.375rem;
+		--text-button: 0.9375rem;
+		--gutter: 16px;
+		--gutter-nav: 16px;
 		--section-y: 40px;
 		--section-y-large: 60px;
+		--section-y-tinted: 100px;
+		--section-min-height: auto;
+		--hero-min-height: 25rem;
+		--hero-padding: 0;
+		--hero-sub-min-height: 20rem;
+		--hero-sub-padding: 32px;
+	}
+}
+
+@media (max-width: 479px) {
+	:root {
+		--leading-hero: 1.3;
+		--text-intro: 1.25rem;
 		--section-y-tinted: 80px;
+		--footer-top: 40px;
+		--hero-min-height: 30rem;
+		--hero-content-offset: 0px;
+		--hero-sub-min-height: 15rem;
+		--hero-sub-padding: 20px;
 	}
 }

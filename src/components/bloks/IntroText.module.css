@@ -1,9 +1,9 @@
 .text {
-	margin: 0 auto;
+	margin: 0 auto var(--space-paragraph);
 	max-width: var(--container-narrow);
 	font-size: var(--text-intro);
 	font-weight: var(--weight-regular);
-	line-height: 1.4;
+	line-height: var(--leading-intro);
 	text-align: center;
 	white-space: pre-line;
 }

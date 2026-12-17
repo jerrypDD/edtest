@@ -1,13 +1,13 @@
 .heading {
-	margin: 0 auto;
+	margin-inline: auto;
 	text-align: center;
 }
 
 .grid {
 	display: grid;
 	grid-template-columns: repeat(4, 1fr);
-	gap: 20px 20px;
-	justify-items: center;
+	gap: 32px 20px;
+	place-items: center;
 	margin-top: 60px;
 }
 
@@ -24,23 +24,18 @@
 .image {
 	width: 200px;
 	height: auto;
-	border-radius: var(--radius-md);
-	transition: transform 0.4s var(--ease-smooth);
-}
-
-a.tile:hover .image {
-	transform: translateY(-4px);
 }
 
 .label {
 	font-size: var(--text-small);
+	line-height: var(--leading-small);
 }
 
 .buttons {
 	display: flex;
 	justify-content: center;
 	gap: 12px;
-	margin-top: 48px;
+	margin-top: 40px;
 }
 
 @media (max-width: 991px) {

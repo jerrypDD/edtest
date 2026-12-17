@@ -12,19 +12,27 @@
 .back {
 	color: var(--color-primary);
 	font-size: var(--text-small);
+	line-height: var(--leading-small);
+}
+
+.back:hover {
+	color: var(--color-primary-hover);
 }
 
 .date {
 	font-size: var(--text-small);
+	line-height: var(--leading-small);
 	color: var(--color-grey-600);
 }
 
 .title {
 	font-size: var(--text-h2);
+	line-height: var(--leading-h2);
 }
 
 .summary {
-	font-size: 1.1rem;
+	font-size: var(--text-medium);
+	line-height: var(--leading-medium);
 	color: var(--color-grey-600);
 }
 

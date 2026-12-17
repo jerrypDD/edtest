@@ -25,7 +25,7 @@ export default function TeamSection({ block, editable }: StoryblokBlockComponent
 		<section {...editable} className={`section ${tinted ? 'section--tinted' : ''}`}>
 			<div className="container">
 				{block.heading ? (
-					<Reveal as="h2" settings={settings} className={`heading-2 ${styles.heading}`}>
+					<Reveal as="h2" settings={settings} className={`heading-3 ${styles.heading}`}>
 						{block.heading}
 					</Reveal>
 				) : null}

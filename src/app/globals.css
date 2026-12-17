@@ -36,7 +36,7 @@ h6 {
 }
 
 p {
-	margin: 0 0 0.75em;
+	margin: 0 0 var(--space-paragraph);
 }
 
 p:last-child {
@@ -46,6 +46,10 @@ p:last-child {
 a {
 	color: var(--color-primary-light);
 	text-decoration: none;
+}
+
+strong {
+	font-weight: var(--weight-regular);
 }
 
 img,
@@ -101,9 +105,15 @@ button {
 /* ---------- typography helpers ---------- */
 
 .heading-2 {
+	margin-bottom: var(--space-heading);
 	font-size: var(--text-h2);
-	line-height: var(--leading-heading);
+	line-height: var(--leading-h2);
 	max-width: var(--container-narrow);
+}
+
+.heading-3 {
+	font-size: var(--text-h3);
+	line-height: var(--leading-h3);
 }
 
 .text-center {
@@ -116,24 +126,39 @@ button {
 	color: var(--color-text);
 }
 
-.prose :is(h2, h3, h4, h5, h6) {
-	margin: 1.5em 0 0.5em;
+.prose :is(h1, h2, h3) {
+	margin: var(--space-rich-heading-top) 0 var(--space-rich-heading-bottom);
 }
 
-.prose :is(h2) {
-	font-size: var(--text-h2);
+.prose :is(h4, h5, h6) {
+	margin: var(--space-rich-subheading) 0;
 }
 
-.prose :is(h3) {
-	font-size: var(--text-h3);
+.prose h1 {
+	font-size: var(--text-rich-h1);
+	line-height: var(--leading-rich-h1);
+	font-weight: var(--weight-medium);
 }
 
-.prose :is(h4) {
-	font-size: 1.75rem;
+.prose h2 {
+	font-size: var(--text-rich-h2);
+	line-height: var(--leading-rich-h2);
+	font-weight: var(--weight-medium);
 }
 
-.prose :is(h5) {
-	font-size: var(--text-h5);
+.prose h3 {
+	font-size: var(--text-rich-h3);
+	line-height: var(--leading-rich-h3);
+}
+
+.prose h4 {
+	font-size: var(--text-rich-h4);
+	line-height: var(--leading-rich-h4);
+}
+
+.prose h5 {
+	font-size: var(--text-rich-h5);
+	line-height: var(--leading-rich-h5);
 	font-weight: var(--weight-medium);
 }
 
@@ -142,28 +167,29 @@ button {
 }
 
 .prose :is(ul, ol) {
-	padding-left: 1.5em;
-	margin: 0 0 1em;
+	padding-left: 40px;
+	margin: 0 0 var(--space-paragraph);
+}
+
+.prose li {
+	color: var(--color-grey-600);
 }
 
 .prose a {
-	color: var(--color-primary);
-	text-decoration: underline;
-	text-underline-offset: 2px;
+	color: var(--color-primary-light);
 }
 
 .prose a:hover {
 	color: var(--color-primary-hover);
 }
 
-.prose strong {
-	font-weight: var(--weight-medium);
-}
-
 .prose blockquote {
-	margin: 0 0 1em;
-	padding-left: 1.25em;
-	border-left: 2px solid var(--color-primary-light);
+	margin: 0 0 var(--space-paragraph);
+	padding: 10px 20px;
+	border-left: 5px solid var(--color-primary-hover);
+	color: var(--color-grey-600);
+	font-size: var(--text-body);
+	line-height: var(--leading-body);
 }
 
 .prose img {

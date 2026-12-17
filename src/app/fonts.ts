@@ -1,13 +1,13 @@
-import { Inter } from 'next/font/google';
+import localFont from 'next/font/local';
 
-/**
- * Inter stands in for the brand's licensed sans. To use the licensed files,
- * replace this with `localFont` from `next/font/local` pointing at the font
- * files and keep the `--font-inter` variable name, which tokens.css reads.
- */
-export const fontSans = Inter({
-	subsets: ['latin'],
-	weight: ['300', '400', '500'],
-	variable: '--font-inter',
+/** Neue Haas Grotesk Display, the brand sans: Light 300 and Roman 400 with their italics. */
+export const fontSans = localFont({
+	src: [
+		{ path: './fonts/NeueHaasDisplay-Light.ttf', weight: '300', style: 'normal' },
+		{ path: './fonts/NeueHaasDisplay-LightItalic.ttf', weight: '300', style: 'italic' },
+		{ path: './fonts/NeueHaasDisplay-Roman.ttf', weight: '400', style: 'normal' },
+		{ path: './fonts/NeueHaasDisplay-RomanItalic.ttf', weight: '400', style: 'italic' },
+	],
+	variable: '--font-neue-haas',
 	display: 'swap',
 });

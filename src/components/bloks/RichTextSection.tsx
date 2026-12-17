@@ -20,7 +20,7 @@ export default function RichTextSection({ block, editable }: StoryblokBlockCompo
 		<section {...editable} className={`section ${tinted ? 'section--tinted' : ''}`}>
 			<div className={`container ${narrow ? 'container--narrow' : ''}`}>
 				<Reveal settings={readAnimation(block)}>
-					{block.heading ? <h1 className={`heading-2 ${styles.heading}`}>{block.heading}</h1> : null}
+					{block.heading ? <h1 className="heading-2">{block.heading}</h1> : null}
 					<RichText document={block.body} className={styles.body} data-columns={block.columns || 'one'} />
 				</Reveal>
 			</div>

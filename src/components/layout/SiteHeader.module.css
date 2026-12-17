@@ -5,18 +5,18 @@
 	height: var(--header-height);
 	background: var(--color-bg);
 	color: var(--color-text);
-	box-shadow: 0 1px 0 var(--color-grey-200);
+	font-size: var(--text-nav);
+	line-height: var(--leading-nav);
 	transition:
 		background-color 0.3s ease,
-		box-shadow 0.3s ease,
 		color 0.3s ease;
 }
 
-/* Over a hero, the bar is transparent with inverted colors until the page scrolls. */
+/* Over the home hero, the bar is transparent with white links until the page scrolls. */
 :global(body:has([data-hero])) .header:not([data-scrolled]):not([data-open]) {
 	background: transparent;
 	color: var(--color-text-inverse);
-	box-shadow: none;
+	line-height: var(--leading-nav-on-image);
 }
 
 .bar {
@@ -24,9 +24,9 @@
 	align-items: center;
 	justify-content: space-between;
 	height: 100%;
-	max-width: 1400px;
+	max-width: var(--container);
 	margin-inline: auto;
-	padding-inline: var(--gutter);
+	padding-inline: var(--gutter-nav);
 }
 
 .brand {
@@ -53,9 +53,8 @@
 }
 
 .wordmark {
-	font-size: 1.25rem;
-	font-weight: var(--weight-medium);
-	letter-spacing: 0.02em;
+	font-size: var(--text-lead);
+	font-weight: var(--weight-regular);
 }
 
 .nav {
@@ -64,16 +63,20 @@
 }
 
 .link {
+	display: flex;
+	align-items: center;
 	padding: 0 20px;
 	color: inherit;
-	font-size: var(--text-small);
-	line-height: 1.8rem;
-	transition: opacity 0.2s ease;
+	transition: all 0.2s ease;
 }
 
 .link:hover,
 .link[aria-current='page'] {
-	opacity: 0.7;
+	color: var(--color-primary-light);
+}
+
+:global(body:has([data-hero])) .header:not([data-scrolled]):not([data-open]) .link:hover {
+	color: var(--color-primary-dark);
 }
 
 .burger {
@@ -81,9 +84,9 @@
 	flex-direction: column;
 	justify-content: center;
 	gap: 6px;
-	width: 40px;
-	height: 40px;
-	padding: 8px;
+	width: 32px;
+	height: 32px;
+	padding: 4px;
 	border: 0;
 	background: transparent;
 	color: inherit;
@@ -93,9 +96,9 @@
 .burger span {
 	display: block;
 	height: 2px;
-	width: 100%;
+	width: 24px;
 	background: currentColor;
-	border-radius: 2px;
+	border-radius: 20px;
 	transition:
 		transform 0.3s var(--ease-smooth),
 		opacity 0.2s ease;
@@ -113,9 +116,10 @@
 		right: 0;
 		flex-direction: column;
 		align-items: stretch;
+		padding-bottom: 40px;
 		background: var(--color-bg);
 		color: var(--color-text);
-		box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+		box-shadow: 0 20px 40px rgba(54, 55, 73, 0.26);
 		opacity: 0;
 		transform: translateY(-8px);
 		visibility: hidden;
@@ -133,9 +137,9 @@
 	}
 
 	.link {
-		padding: 16px var(--gutter);
-		font-size: 1rem;
-		border-top: 1px solid var(--color-grey-200);
+		padding: 16px var(--gutter-nav);
+		font-size: var(--text-body);
+		line-height: var(--leading-body);
 	}
 
 	.header[data-open] .burger span:nth-child(1) {

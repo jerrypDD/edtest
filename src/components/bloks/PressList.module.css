@@ -1,18 +1,23 @@
 .header {
 	display: flex;
 	flex-direction: column;
-	gap: 16px;
-	margin-bottom: 48px;
+	gap: 12px;
+	margin-bottom: 40px;
 }
 
 .intro {
-	font-size: 1.1rem;
+	margin: 0;
+	font-size: var(--text-medium);
+	line-height: var(--leading-medium);
 }
 
 .subscribe {
 	color: var(--color-primary);
+}
+
+.subscribe:hover {
+	color: var(--color-primary-hover);
 	text-decoration: underline;
-	text-underline-offset: 3px;
 }
 
 .list {
@@ -33,12 +38,14 @@
 
 .date {
 	font-size: var(--text-small);
+	line-height: var(--leading-small);
 	color: var(--color-grey-600);
 }
 
 .title {
 	font-size: var(--text-h5);
 	font-weight: var(--weight-regular);
+	line-height: var(--leading-h5);
 }
 
 .title a {

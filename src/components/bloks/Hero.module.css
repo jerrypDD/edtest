@@ -2,16 +2,20 @@
 	position: relative;
 	display: flex;
 	align-items: center;
-	min-height: 88svh;
-	max-height: 60rem;
+	min-height: var(--hero-min-height);
+	max-height: var(--hero-max-height);
 	overflow: hidden;
-	color: var(--color-text-inverse);
+	color: var(--color-text-on-image);
 	background: var(--color-primary-dark);
 }
 
+/* The sub-page hero is a container-wide card below the navigation. */
 .sub {
-	min-height: 40rem;
+	width: 100%;
+	max-width: var(--container);
+	min-height: var(--hero-sub-min-height);
 	max-height: none;
+	margin-inline: auto;
 }
 
 .media {
@@ -23,7 +27,6 @@
 	width: 100%;
 	height: 100%;
 	object-fit: cover;
-	object-position: 70% 50%;
 }
 
 .overlay {
@@ -43,47 +46,47 @@
 .content {
 	position: relative;
 	z-index: 1;
-	padding-block: calc(var(--header-height) + 7rem) 7rem;
+	padding-block: var(--hero-padding);
 }
 
 .subContent {
 	display: flex;
 	align-items: flex-end;
-	min-height: 40rem;
-	padding-block: calc(var(--header-height) + 4rem) 4rem;
+	width: 100%;
+	min-height: var(--hero-sub-min-height);
+	padding: var(--hero-sub-padding);
 }
 
 .heading {
-	max-width: 14ch;
+	max-width: var(--hero-content-width);
+	margin-top: var(--hero-content-offset);
 	font-size: var(--text-hero);
 	font-weight: var(--weight-regular);
-	line-height: var(--leading-tight);
+	line-height: var(--leading-hero);
 }
 
 .subHeading {
 	font-size: var(--text-h1);
-	line-height: var(--leading-tight);
-}
-
-@media (max-width: 991px) {
-	.hero {
-		min-height: 80svh;
-	}
+	font-weight: var(--weight-regular);
+	line-height: var(--leading-h1);
 }
 
 @media (max-width: 767px) {
-	.hero {
-		min-height: 60svh;
-		max-height: none;
-		align-items: flex-end;
+	.content {
+		padding-bottom: 2rem;
+	}
+}
+
+@media (max-width: 479px) {
+	.image {
+		object-position: 70% 50%;
 	}
 
-	.sub,
-	.subContent {
-		min-height: 32rem;
+	.hero:not(.sub) {
+		align-items: flex-start;
 	}
 
 	.content {
-		padding-block: calc(var(--header-height) + 2rem) 2rem;
+		padding-top: 80px;
 	}
 }
