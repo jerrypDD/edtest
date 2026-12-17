@@ -1,6 +1,7 @@
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { createApiClient } from '@storyblok/api-client';
+import { connection } from 'next/server';
 import type { StoryblokBlockData } from '@storyblok/react';
 import { env } from './env';
 import type { PressReleaseContent, SiteSettings, Story } from './types';
@@ -10,7 +11,12 @@ const STORIES_DIR = path.join(process.cwd(), 'storyblok', 'stories');
 
 let client: ReturnType<typeof createApiClient> | undefined;
 
-function api() {
+/**
+ * Content is read at request time (draft content must never be prerendered,
+ * and the API client keeps a clock-based cache), so tell Next before calling.
+ */
+async function api() {
+	await connection();
 	if (!env.accessToken) {
 		throw new Error('STORYBLOK_ACCESS_TOKEN is not set. Add it to .env.local, or set STORYBLOK_CONTENT_SOURCE=local to render the seed stories.');
 	}
@@ -63,7 +69,7 @@ export async function fetchStory<C = StoryblokBlockData>(slug: string): Promise<
 	if (env.source === 'local') {
 		return ((await readSeedStories()).find((s) => s.full_slug === key) as Story<C> | undefined) ?? null;
 	}
-	const { data, error } = await api().stories.get(key, { query: { version: env.version, resolve_links: 'url' } });
+	const { data, error } = await (await api()).stories.get(key, { query: { version: env.version, resolve_links: 'url' } });
 	if (error || !data) {
 		if (error?.response?.status === 404) return null;
 		throw error ?? new Error(`Empty response for story ${key}`);
@@ -83,7 +89,7 @@ export async function fetchPressReleases(limit: number): Promise<Story<PressRele
 			.sort((a, b) => (b.content.date ?? '').localeCompare(a.content.date ?? ''))
 			.slice(0, limit);
 	}
-	const { data, error } = await api().stories.list({
+	const { data, error } = await (await api()).stories.list({
 		query: {
 			version: env.version,
 			starts_with: 'press/',
