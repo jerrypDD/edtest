@@ -212,6 +212,14 @@ function toStoryblok(node, bySlug) {
 		}
 		return { fieldtype: 'asset', id: hit.id, filename: hit.filename, alt: node.alt || '', title: node.title || '' };
 	}
+	// Rich text link marks carry `href`; multilink fields never do.
+	if (node.linktype && node.href !== undefined && !node.component) {
+		if (node.linktype !== 'story') return node;
+		const slug = node.href.replace(/^\/|\/$/g, '');
+		const target = bySlug.get(slug);
+		if (!target) unresolvedLinks.add(slug);
+		return { ...node, href: `/${slug}`, uuid: target?.uuid ?? node.uuid };
+	}
 	if (node.linktype && !node.component) {
 		if (node.linktype === 'story') {
 			const slug = (node.cached_url || '').replace(/\/$/, '');
@@ -225,6 +233,11 @@ function toStoryblok(node, bySlug) {
 	return Object.fromEntries(Object.entries(node).map(([k, v]) => [k, toStoryblok(v, bySlug)]));
 }
 
+/** A folder and its start page share a slug, so folders are keyed with a trailing slash. */
+function storyKey(fullSlug, isFolder) {
+	return isFolder ? fullSlug.replace(/\/?$/, '/') : fullSlug.replace(/\/$/, '');
+}
+
 /** Folders first, then start pages, then everything else, so parents exist before children. */
 function orderForPush(defs) {
 	const rank = (d) => (d.is_folder ? 0 : d.is_startpage ? 1 : 2);
@@ -235,15 +248,16 @@ async function pushStories(files) {
 	const targets = files.length ? files : storyFiles();
 	const defs = orderForPush(targets.map((file) => ({ file, ...JSON.parse(readFileSync(file, 'utf8')) })));
 	const existing = await listAllStories();
-	const bySlug = new Map(existing.map((s) => [s.full_slug.replace(/\/$/, ''), s]));
+	const bySlug = new Map(existing.map((s) => [storyKey(s.full_slug, s.is_folder), s]));
 
 	for (const def of defs) {
 		const fullSlug = def.full_slug.replace(/^\/|\/$/g, '');
 		const parts = fullSlug.split('/');
 		const isStart = Boolean(def.is_startpage);
-		const slug = isStart ? parts[parts.length - 1] : parts.pop();
-		const folderSlug = isStart ? parts.slice(0, -1).join('/') : parts.join('/');
-		const parent = folderSlug ? bySlug.get(folderSlug) : null;
+		const slug = parts[parts.length - 1];
+		// A start page lives inside the folder that carries its own slug.
+		const folderSlug = isStart ? fullSlug : parts.slice(0, -1).join('/');
+		const parent = folderSlug ? bySlug.get(storyKey(folderSlug, true)) : null;
 		if (folderSlug && !parent) throw new Error(`${def.file}: folder "${folderSlug}" does not exist yet`);
 
 		const story = {
@@ -256,9 +270,10 @@ async function pushStories(files) {
 		};
 		if (missingAssets.size) throw new Error(`${def.file}: run "pnpm storyblok:assets" first, no upload for ${[...missingAssets].join(', ')}`);
 
-		const current = bySlug.get(fullSlug);
+		const key = storyKey(fullSlug, def.is_folder);
+		const current = bySlug.get(key);
 		const saved = current ? await api('PUT', `/stories/${current.id}`, { story }) : await api('POST', '/stories/', { story });
-		bySlug.set(fullSlug, saved.story);
+		bySlug.set(key, saved.story);
 		console.log(`${current ? 'updated' : 'created'} ${fullSlug}${def.is_folder ? '/' : ''}`);
 	}
 	if (unresolvedLinks.size) {
